@@ -1,0 +1,29 @@
+# [mirror-of-justices/note] Note on This Edition
+From: The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026),
+  attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W.
+  Maitland, preface by Tom G. Turner
+URL: https://j-e-scriptorium.github.io/mirror-of-justices.html#note
+
+¶1 The Selden Society printed this book in 1895 with the Law French on the verso and the English
+translation on the facing recto, the two sides of each opening carrying the same page number. This
+setting brings the two languages onto the same page instead, with the Law French in a narrower
+column in smaller type on the inner part of the page. A passage and its translation begin abreast,
+and part company only if one or the other paragraph runs longer. Abbreviations expanded by Whittaker
+from the manuscript are printed, as in his edition, with the supplied letters in italic: thus p*ar*,
+q*e*, hom*m*e. The letter carrying the abbreviation stroke stands in roman.
+
+¶2 Square brackets in the text are the 1895 edition’s own, generally used to supply a chapter
+heading or interpolate a word into the English. Editorial additions made in preparing this setting
+are enclosed in curly brackets. Bold numbers in square brackets (**[47]**, **[xxiv]**) mark the
+point at which the corresponding page of the Selden edition begins, so that citations to that
+edition can be followed here. They interrupt the text as little as the original page-break did.
+Cross-references in the Introduction and notes (“Below, p. 28”) are to these numbers. The 1895 index
+is omitted.
+
+¶3 As in the 1895 edition, Maitland’s marginal summaries are printed in the margin of the
+Introduction. Since the parallel English and Law French columns leave too little room for such a
+margin, Whittaker’s marginal summaries are set as bracketed side-notes above the paragraph they
+belong to, and his marginal citations are set as bracketed cues at the head of that paragraph.
+Whittaker’s chapter numbering has been left as he printed it, including the places where he declined
+to renumber for fear of disturbing references to the edition of 1642: the lettered items 74 (a) and
+112 [a] in Book V, and the passage at his page 103 which he observed ought to begin a new chapter.

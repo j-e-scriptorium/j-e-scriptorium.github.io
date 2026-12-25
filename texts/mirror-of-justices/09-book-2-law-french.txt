@@ -1,0 +1,1362 @@
+# [mirror-of-justices/book-2-law-french] Book II. Of Actions (Law French)
+From: The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026),
+  attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W.
+  Maitland, preface by Tom G. Turner
+URL: https://j-e-scriptorium.github.io/mirror-of-justices.html#book-2
+Parallel text: ¶n of the English file translates ¶n of the Law French file.
+
+¶1 **[42]** LIBER II. [DE ACTIOUNS.]
+
+¶2 *Les chapitres del secunde livre.*[^83]
+
+¶3     1. De actiouns.
+    2. De juges.
+    3. De actours.
+    4. De loiers.
+    5. De contours.
+    6. De attachemenz.
+    7. As queux action de appeller est done.
+    8. De proces del exigendes.
+    9. Des gaoles et gaolers.
+    10. De pleuissables.
+    11. [De lappel de majeste.]
+    12. [Lappel de faussonerie.]
+    13. [De appeals de traison.]
+    14. [Le appel de arsoun.]
+    15. [De lappel de homicide.]
+    16. [Les appeals de roberie et larcin.]
+    17. [De lappel de hamsokne.]
+    18. [Lappel demprisonment.]
+    19. [Lappel de mahim.]
+    20. [Lappels de plaie.]
+    21. [Lappel de rap.]
+    22. De pecchies criminales a la suite le Rei.
+    23. [De pecchez venials a la suite le Roi.]
+    24. [De pecches venials a personeles suites.]
+    25. De assises de novel disseisine e redisseisine.
+    26. Del ve de naam. De acounte.[^84]
+    27. De contract.
+    28. De naifte.
+    29. Des sumonses.
+    30. Des assoines.
+    31. De attornez.
+
+¶4 **[43]** LIBER II.
+
+¶5 DE ACTIOUNS.
+
+[^83]: The Table of Contents in the MS. does not contain the headings that are here printed within
+  brackets.
+
+[^84]: The little that our author has to say about Account comes at the end of his chapter on
+  Contract.
+
+¶6 *Ch. I. De Acciouns.*
+
+¶7 Quant est dist q*e* les Rois e les lais p*ri*nces unt liguieme*n*t[^85] e les corections des
+peccheours en eide des p*re*latz, e q*e* entant sunt il les vicaires dieu en t*er*re, e a ceo fere
+unt jurediction pur assoudre les peccheours p*ar* peines e nomeme*n*t ceaux peccheours q*e* sunt mis
+en lour subjectioun, mes les Rois ne poient mie nen deivent savver[^86] autriz pecchiez nient
+notoires sanz actions de accusours, q*e* bien piert p*ar* lexample q*e* dieu monstra quant il
+fist[^87] juge en consistoire e demaunda laccusour de la femme peccheresce. E pur ceo q*e* nul sei
+p*re*senta contre la peccheresce e pur no*us* doner[^88] p*er*petuel example q*e* dreit jugement ne
+se poet fere demeins de iij p*er*sones, de juge, de auctour e de defendour, dist dieux a cele
+fem*m*e q*e*le sen alast sanz jour,[^89] de si cum point napent a juge de sei p*re*senter pur juge e
+pur p*ar*tie. E pur ceo fet a conoistre de actions, e queux sunt e estre purrent jugez, queux
+actours e queux defendours. Action nest autre chose q*e* loiale demaunde de son droit.[^90] Et sunt
+iij maneres de actions, p*er*sonele, reale, e mixte, e unt introductions p*ar* brefs e p*ar*
+pleintes en manere q*e* suit.
+
+[^85]: Corr. *le guiement*.
+
+[^86]: For *sauver*, apparently in the sense of our *to salve*.
+
+[^87]: Corr. *se fist*.
+
+[^88]: *e pur nous doner*; these words are in another hand.
+
+[^89]: *quod eat inde sine die*, the technical phrase by which an English court acquits a defendant;
+  it tells him that his attendance is no longer required.
+
+[^90]: Inst. 4, 6, pr.: ‘Actio autem nihil aliud est quam ius persequendi iudicio quod sibi
+  debetur.’
+
+¶8 **[44]** *Ch. II. De Juges.*
+
+¶9 Juges sunt q*e* unt jures*di*ction. Juges poent estre tuz ceaux a queux lei nel defent. As femmes
+defent droit q*e* eles ne seient juges, e de ceo est qe fem*m*es sunt exemptes de fere siutes en
+menues courtz. Dautrep*ar*t serfs ne pount estre juges, pur les ij estaz q*e* sunt repugnantz, ne
+atteinz de faus jugement ne poient mie estre juges, ne infames, ne nul demeins de age de xxj anz, ne
+meseals apertz, ne fous nastres, ne atturnez, continuelement arragez, ne sourz e muz, ne parties es
+plez, ne escomengez de evesq*e* ne hom*m*e c*ri*minal. Car dieu meismes quant il fu en t*er*re entra
+en consistoire ou une peccheresce devoit estre jugee a la mort, ou diez escrist en la t*er*re e dist
+a siuters qi la deivent juger ‘Ki de vo*us* est sanz pecchie la doigne soun jugement,’ en example de
+juges q*e* emp*er*nent a juger la gent chescu*n* jour, dunt il les apprent q*e* nule nempreigne si
+haute nobleie a seer en la chaiere dieu pur juger les peccheours taunt cum eux meismes sunt de
+pecchie condempnables. E ceaux qi ne sunt a la fei crestiene ne poent estre juges, ne ceaux q*e* ne
+sunt a la fei le Roi, ne ceaux qi nunt nule com*m*ission del Roi ne poent estre justices, ne aver
+juresdiction pur le Roi, ne nul q*e* poer est repelie, ne nul ap*re*s jugement rendu ne aprees son
+tort en mesme la cause. Example piert el brief de droit *Et nisi feceris vicecomes faciat*. Ne nul
+aprees la mort ou le reaume vient[^91] de son garaunt si la cause neit este attame, ne nul q*e*
+garant est vicious, ne nul sanz soun aioint si soun poer nel voille.[^92] Juge com*m*issaire nad
+poer de jug*er* forq*e* solom les poinz e dedenz les t*er*mes de sa commissioun e del bref original,
+nient plus q*e* li juge arbitre ad poer daler hors des poinz de sa com*p*romisse.
+
+[^91]: Corr. *remuement*.
+
+[^92]: These last words refer to a *Si non omnes* clause, permitting one justice to proceed without
+  his fellows.
+
+¶10 **[45]** *Ch. III. [De Actours.]*[^93]
+
+¶11 Queux poent estre actours. Actours sunt qi siuent lur droit ou lautri p*ar* pleintis. Accuser ou
+pleindre poent tuz ceux a queux lei ne defent. Accuser ne poent mie, meseals, ne fous nastres sanz
+gardeins, nenfanz dedenz age sa*n*z gardeins, ne hom*m*e c*ri*minal, ne utlaguie, exille, bani, ou
+femme weive, ne serf sanz soun possessour, ne femme marie sanz soun mari, ne gent de religioun sanz
+lur gardeins, ne escom*en*gez, ne sourz ne mutz sanz lur gardeins, ne juges es cas ou il sunt jugez,
+ne nul q*e* nen est a la foi le Roi pur[^94] quei il ert est[^95] plus de xl. jours el reaume,
+forp*ri*s p*ro*vours as queux est suffert daccuser c*ri*minalment gentz de sa condicioun pur favour
+de la pees.
+
+¶12 Coment loials hom*m*es deivent pleindre. Il deivent amiablement amonester les peccheours, cest a
+entendre lur trespassours, qil se amendent vers eux, e sil ne voillent e la cause soit criminale,
+distinctez—car si ascun quert vengeaunce adunq*e* apent dattamer sa accion p*ar* appele de felonie,
+e sil quert amende des damages adunq*e* appent dattamer laccion p*ar* bref q*e* contigne le noun le
+Roi e de partiex e les nouns del juge e del countie e la pleinte ou la demaunde si les damages ou la
+demaundie passe xl so*us*. E si noun adunq*e* suffist pleinte sanz bref. E pur ceo q*e* tuz pecchez
+ne sassoillent mie par p*er*soneles[^96] siutes des pleintifs p*ar* quoi les Rois ne se po*u*nt mie
+sentire deschargez nettement p*ar* autries siutes, soleient les Rois errer de contie en contie de
+vij. ans en vij. anz pur enquere des pecchiez e des trespas as[^97] peccheours, e de torz fez a eux
+e a la coroune, e al comu*n* del poeple, e de torz, errours, negligences de lur ministres, e de tuz
+fauz jugem*en*tz, des peines p*ar*donees ou a tort juges ou outraiouses, des utlaguez retournez e de
+lur recettours, des values des countiez, hon*ur*s, hundrez, villes, manoirs, e biens noun moebles
+q*e* as Rois e a la coroune appendent, des terres **[46]** a fous nastres, des alienacions des
+fieus, des offenses a comuns inhibicions des Rois, des privileges e f*ra*nchises p*re*judiciels as
+Rois, des chaucees ponz e chemins brisez, e de tuz autres articles necessaires. E soleient fere
+droit a tuz p*ar* eux ou p*ar* lur chief justicier. E ore les funt les Rois p*ar* lur justices
+com*m*issaires erranz assignez a tuz ples. En eide de celes eires sunt tourns des viscountes
+necessaires e veuues des f*ra*ncs pleges. E q*ua*nqe bones gentz a teles enquestes enditerent de
+pecchie mortel soloient les Rois destrure sanz responz, les queux usages durent uncore en alamaine.
+Mes p*ar* garaunt de pite e de m*er*ci, e pur ceo qe la fresletie de hom*m*e ne sei poet tenir de
+pecchie si abstinence neit de la g*ra*ce de dieu, acorde est q*e* nul appele ne endite soit destrut
+sanz responz, e ceo[^98] q*e* les Rois ne eient siutes forq*e* des pecchiez mortieux, e de droitz de
+la coroune, e de lur droiz demeine, de torz de lur ministres, e de torz fetz countre comun droit e
+com*m*un*e*s ordenaunces pur comun prov, e des articles des eires.
+
+[^93]: Supplied from the Table of Contents.
+
+[^94]: Corr. *puis*.
+
+[^95]: Corr. *este*.
+
+[^96]: *persone les*, MS.
+
+[^97]: Corr. *des*.
+
+[^98]: Omit *ceo* (?).
+
+¶13 *Ch. IV. Des Loiers.*
+
+¶14 Les Rois soloient doner gareison a chief de vij anz a tuz ceux q*e* p*ar* taunt de tens les
+avereient lealment servi, e de guerdons des Rois p*ri*strent autres example de rendre
+s*er*vices[^99] a lur serjantes. E pur ceo q*e* nul ne poet franc home enservir countre soun gre
+p*ar* unt nul nestoit s*er*vir Rei nautre forq*e* pur le s*er*vage de soun fieu ou pur la reseantise
+e la demoere en autri fieu, sunt ascuns louuez a servir le Roi pur c*er*tein p*ar* an. E a ceaux
+ministres q*e* p*er*nent lur sertein[^100] del Roi ne list rien a p*re*ndre de nul del people, mes a
+ceaux juges qi s*er*vent le Roi en esp*er*aunce de bien fet list bien a prendre xij deners del
+actour a la jornee ou sieurte einz ceux[^101] q*e* li actour eit audience, e nient plus tut isoient
+il ij. juges ou ij. pleintifs ou[^102] une accion. E **[47]** al countour vj d., et chivaler tesmoin
+jurour vj d., e autre jurour iiij d. e les ij somenours iiij d. El tens nequedent le Roi Henri le
+premer estoit ordene e com*mun*ement assentu q*e* jurours en enquestes e jurees doffice cu*m* es
+petites assises, de reconoissaunces, reddisseisines, c*er*teficacions, atteintes et teles autres ne
+p*re*issent nient de loiers, pur ceo q*e* eles se funt aussi co*m* de office le Roi. E de ceux
+deners rendre sunt les defendaunz chargeables entre[^103] les damages sil cheent en jugement. E a
+ceux q*e* suirent le p*ro*fit le Roi e ne furent mie ses ministres dona le Roi primer Henri le
+vintime del p*ro*fite estre[^104] lur renables mises. En meme la maner fet a denier audience al
+actour sil ne troesse seurte a sa adv*er*sete p*ar*tie de rendre li ses damages sil se pleint de li
+atort.
+
+[^99]: Corr. *guerdons*.
+
+[^100]: Corr. *certein*.
+
+[^101]: Corr. *ceo*.
+
+[^102]: Corr. *en*.
+
+[^103]: Corr. *oustre* (?)
+
+[^104]: Corr. *oustre* (?)
+
+¶15 *Ch. V. Des Countours.*
+
+¶16 Plusours sunt q*e* ne sevent lur causes p*ro*nu*n*cier ne defendre en jugement, e plusours q*e*
+ne pount, e pur ceo sunt countours necessaires, si q*e* ceo q*e* pleintifs e autres ne pount ou ne
+sevent p*ar* eus facent p*ar* lur serjantz ou p*ro*curatours ou amis. Countours sunt s*er*jauntz
+sachanz la lei del Reaume qi s*er*vent al comun del poeple a p*ro*nuncier e defendre les actions en
+jugem*en*t p*ur* ceux qi mester en unt pur loer. A chescun countour pur autri bosoignes covend*ra*
+aver regard en iiij choses qil eit p*er*sone recevable en jugement, qil ne seit herege, nescomenge,
+ne c*ri*minal, ne hom*m*e de religioun ne femme, ne dedenz seinz ordre de sudeacone en amont, ne
+clerk benefice de cur*e* des almes, ne demeins de xxj an, ne juge en mesme la cause, ne mesel apert,
+ne atteint de faussine cont*re* le droit **[48]** de son office. Lautre chose est q*e* chescun
+countour est chargeable p*ar* s*er*ement qil ne meintendra ne defendra tort ne faussine a soun
+escient, einz guerpera son client quel oure qil puisse soun tort apercevoir. La terce chose est q*e*
+il ne mettra james ava*n*t en court faus delais ne faus tesmoins, ne meura ne profera ne as
+corrupciouns deceites menceonges ne as fauses leis ne consentira, einz loialment meintendra le droit
+de soun client si q*e* il ne chece p*ar* folie negligence ne defaute de li ne de resoun qe a li
+apendroit de p*ro*nu*n*cier. E p*ar*[^105] mestierie le denger despiser[^105] coup folie tenesoun
+manace noise ne viloigne ne desturberai juge p*ar*tie s*er*jaunt ne autre en court p*ar* quei il
+desturbe droit ou audience. La quarte est salaire en tour quei iiij choses sunt aregarder, la
+quantite de la cause, le t*ra*vail del serjaunt, la value del contour com de soun[^106] de facunde e
+donur e lusage de la court. Contour est suspendable q*ua*nt il est atteint de salaire resceu de ij
+adversaires en une cause, e sil face ou die al juge chargeant despit, e sil chiece en nul des poinz
+avantdiz estre[^107] les excepciouns q*e* sunt a la p*er*sone le countour, car nul ne poet estre
+countour qi ne purra estre accusour ou actour.
+
+[^105]: These words seem to be corrupt: we leave them untranslated.
+
+[^106]: Supply *savoir* (?)
+
+[^107]: *ouster.* 1642.
+
+¶17 *Ch. VI. De Attachementz.*
+
+¶18 Personeles accions p*er*nent introductions par attachementz des cors, reales par somonses, e
+mixtes primes p*ar* somonses e p*us* par attachementz. Endreit de mortieux peccheours voet dreit qil
+neient mie taunt de mitigacion ne favour qil seient amonstez ne somonez ne destreinz de p*ar*er en
+jugement, pernables en lur oevres si lur pecchiez soient notoires ou si tost cum len purra. E si
+ascun se defut adunq*e* solom la constitucion de Wincestre fet a siure a hu e a cri de corne e de
+bouche, issi q*e* touz ceux de une ville **[49]** q*e* poissanz soient de courre les
+p*ur*suient[^108] jesqes a lautre ville p*ro*scheine. E si ascun soit atteint seit occis, a[^109]
+aussi sil se court a defense sil ne pusse autrement estre p*ri*s. Autrement nequed*en*t est en
+felonies nient notoires, li pecheour nient notoire ne funt mie a occire sanz lur respons si le*m*
+les pousse p*re*ndre vif. E si ascun se vodra pleindre pur vengeance avoir ou pur chacer peccheour a
+savvacion de alme, voist al corouner de lu ou li pecchie se fist, e monstre sa pleinte en la fourme
+qil la voudra prover. E li corouner destinctement la face enrouller, e li pleintif se face esc*ri*re
+cu*m* homicide pur la voluntie corrumpue de occire son proene p*ar* sa pleinte si q*e* il le[^110]
+jugement talion sil ne pusse atteindre de p*ro*ver sa pleinte. Al p*ro*schein countie ap*res* soun
+appel enroulle apent a tieux pleintifs de reciter lur apeals e trovier pleges de siure, ou remeindre
+en p*ri*son tanq*e* il enseient meinpris. E as meinp*er*nours sunt tieux pleintifs liverables p*ar*
+corouners, cors pur cors, qil sui*er*ent lur appealx e de les aver avant en court pur receivre droit
+quant il s*er*ent demaundez sil natteignent a lur appealx p*ro*ver.
+
+¶19 Les personeux pecchiez sunt ces: les mortieux pecchies, enp*ri*sonement, mahaim, plaie, baterie,
+p*er*jurie, usure, emport de veux tresor trovie, de wrek, de weif, e de estrai, recousses,
+forstalles, brusure dautri parcs, resistence de fornissemenz de loiaux jugemenz, execucions de faus
+jugemenz, torcenouses peccheries e tieux[^111] autres pecchiez p*er*sonels venals. Les attachementz
+des peccheors mortieux sunt p*ar* les cors saunz plevine, e les attachementz des peccheours venials
+p*er*sonels sunt aussi p*ar* les cors mes aplevine. Les reals pecches sunt ceux sur queux ces brefs
+sunt foundez de dreit, de cosinage, de doeire, de avoesson del eglise, deentre, de escheate, de quo
+jure, de fourme de doun, e de tuz autres feodals. Les pecchiez mixtes sunt ceux sur queux ces brefs
+sunt foundez de custumes e de s*er*vices, de naifte, de covenaunt, de homage vee,[^112] desc*ri*z
+rendre, de fin fete, de meeson,[^113] ou dautre **[50]** aquitaunce, de siutes fere, de deste e
+tieux autres; e p*ur* la medlure des introductions sunt les actions appelez mixtes.
+
+[^108]: *que puissent, sont a currer les pursuivants.* 1642.
+
+[^109]: Corr. *e*.
+
+[^110]: Corr. *leit*.
+
+[^111]: *tous autres peschés sont* (Houard).
+
+[^112]: Or *nee*.
+
+[^113]: Corr. *mesne*. The action *de medio*.
+
+¶20 *Ch. VII. As queux Action Dappeler est done.*
+
+¶21 Action dappeler nest mie done ouelement a tuz, mes al actioun de t*ra*ison est receivable
+chescun a qi traison est fete forp*ri*s ceaux q*e* ne sunt recevables en nule actioun. Al appel de
+arsoun est chescun recevable a qi le damage e le p*ro*priete de la chose arse estoit. Al appeal de
+homicide soleient tuz parentz tuz affins e tuz alliez recevables, mes lapel del espouse al occis est
+recevable devaunt tuz autres. E ne mie de totes les espouses, mes de cel soulement en qi braz qest
+ataunt adire cu*m* en qi seisine il esteit occis, car sil eit eu plusours fem*m*es espouses, e totes
+furent en pleine vie en le tens de sa occisio*n*, cele nequedent est recevable devant totes les
+autres q*e* il dereinem*en*t tint cum pur sa femme, tut ne fut ele sa femme de droit, e ceo est por
+ceo q*e* a la lei court napent nient detrier quele fu sa femme de fet e quele de droit, e les
+appealx de touz autres su*n*t suspendables pendaunt lappel recevable. Apres lespouse est appel de
+filz einzne legitime al occis recevable devant tuz autres. Legitime est dist, car bastard nest mie a
+count*er* p*ar* entre fiz car lei counte celi pur fiz q*e* esposailles le demonstrerent. Apres
+lappel del fiz einzne solent lappel de lautre p*ro*schein del sanc apres li recevable et issi de
+degre en degre par droite ligne de cosinage descendant; e si li sanc defailli en cele ligne adunq*e*
+furent recevables ceus de lignes collaterals, ou les affins ou sanc failli solu*m* les degrez de
+figures de consanguinite e daffinite, e p*ri*ncipalment en la ligne dever le pere. Mes lapees[^114]
+de homicide fu restreint p*ar* le Rei Henri le premer jesqes es quatre p*ro*scheines degrez el
+sank.[^115] E si ascun dedienz lage de xxj. an appele, li defendaunt ne lestovera ja de respoundre a
+si haute actioun einz ceo qil eit passe cel age, e pur ceo sunt tieux appealx **[51]** suspendables
+jesqes ataunt q*e* audeus[^116] les p*ar*ties soient de plener age, si le noun age soit allegge en
+jugement en fourme de excepcioun.
+
+¶22 Appeller pount hom*m*es e fem*m*es, clers e lais, enfa*n*z e autres de quele condicion qil
+soient, forp*ri*s ceaux q*e* ne sunt mie recevables en actions. E tut soit q*e* plusours appellent .
+j . soul nequedent est recevable a la continuance, e cel pendant sunt autriz suspendables, e en tuz
+cas sunt les appealx vers les accessoires suspendables penda*n*t lappel v*er* le p*ri*ncipal j. ou
+plusors.
+
+[^114]: Corr. *lappel*.
+
+[^115]: We find no trace of any such legislation.
+
+[^116]: Corr. *ambideus*.
+
+¶23 *Ch. VIII. Le Proces de Exigende.*
+
+¶24 Al p*ri*mer countie nappent nient plus a fere al corouner forq*e* de entrer les pleges q*e*
+p*ro*prement sunt meinp*er*nours e de comaunder q*e* lemp*re*igne les appelez e tutes lur
+possessions e lur biens en la main le Roi solont ceo q*e* avant est dit. E sil soient p*ri*s soient
+gardez jesqes a due deliv*er*aunce, e sil ne soient trovez e lactour veigne a lautre countie e
+recite soun appel ou ses appeals, adunq*e* sunt tieux appellez soulement demaundables e
+triables[^117] p*ar* lur nouns, e lur nouns dunt il sunt plus conus come une foiz demaundez qil
+viegnent a la pees le Roi. Car si ascun soit appelie cu*m* le fiz soun pere e eit autre surnoun conu
+p*ar* taunt est lappel vicious e p*ar* conseqent abatable al p*er*il del actour. Al tierce countie
+en meisme la manere com p*ar* deuz foiz demaunde, e al q*ua*rt countie cum p*ar* iij. foiz demaunde,
+al quel countie si les appellez ne se p*re*sentent en jugement nen soient pris a main de les aver
+avant al p*ro*schein countie soit jugement rendu sur lur contumace p*ar* les corouners, e ceux qi
+p*ar*ru*n*t avant jugement rendu soient meintenaunt liveres a la gaole ou il leient[^118] receuz
+saunz difficulte de fins ou de preiere.[^119]
+
+[^117]: Corr. *criables*.
+
+[^118]: Corr. *seient* (?)
+
+[^119]: *ou de payer*, Houard.
+
+¶25 **[52]** *Ch. IX. De Gaole e des Gaolers.*
+
+¶26 Gaole nest autre chose q*e* comun p*ri*soun. E si com lepre est une maladie revillaunt cors de
+hom*m*e taunt q*e* il nest mie suffrable a demoerer entre senz genz, aussi est pecche mortel une
+manere de lepre q*e* fet lalme abhominable a deu e la del p*ar*t[^120] del com*m*un de totes seinz
+gentz. E pur quoi les innocens ne soient mie entochez de lur pecchez ordenes fure*n*t gaoles en tuz
+countiez pur mettre einz mortiels pecheors dattendre illoec lur jugementz es cas ou li peccheour
+fussent nie*n*t notoires. Deuz maneres sunt de p*ri*soun, com*m*une e p*ri*vee. Chescune comun
+p*ri*son est gaole e nul nad garde for le Roi. Prison privee est autri p*ri*son dunt chescun list
+deschaper q*e* fere le poet, savve qil ne face autre trespas en leschape. En comun p*ri*son nest nul
+emp*ri*sonable forq*e* pur pecche mortiel e de ceo fu defendu p*ar* le Roi Henri le tierce q*e* nul
+ne levast deners pur nul eschap en la terre le Roi einz ces[^121] q*e* leschap fu juge en eire des
+justices le quele peine p*ec*uniele ou corporele fust agardable ou noun. E pur ceo q*e* defendu est
+q*e* nul soit pene avant jugement, voet droit q*e* nul ne soit mis entre v*er*mine nen puriosie nen
+lu orrible ne p*er*illoutz nen euue nen oscurete nen autre peine, einz list ben a gaolers defirger
+ceaux dunt il se doute, sauve q*e* les fierges ne poissent mie plus de xij unces, e de efforcer
+lagard a ceux qi sunt[^122] en la gaole violence, outrage ou trespaz.
+
+[^120]: *et la doit parter*, Houard.
+
+[^121]: Corr. *ceo*.
+
+[^122]: Corr. *funt*.
+
+¶27 *Ch. X. Des Plevisables.*
+
+¶28 Ascuns appellez de mortel pecchiez sunt q*e* tut ne soient il meinp*er*nables de droit, p*ar*
+abusion neqedent est suffert qil sunt liverables p*ar* bail einz ceux qil viegnent en la gaole,
+nomeement les appellez de homicidie, robberie, larcin e **[53]** homsokne, ou hors de la gaole en
+cas ou li Roi troeve p*ar* enqueste q*e* il sunt appellez a tort, e pur tieu cas fu li bref trovie
+de odio et atia. Ceux qi sount conde*m*pnez a corporele peyne, ne sunt mie plevisables ne metables a
+meinp*ri*se einz ces[^123] qil ensoient alleggez par fin de peyne peccuniele.
+
+[^123]: Corr. *ceo*.
+
+¶29 *Ch. XI. De Lappel de Majeste.*
+
+¶30 Des crimes de Majeste ne de faussonerie ne de rien q*e* touche le droit le Roi ne surt nul
+appeal mes accions ou enditemenz.[^124] Par esclaundres de sodomie nassentirent unqes nos aunciens
+peres q*e* len les monst*ra*st en manere daccions p*ar* accusementz nenditemenz ne nule manere de
+audience nassentirent destre done pur la g*ra*nt abhominacion del pecchie, einz ordenerent q*e* es
+pecchez notoires saunz respit fuissent jugez e les jugemenz forniz e en nient notoires pecchez sen
+teust chescune langue.
+
+¶31 De la machinacioun en la mort le Roi e des autres especes de majeste ver le Roi t*er*rien se
+funt accusementz mes ne mie enditemenz, car chescun feal le Roi q*e* ensoit se deit hastier pur fere
+en la monst*ra*nce au Roi si q*e* il ne soit p*ri*s ne rep*ri*s pur sa longe demoere e trop de
+targe.[^125] En queus cas les encusez sunt p*er*nables e en plein p*ar*lement die laccusour p*ar* li
+ou p*ar* s*er*jaunt solom ceo q*e* monstre fu en cel cas en le tens le Roi Edmund en cestes
+paroles—Rocelin, ici, dist Walegist illoec, q*e* a tiel jour tiel an del regne de tiel Roi, en tiel
+leu, vient celi Walegist a cesti Rocelin e li trova[^126] de estre en conseil e en eide ensemblement
+ovesq*e*s Atheling, Thurkild, Balbard e autres, de fere poison ou entouche pur occire nostre seignur
+le Roi Edmund, ou en autre manere par coup felonessement, e a ceo fere furent entre jurez a ceo
+counseil *con*celer e a ceo felonie issi fornir solom lur poer.
+
+[^124]: No stop in MS.
+
+[^125]: Corr. *tarde*.
+
+[^126]: This word seems wrong.
+
+¶32 **[54]** *Ch. XII. Lappel de Faussonerie.*
+
+¶33 Cest pecchie en fet nient notoire se monstre p*ar* faus bref ou p*ar* faus monoie trovie en
+ascun possession. E tut soit q*e* iij. p*er*sones soient necessaires en jugement en cest cas
+neqedent dist Ordmar[^127] q*e* possessours de mauveistie sunt doffice de juge chaceables a
+respoundre del title de lur possession q*e* nen est mie en tuz cas. E si ascun soit q*e* nel voille
+dire en jugement, adunq*e* iert retornable a la gaole e trestuz ces biens p*er*nables en la mein le
+Rei e recevables, sicom en totes c*ri*minals accions attamez p*ar* appeals ou p*ar* enditemenz; mes
+en venials acciouns soloient tieux contumax estre condempnez p*ar* non respons aussi bien cum p*ar*
+lur respounz e lealment atteinz. E si ascun die qil y avint bien loialment e ne seit p*ar* qi, ne
+nul ne se p*ro*fre countre li de p*ro*ver laffirmative del accioun, adunq*e* appent al possessour a
+p*ro*ver laffirmative de soun responz. E si ascun die qil avint p*ar* c*er*teine hom*n*e seit cum
+apres jert dit.
+
+[^127]: *est ordeigne* (1642 and Houard).
+
+¶34 *Ch. XIII. De Apeals de Traison.*
+
+¶35 Traison se monstre p*ar* appeals en ceste manere solom ceo q*e* fu trove en vieus roulles del
+tens le Roi Alfred—Bardulf, ici, appele Dorling, illoec, de ceo q*e* cu*m* meisme celi Dorling
+estoit lallie cesti Bardulf, vint cesti Dorling tel jour tel an e *cet.* e la femme cesti Bardulf
+durant lalliaunce porruist, ou soun seal faussea, ou tiel autre mauveiste fist. Ou issi—Hakon son
+pere ou soun autre p*ar*ent ou seignur ou lallie celi Dorling occist. Ou issi—demoera en eide ou en
+counseil ovesq*e*s Saffrei ladv*er*saire cesti Bardulf, en plee q*e* toucha p*er*te de vie ou de
+menbre ou de t*er*rien honur. Ou issi—soun counsail ou sa confession descovr*i*. Ou issi—p*ar* la ou
+ili devoit av*er* loial enroullement dendreit de tiel plee, meismes celi Derling fausement enroulla
+a sa desheriteson **[55]** ou autrement a son damage. Ou issi—par la ou illi mist en soun lieu en
+tele p*ar*ole p*ar* deva*u*nt tieux juges pur gaigner ou pur p*er*dre e li dust aver fet loialte, la
+p*er*di il p*ar* sa defaute, ou p*ar* sa folie, ou negligence, ou collusion, ou rendi la demande ou
+tiel autre mauveiste li fist. Ou issi—p*ar* la ou il dist[^128] aver accuse[^129] ou essoneie tiel
+jour e c*et.*, la li lessa il p*er*drei del possession ou tiel autre chose p*ar* sa defaute. Ou
+issi—p*ar* la ou il dust loialment p*ro*nu*n*cie pur li en tiel cas, e com mesme celi Dorling
+malement li counsela ou pur li p*ro*nuncia en tiel point. E puis issi:—cele t*ra*ison li fist celi
+Dorling felonessement cum feloun, e t*ra*it*er*ousement come t*ra*itre; e si len voille dedire prest
+est cesti Bardulf del p*ro*ver sur li p*ar* soun cors, ou sicom hom*m*e mahaigne, ou a femme, ou a
+clerk appent de p*ro*ver.
+
+¶36 E tut soit q*e* quis seit a ascuns q*e* nestovereit a nul actour a monstrer la p*ro*eve de sa
+action einz ceo qele fust dedete de sa p*ar*tie adv*er*sie, pur haster droit neqedent est cele usage
+suffert sicome en cest cas siuaunt e en autres. Soit q*e* ascun viscounte ou autre mette sus a autre
+hom*m*e plegeage ou meinp*ri*se, e cil le dedie, al actour appent a dire q*e* a tort le dedist, e
+pur ceo a tort, car en tiel an, tel jour, e cum devaunt tel e tiel, devient le plege tiel de soun
+gre e a ceo p*ro*ver ad siute e deresne. Pur hastier droit est suffert q*e* lactour die en la
+monst*ra*unce de sa pleinte issi—e sil le dedie e *cet.*—car en tele manere se haste droit plus q*e*
+suffrir p*ri*mes le respons de la p*ar*tie adv*er*se e puis descendre a cel proffre p*ar*
+replicacion.
+
+[^128]: Corr. *duist*.
+
+[^129]: Corr. *excuse*.
+
+¶37 *Ch. XIV. Le Appel de Arsoun.*
+
+¶38 Les appeals darsouns se funt en tele manere—Cede, ici, appelle Harding, illoec, ovesq*e* les
+surnouns, de ceo q*e* cu*m* meme cesti Cede avoit une meeson ou plusours, ou j. tas de **[56]** ble,
+ou un moillon defein,[^130] ou autre manere des biens en tiel lu, ou issi—p*ar* la ou Weland pere ou
+p*ar*ent cesti Cede estoit en tiel lu tel jour e c*et*, la vient celi Harding e en la dite meeson
+mist le fieu & le dist Weland art laenz le quel qil en morust ou noun. Ceste arson li fist celi
+Harding felonessement e c*et.*
+
+[^130]: *ou molin, ou fein*, Houard.
+
+¶39 *Ch. XV. De lappel de Homicidie.*
+
+¶40 Del pecchie de homicide sunt les appeals tieles. Knotting, ici, appelle Carling, illoec, de ceo
+q*e* cum Cadi pere, frere, fiz, ou uncle cesti Knotting estoit en la pees dieu e la pees nostre
+seignur le Roi en tiel lu, la vient mesme celi Carling e le dit Cadi tel jour, tel an, e c*et* de
+une espie, ou dautre man*er*e nomee brocha p*ar* mi le cors ou tiel plaie li enfist en tiel endroit
+del cors, dunt il estoit plus prees de la mort e plus loinz de la vie; ceste occision li fist il en
+assaut p*ur*pense felounessement e c*et.* Ou issi—de une hache, ou coignee, ou de pere,[^131] ou de
+baston le dit Cadi feri en la test ou aillours, de quel coup il morust tiel jour tel lu et c*et.* Ou
+issi—p*ar* la ou mesme celi Cadi estoit feru en tiel endroite del cors de coup curable, ou tieu
+malon ou autre blesceure curable avoit, dunt il se mist en la cure cesti Carling, qi se dist estre
+mestre mire de p*ra*ctike, la vient cesti Carling e la gareison le dit Cadi emprist, e p*ar* sa
+folie, negligence e c*et*, tiel jour e c*et*, felonessement le occist. Ou issi—li sustret sa
+sustenaunce, p*ar* quei tiel jour e c*et* li occist. Ou issi—taunt delaia sa deliv*er*aunce a fere
+p*ar* quei il le tua. Ou issi—le pendi e felonessement loccist. Ou issi—comaunda ou envoia ou fu en
+leide ou en la force ou recetta. Ou faussement jugea Raghenild, q*e* p*ri*merment atteint les xij.
+faus jurours tesmoins qi pendirent Godrun soun mari a tort par xxiv. jurours, q*e* pus p*ar* divers
+appeals pendi le p*ri*mers xij. jurours. Ou issi—tant li pena pur fere **[57]** li conoistre e de
+devenir p*ro*vour, qil se conust fausement aver pecchie ou nient ne peccha, e li fist appeller
+innocenz de c*ri*m, si q*e* en Carling ne remist q*e* ceste Knotting ne fu jugee a la mort. Ou
+issi—p*ar* la ou cesti Knotting gist mahaigne countre lit, ou fu countrez, ou si joesnes, ou si
+veuz, ou si malades q*e* il ne poeit aler, la vient celi Carling e cesti Knotting porta ou caria de
+tiel lu tiel jour e c*et.* jesqes en tele euue, fossie, pus, marlere ou desert e illoec le geta, e
+issi lessa saunz eide e sustenaunce, si q*e* en li ne remist q*e* il ne fust illoec mort de feim e
+de disete. Cest mauueistie li fist il felounessement cum feloun e c*et.*
+
+[^131]: Corr. *piere*.
+
+¶41 *Ch. XVI. Les Apeals de Roberie e de Larcin.*
+
+¶42 Les apeals de robberie sunt tieux: Osmu*n*d, ici, apele Saxemund, illoec, de ceo q*e* cum cesti
+O. aveit un cheval de tiel pris, la vint celi Saxemund e del cheval li robba tiel jour e c*et.*, ou
+de tant dargent, ou de tiel garnement de tiel p*ri*s, felonessement e c*et.*, ou ses ij boefs de
+tiel pris ou dautre man*er*e de chatieux de tiel pris e c*et.*, ou les dits biens issi robbez
+recetta, ou fu en leide ou autreme*n*t consentaunt. De larcin issi—Athelwold, ici, apele Osketel,
+illoec, de ceo q*e* cu*m* cesti A. aveit ces biens nomement e c*et.*, e ceus biens larcenousement
+cum lierre li embla e c*et.* En cestes actions courre*n*t ij droiz, le droit de la possessioun cum
+est de chose robbe ou emble hors de la possessioun celi q*e* rien nad el droit de la p*ro*p*ri*ete,
+cu*m* est de chose prestee, baillee ou lesee, e le droit de la p*ro*p*ri*ete, com est de chose
+emblee ou robbe de la possessioun celi aqi la p*ro*p*ri*ete de la chose est.
+
+¶43 **[58]** *Ch. XVII. De lappel de Homsokne.*
+
+¶44 De homsokne sunt tieux appeals: Athulf, ici, apele Colgru*m*, illoec, de ceo, q*e* cu*m* cesti
+A. estoit en tiel lu en la pees e c*et.*, la vient celi C. soun dist oustiel a force e as armes
+assailli e en tiel droit[^132] brisa, ou tel autre violence ifist felonessement e c*et.*
+
+[^132]: *endroit* (Houard).
+
+¶45 *Ch. XVIII. Lappel demprisonnement.*
+
+¶46 E a lappel denp*ri*sonement ici:[^133] Darling, ici, appelle Wloc, illoec, de ceo q*e* cum cesti
+e c*et.*, la vint ceste Wloc e le dist D. prist e de illoec le mena iesqes en tiel lu, ou il tel
+jour e c*et.* le mist en ceps ou enfirgez, ou en autre peine, ou en encloustre de cel jour iesqes a
+tiel jour e c*et.* Ou issi—e countre suffisaunte meinprise offerte pur li en cas plevisable retient,
+ou apres jugement rendu de sa deliv*er*aunce—de tel houre iesqes a tiele. Ceste felonie li fist e
+c*et.*
+
+[^133]: Corr. *issi*.
+
+¶47 *Ch. XIX. Lappel de Mahim.*
+
+¶48 De mahaim sunt tieux: Umberd, ici, apele Maimound, illoec, de ceo cu*m* e c*et.* la vint le dist
+M. currant de assaut p*re*pense e de tele manere darme, le pie ou le poin le dit Umberd coupa, ou de
+j. tiel baston la sum*m*a en la teste dunt il li enfondra le tet de sa teste, ou de j. pierre li
+feri hors troiz denz devaunt dunt il li mahaima. Cest mahain li fist il felon e c*et.*
+
+¶49 *Ch. XX. Lappel de Plaie.*
+
+¶50 De plaie sunt tieux appeals: Briming, ici, appelle Olof, illoec, de ceo q*e* cum e c*et.*, de
+tiele arme li feri e nauffra en tel endroit del cors, du*n*t la plaie conteient taunt delaour taunt
+de longour e taunt de p*ro*fundesce. Ceste plaie li fist il felon e c*et.*
+
+¶51 **[59]** *Ch. XXI. Appeal de Rap.*
+
+¶52 Appeal de rap se fet en ceste manere: Arnebourgh, ici, appele Athelin, illoec, de ceo q*e* cum e
+c*et.*, la vint celi Athelin e ceste *Arnebourgh* abati aforcea e purrust maugrie felon contre la
+pees. E pur ceo q*e* chescun rap ne soloit mie estre tenu pecche mortiel nestoit nule tiel appeal
+covenable si ele ne dust[^134] e soun pucelage li toli.
+
+[^134]: Corr. *dist*.
+
+¶53 *Ch. XXII. Des Pecchiez criminals a la suite le Roi.*
+
+¶54 Plusours sunt qi point ne querent absolucion tut eient pecchie ver lur p*ro*eine mortelement. E
+por ceo q*e* le Roi est tenu de soun office achastier tieux a sauvacioun, soloient les Rois errer de
+vij. anz en vij. p*ar* touz paiis en soun Reaume por enquere solom ceo q*e* avant est.[^135]
+Cestre[^136] ceo en eide de celes eires furent corouners troviez, tourns de viscountes, veuues de
+f*ra*nc pleges e autres enquerours, pur enquere de tieux peccheours sicom dist est. Mes pur ceo q*e*
+ascuns sunt atort esclaundrez p*ar* quoi q*e* ne fet mie a crere mesdisaunz ne a la veine voiz del
+poeple, ordena le Rei Henri le premer q*e* nul ne fust pris nenp*ri*sonie pur esclaundre de pecchie
+mortel, einz ces[^137] q*e* il en fust enditee p*ar* serement des p*ro*deshomes p*ar* devant tieux
+q*e* fuissent auctorizes de tieux enditemenz resceivre. E adunq*e* ap*ri*mes fussent p*er*nables, e
+cors e biens al foer des appellez e gardables en p*ri*soun tauntq*e* lur enfamie en fust purge p*ar*
+devant le Roi ou ces com*m*issaires.
+
+¶55 Del crim de maiestie en nule espece ne sourt enditement forq*e* de heresie e de reneire, dunt si
+ascun ensoit enditee e soit mene en jugement, si ert lenditement p*ro*nu*n*ciable pur le Roi p*ar*
+ascu*n* de soun poeple en ceste manere, solom ceo q*e* trovie est es vieuz roulles des Rois
+auncienes.
+
+¶56 Je dis Sebourgh, illoec, est defame de bone gent del pecchie de heresie, pur ceo q*e*le de mal
+art e creau*n*ce **[60]** defendue, e p*ar* charmes e enchauntemenz toli a Brightiene sa voisine tel
+jour e c*et.*, la flour de sa c*er*voise, p*ar* unt ele enp*er*di la vente, issi q*e* jugement ne se
+face de meins de iij. p*er*sones. Ou issi: Nolling, illoec, est defamie de bons giens q*e* atiel
+jour e c*et.*, reneia il son baptesme e se fist circumcire e devient jeu, ou sarasin, ou adora ou
+sac*ri*fia a Mahoumet en despit de dieu e en dampnacion de sa alme. Cest pecchie fest il
+felonnessement e c*et.* E pus issi en chescun cas semblable pur le Roi. E sil ne[^138] voille dedire
+prest siu del p*ro*ver sur li pur li Roi com appent al Roi de fere, cest assavoir al foer denfaunt
+de denz age. De faussonerie issi je dis pur le Roi q*e* Wymund, illoec, est defamie e c*et.*, de ceo
+qil tiel jour e c*et.*, fausa le seal le Roi ou sa monoie en tele espece ou tiele e c*et.*
+
+¶57 De t*ra*isoun cessent ore enditemenz. De arsoun issi: je dis e c*et.*, qe Seburgh, illoec, est
+defamee e c*et.*, de ceo a tel jour e c*et* en tele meesoun ou biens mist le fu e c*et.* De homicide
+je dis e c*et.* de tiel arme feri Aiold en tiel endroit del cors, p*ar* quel coup il occist. Les
+degrez accessoires sunt monstrables apres les p*ri*ncipals solom lur droit.
+
+¶58 De larcin en ceste manere: jadis[^139] q*e* Cutberd, illoec, est e c*et.*, tiel hom*m*e, conu ou
+desconu robba de soun cheval ou dautre manere de bien e c*et.*, ou larcenousement embla, ou al
+pecchie de tiel larroun conu, ou de larrons desconus fu assentaunt p*ar* prise de thefbote, qest
+reschat de larcin, qil prist a esci*en*t pur li soffrir a tele foiz passer, ou pur estoper sute, ou
+pur p*ro*curer a tort sa sauvacioun e c*et.*
+
+[^135]: Supply *dist*.
+
+[^136]: Corr. *Estre*.
+
+[^137]: Corr. *ceo*.
+
+[^138]: Corr. *le*.
+
+[^139]: Corr. *je dis*.
+
+¶59 **[61]** *Ch. XXIII. Des Pechez personels a la suite le Roi.*
+
+¶60 Venial pecche se devise en ij. menbres; dunt lun sestent as p*er*sones, e laut*re* al biens. Li
+pecchie venial q*e* sestent as p*er*sones est devisable en gros pecchiez, e en menuz. E tut soit
+q*e* li Roi eit conoissa*n*ce des pecchez toutz mat*er*ieux, labsolucion des gros pecchiez venials
+p*er*sonels retient le Roi a sa juresdictioun, e la conoissaunce des menuz relest il a touz f*ra*ncs
+homes qi unt court sur lur mesnee. E Athelbrus dist touz ceux estre de sa meisnee q*e* furent
+resceaunz en so*n* fieu. E sur cele devision des pecchiez ad le Roi devisee sa pees issi q*e* tieux
+seignurages e baillifs eient le guiement de la pees es menuz pecchez.
+
+¶61 Li pecche venial q*e* sestent as biens, est aussi devisable, et sestent lun menbre as biens
+moebles. Le p*ri*mer se fourche car de xl. s. ou de xl. soudees en aval se conoist chescun qi court
+tient, en annoi[^140] taunt soul les Rois.
+
+¶62 Les venials pecchez p*er*soneles sont ceaux:—p*er*jurie dunt len[^141] est foi mentu ver le Roi,
+e p*er*jurie des nient ministres, les pecchez mortels nent moustrez felounessement, enp*ri*sonement,
+mahaim, plaie, bat*er*ie moustrez saunz appeals, alienaccioun de veu tresor trovie, disseisine,
+reddisseisine, plusours autres.
+
+¶63 Les demostraunces des p*er*sonels pecchez venials infamatoires sunt mostrables a la sieute le
+Roi en ceste manere: Je dis pur nostre seignur le Roi q*e* ci illoec est p*er*jurs e fei mentu ver
+le Roi, pur ceo q*e* p*ar* la ou mesme cesti si est ou esteit le chaunceler le Roi, e fu juree qil
+ne verroit,[^142] venderoit, ne delaiereit droit ne bref remedial a nul pleintif, mesme cesti a tel
+jour e c*et.*, vea a tiel tiel bref datteinte, ou tel autre bref remedial, e meins ne li voloit
+g*ra*untier q*e* p*ur* d*e*mi marc e c*et.* Ou issi—p*ar* la ou il fu soun juge assigne e fu juree a
+faire dreit e c*et.*, delaia droit en tiel manere ou en tiel, ou tel court sift[^143] ou tel
+jugement, ou en tiel autre point de tele p*er*tes ou tele peine relessa, ou **[62]** tiele
+jurisdictioun porprist sur le Roi e se fist juge, ou corouner, viscounte, baillif, ou tel autre
+ministre le roi saunz garaunt. Ou issi—p*ar* la ou il fu chaunceller del eschecqer e c*et.*, vea a
+tel afere acquitaunce de taunt qil avoit paie al eschecqer de la dette le Roi souz le seal del
+eschecqer, ou delaia de fere aquitaunce de tiel jour iesqes a tiel, ou ne volloit fere aquitaunce
+einz ceo qil achatast por taunt. Ou issi—de ceo qil ti*en*t del[^144] plee cou*n*tre le deffens le
+Roi e en p*re*judice de la dignete de sa coroune, de sicom a nul juge eccl*e*siastre nappent a nul
+plee seculer tenir forq*e* de testament e de mat*ri*moigne, en p*re*judice del poer le Roi. Ou
+issi—destourba le fornissement de tiel jugement, ou sursist del fere p*ar* mauveise negligence ou
+consence. En ceste manere sunt les p*re*sentemenz most*ra*bles a la sieute le Roi des p*er*sonels
+torz de tuz ministres le Roi g*ra*ndz e petiz, e ausi vers autres meint[^145] ministres de touz
+tortz fetz au Roi p*ar* ceus q*e* li unt jure feautie.
+
+[^140]: Corr. *amont*.
+
+[^141]: Corr. *veeroit*.
+
+[^142]: Corr. *lun*(?).
+
+[^143]: Corr. *fist* (?). This passage is corrupt.
+
+[^144]: Corr. *tiel*.
+
+[^145]: Corr. *nient*.
+
+¶64 *Ch. XXIV. De Trespas venials a personels Soutes.*
+
+¶65 As ceaux q*e* unt actioun e ne vollent mie suire a vengeaunce socourt droit p*ar* pleintes des
+trespas pur recov*er*er damages. De trespas neqedent distinctez ou de trespas fet as p*er*sone de
+hom*m*e ou as chatieux. E si a la p*er*sone chescun ad actioun a qi le trespass est fet, forp*ri*s
+ceaux q*e* unt nule actioun sans lur gardein. E si as biens, destinctez si p*ro*pres ou communs. Si
+p*ro*pres distinctez si p*ro*pres a hom*m*e ou p*ro*pres a autre chose, sicom a la coroune ou a
+ascun eglise. Si a hom*m*e, distinctez si a hom*m*e f*ra*nc de soi ou a hom*m*e engarde. Si a homme
+f*ra*nc de sei il ad sev*er*ale action. E si p*ro*pres a autre chose engarde, al gardein appent
+lactioun qi q*e* unqes le **[63]** soit p*ar* successioun ou de conquest. Si a hom*m*e engarde, al
+gardein appent la sieute ou al p*ro*schein ami parent affine ou lallie, el noun ou al oeps celi qest
+en garde. De com*m*uns biens ne tient lu nule sev*er*able actioun. E par ceo des biens as gentz de
+religioun appent laction al chief de la meesoun en soun noun pur li e pur son covent, ou el noun de
+celi qi est en sa garde si laction soit p*er*sonele veniale. E si ad difference p*ar* entre mortels
+actions e veniales en taunt q*e* en morteles app*en*t a fere p*ri*merement suite ver les
+p*ri*ncipaux singulerement e pus ver les accessoires; e en veniales actions de p*er*sonels t*re*spas
+appent acumprendre trestuz en une pleinte a une foiz en commun les p*ri*ncipals, les comaundours,
+les conspiratours, e les autres accessoires, si q*e* len ne recoevre plusours amendes de j. trespass
+p*ar* pluralite des pleintes; nul des accessoires neq*e*dent niert tenu a respoundre al actioun einz
+ces[^146] q*e* ascun p*ri*ncipal eit respoundu ou soit condemme p*ar* contumace.
+
+¶66 Les p*er*sonels trespas soloient estre oiz e t*er*minez es courtz de meisme les fieus, e
+adunq*e* se firent les attachemenz p*ar* les cors des peccheours, e les soloit len retenir e mener
+en jugement sil ne fussent meinpris saunz offendre droit.
+
+¶67 Li bref remedial de trespas voet seurte de suire, q*e* nul ne poet trov*er* qest en garde sanz
+son gardein, pur ceo qil ne se pount obliger daquint*er* lour pleges. Si ascuns neqedent deveignent
+pleges de sieure en tieux cas de lur gre il sunt a ceo rescevables, mes cil cheent p*ar* taunt en
+damage pur noun suite, il naverent nul recoverir v*er* le **[64]** p*ri*ncipal. Seurte de suire se
+fet en plusors maneres:—ascun foiz p*ar* pleges si com est de ceux q*e* les perjurent[^147] trouer;
+ascun foiz p*ar* fiauncer si com est de foreins e de povres qi nu*n*t poer a trover pleges
+duzeines;[^148] e ascuns foiz p*ar* les cors des pleintifs sicom est dappellours qi nu*n*t autre
+sieurte q*e* les iiij. murs de la gaole. E pur les duresces q*e* lem soloit fere as cors de
+peccheours en p*er*sonels pecchiez venials, ordena le Roi Henri le premer q*e* les len attache
+p*ri*merem*en*t p*ar* les cors jesqes ataunt qil se justicent p*ar* meinp*er*nours, e sil ne soient
+troviez, ou sil naquitent les meinsp*er*nours, adunq*e* sont il naamables p*ar* lur fieus a la
+vaillaunce de la demaunde, e sil facent adunq*e* defaute a du*n*c sunt les fieus liverables as
+pleintifs a tenir jesqes a due satisfactioun p*ar* renable este*n*te sil avant ne sei justicent de
+estre adroit.
+
+¶68 Des plegges notez q*e* ceux sunt pleges de suire p*ar* queux pleintes safferment, e ceaux sunt
+pleges q*e* plevissent autre chose qi[^149] cors de hom*m*e, car tieux ne sunt mie p*ro*prement
+pleges, einz sunt meinp*er*nours, pur ceo qil supposent q*e* tieux plevissables sunt liverez a eus
+par bail, cors pur cors.
+
+¶69 Commune demonst*ra*unce des pleintes veniales comencent en ceste fourme—Ceo vous monstre A. q*e*
+ci est, q*e* B. q*i* illoec est, atort delaia soun droit par une faus essoine q*e* il geta tiel jour
+en tiel lu e c*et* a ces[^150] grefs damages. Les pleintes des trespaz fez countre la pees le Roi
+sunt assez esies a monstre. E les trespas aussi fetz countre la pees des seignurs ou de baillifs.
+
+¶70 E en haine des fauses pleintes ordena le Roi Henri le p*ri*mer qe audience fust vee as pleintifs
+en venials accions, **[65]** e q*e* nul nestoeit respondre si les actors ne eient testmoinage de
+loiale sute p*re*sente.
+
+¶71 En taunt est differe*n*ce p*ar* entre c*ri*minale accioun contier e veniale, q*e* si countor met
+avant paroles criminales si com felonessement com feloun e c*et.*, en les demonst*ra*unces de
+venials accions, p*ar* tant sunt les counties vicious e abateables pur ceo q*e* li juge nad poer
+p*ar* veniale pleinte t*er*miner felonie. E en mesme la manere est countie vicious e abatable
+e[^151] li counte se monstre p*ar* paroles sur le droit de la p*ro*priete sur plee de possessioun ou
+le revers. E ascuns acciouns sunt ou nul counte nappent sicom deseisine redeseisine c*er*tificacioun
+faus jugement e atteinde.
+
+[^146]: Corr. *ceo*.
+
+[^147]: Corr. *purront* (?).
+
+[^148]: Corr. *denzeines* (?).
+
+[^149]: Corr. *qe*.
+
+[^150]: Corr. *ses*.
+
+[^151]: Corr. *ou*.
+
+¶72 *Ch. XXV. De Novele Disseisine Assise.*
+
+¶73 Entre les autres p*er*sonels trespas ne fet mie a oblier a fere mencioun del pecchie de
+disseisine; dunt enp*ri*mers fet aveoir del title purquei len appele cest[^152] lassise de novele
+disseisine.
+
+¶74 Assise en un cas nest autre chose q*e* cession des justices; en autre cas une ordenaunce de un
+c*er*tein, ou rien ne poet estre meins ne plus p*ar* droit. Car pur les g*ra*nz malices q*e* lem
+soloit p*ro*curer en testmoinage, e les g*ra*nz delais q*e* se firent en les examinementz
+excepcio*n*s e attestaciouns ordena Randulf de Glanvill tele c*er*teine assise, q*e* reconussaunces
+e jurees se feissent par xij. jurours des p*ro*scheines veisins. E issi est cel establissement
+appelle assise. El tierz cas est assise p*ro*preme*n*t done pur actioun en iiij. maners des ples
+possessoires; novele disseisine, mortdanc*estor*, drein p*re*sent, e de ut*rum*. Mes celes assises
+sunt appellez petites a la difference des g*ra*ntz. Car lei de fieus tut founde sur ij. droiz, de
+possessioun e de p*ro*p*ri*etie. E si com g*ra*nt assise sert al droit de p*ro*priete, aussi sert la
+petite assise al droit de la possession. E **[66]** purceo q*e* teles petites assises sunt
+p*er*nables es countiez ou les fieus sunt par lestatut le Roi Edward, appele lem tiels actions
+assises; ou p*ur* le gen*er*al assessioun des justices e dautres; ou pur les p*ro*pres nouns de
+teles actiouns.
+
+¶75 Novele est dit a la difference de aunciene, car aunciement soloient les Rois en p*ro*pres
+p*er*sones errer de paiis en paiis pur enquere, oir, e t*er*miner les pecchiez e pur redrescer les
+torz, e ceo q*e* nestoit point attame en teles eires des p*er*soneux trespas fetz avant remist al
+jugement dieu. E puis p*ar* multiplicacioun des pecchez ne poieient mie les Rois tut fere p*ar* eus
+e pur ceo envoie*re*nt il lur comissaires qi sont ore appellez justices erranz, q*e* neunt poer doir
+e t*er*miner nul p*er*sonel trespas forq*e* pur chose attame e nient t*er*minie en la derreine eire
+e pus fete. E dunt pur ceo q*e* disseisine en p*er*sonel trespas pur ceo q*e* lactione ou la
+disseisine est aunciene,[^153] mes si deseisine soit fet pus la dereine eire adu*n*c est ele novele.
+
+¶76 Desseisine est u*n* p*er*sonel trespas de torcenouse toute de possessioun. Torcenouse est dist a
+la differe*n*ce de droiturele q*e* nen est mie pecchie, cu*m* si jeo toille a ma fem*m*e a[^154]
+moun serf ou a autre qi est en ma garde ceo q*e* mien est, ou si com vo*us* me toillez le miene, jeo
+freschement le vo*us* retoille, jeo ne pecchie nient, car jeo en su garanti p*ar* lei naturele, de
+si com tel usage est comun a hom*m*es, bestes, pessons, oisealx e as totes t*er*iens creatures, mes
+ceo ne poi jeo mie fere lendimein ne pus, car si jeo de ma force vous toille chose dunt vous avez eu
+pesible seisine, jeo vo*us* faz deseisine e faz despit au Roi q*ua*nt jeo me defi de soun dreit e
+use force ou jeo deusse user jugeme*n*t.
+
+¶77 Dautre p*ar*t ceo q*e* toilleit me est p*ar* loial jugement del juge assigne, ordeneire, ou
+arbit*ra*ire ne mest mie tolleit torcenousement. Toute est ici pris aussi bien pur deforcement ou
+desturbeance cum pur ejeccioun. Deforcement **[67]** cum si ascun entre en autri tenement taunt cum
+li verroi seignur est al marche ou aillours, e retorne e ne poet aver lentre einz en est deforcie e
+debotie. Destorbaunce com si ascun me destourbe atort de user ma seisine la quele jeo ai euue
+pesible; e ceo purra estre en iij. maners: lun cum qi me vee destresce q*e* jeo ne puisse
+destreindre tenement a ma destresce oblige, dunt jai este seisi avant; lautre cu*m* qi replevist sa
+destresce p*ar* le viscounte ou hundreder torcenousement; la tierce cum si ascun me destreigne si
+out*ra*iouseme*n*t q*e* jeo ne puis moun fieu gaigner ne user duement, en quel cas suffist j.
+destreignour out*ra*ious pur desseisour e pur tena*n*t. Eiectioun cum si ascun me gette de moun
+tenement dunt jeo ai este pesiblement seisi p*ar* descente de heritage ou autre loial title.
+
+¶78 De possession notez q*e* tut droit se tient en ij. menbres; ou el droit de la possessioun ou el
+droit de la p*ro*prietie. E pur ceo q*e* li droit de p*ro*prietie nest jam*m*es t*er*minable p*ar*
+ceste assise, est motoie possessioun[^155] cu*m* cele q*e* tut savoure del droit possessour.
+
+¶79 Li remedie de disseisine ne tient lu de biens moebles ne de rien q*e* ne poet cheir en
+h*er*itage, t*er*re, tenement, rente, avoeson de eglise e de meson de religioun, fraunchises,
+apurtenauntes, e tieux autrez droiz le q*e*l qil soient tenues p*er*petuelement a touz jours, ou a
+c*er*tein t*er*me de vie ou ans solom le contract, aussi bien com de fieu engagie iesqes a tant q*e*
+tiel ou ces heirs rendent taunt a tel tenaunt ou a ces heires.
+
+¶80 Ejection de t*er*me des ans de fieu chest en ceste assise q*e* ascun foiz ment[^156] de lees ou
+de bail ou de preste, e ascune foiz de droit de garde p*ar* le noun age de ascun heir e appent le
+recov*er*ir atenir solom la fourme del cont*ra*ct.
+
+¶81 **[68]** Villenage en cas chiet en ceste assise sicom apres iert dist.
+
+¶82 Presentemenz de eglises cheent en ceste assise com f*ra*nc tenement a ceaux q*e* sount engettez
+ou desturbez de continuer lur seisine dendreit les p*re*sentemenz, e dunt si cont*ra*cts se face
+p*ar* entre ascun donour e ascun purchaceour, tut soit q*e* li purchaceour ne puisse seisi[^157]
+viva*n*t le clerc le doneour institut de leglise, le title neq*e*dent del cont*ra*cte barre
+jalemeins le donour q*e* mes ne purra resortir de p*re*sentir contre la fourme del cont*ra*ct, e cil
+face cil doneour chiet en cest assize, e li evesq*e* oveq*e* qi doune linstitucion a tiel q*e* point
+ne[^158] p*re*sentee p*ar* celi aqi le droit de p*re*sent*er* appent en soun noun demeine.
+
+¶83 En cesti assise cheent aussi donours e purchaceours qi funt cont*ra*cts vicious de fieus e de
+possessiouns, cum est de gardeins e de fermers qi lessent autriz heritages plus loinz q*e* lur
+t*er*me ne dure, en p*re*judice de lur seignur de la p*ro*pretie ou de celi a qi la rev*er*sioun
+appent, cu*m* est de ceaux lessours q*e* unt fieu taille.
+
+¶84 Dautre p*ar*t cheent en ceste pecche les ministres le Roi e autres qi desseisent hom*m*e ou
+com*o*naltie[^159] de f*ra*nchise dunt il sunt enheritez p*ar* loial title, si noun pur defaute,
+abusion ou negligen*ce* de ceaux ou de lur bailiffs a qi les f*ra*nchises sunt. En cest pecchie
+cheent aussi touz attornez qi rendent heritage ou le f*ra*nc tenement lur clientz en jugement, e les
+justices aussi qi a ceo les retournent e les tenaunz ovek, car as attornez nappent nient arendre les
+droiz lur clienz, einz appent a defendre les jesq*e*s a droit jugement. En cest pecchie cheent ausi
+tuz ceaux q*e* funt **[69]** gast, exil ou destruction en fieus outre ceo q*e* nen est avouable de
+droit; einz ceaux qi sunt[^160] assignez ou li feffme*n*t de eux meimes ou de lur auncestres fet
+mencion forq*e* des heirs, e ceo poet estre en ij. maneres ou as heirs gen*er*alment ou as heirs
+especials nomez sicom en fiez talliez ou nient nomes sicom es mariages.
+
+¶85 Ceste actioun poet sure totes genz hom*m*es e fem*m*es, clers e lais, enfauns e autres de quele
+conditioun qil soient, as queux lei nel defent.
+
+¶86 Defendu est as serfs asure ceste accioun taunt cu*m* il sunt en la garde lur seignur saunz lur
+gardein, e en meme la manere as femmes espouses e as tutz autres qi en garde sunt, e as ceaux qi
+ne*n* fure*n*t unq*e* tenaunz en lur noun demeine, nomeme*n*t en lur noun demeine sure.[^161] Droit
+defend aussi la suite as ceaux qi autre foiz se sunt retrez de meime lactioun en jugement ou unt
+relessie e quite clame lur droit.
+
+¶87 E notez q*e* retrere e sutrere nest mie j. Retrere se poet hom*m*e de ij. choses, de soun bref e
+de sa actioun, mes de lun ne del aut*re* ne se poet len james retrere si len nel die ap*er*tement,
+car p*ar* atturne nel porra nul dire. Mes sustrere poet chescun actour p*ar* li ou p*ar* son
+atturnee, le quel qil soit p*re*sent en court ou absent. E dunt, tut soit q*e* ascun ne voille suire
+sa pleinte pur ceo ne sei retret il mie de sa actioun qil ne puisse resortir a novele bref e a
+novele pleinte, sil ne die en jugement qil se retret del actioun.
+
+¶88 Ver queux tient lu ceste remedie; ver le disseisour j. ou plusours, ver tuz ceux qi lur venent
+en force e en eide.
+
+[^152]: Supp. *assize*.
+
+[^153]: *Donque pur ceo, que le disseisin ou le personall action fuit fait avant ceo, le action ou
+  le disseisin est auncient*, Houard.
+
+[^154]: Corr. *ou*.
+
+[^155]: *assise qui est de notoire possessioun*, Houard.
+
+[^156]: Corr. *vient*.
+
+[^157]: Corr. *ne puisse presenter*.
+
+[^158]: Corr. *nest*.
+
+[^159]: Here the MS. begins a new paragraph.
+
+[^160]: Corr. *funt*.
+
+[^161]: Corr. *nomement en le noun lur seignur*.
+
+¶89 **[70]** *Ch. XXVI. De Vee de Naam.*
+
+¶90 Une accioun mixte[^162] founde sur p*er*sonel trespas accrest as genz torcenousement naames qest
+appelle de naam. E pur quei nul ne passe[^163] sa robberie ne son larcin covrir p*ar* naam, fet
+assavoir q*e* naam est, la division de naam, q*e* poet naamer, q*ua*nt, ou de queles choses, ou naam
+est metable, e del vee.
+
+¶91 Naam nest autre chose q*e* renable destresce. Renable destresce est a la vaillaunce de
+droiturele demaunde saunz autre vice car droit nanomie[^164] nul outrage.
+
+¶92 Deus maneres sunt de naam. Naam mort sicom de blez, vins, e autres tiez chateaux, e naam vif,
+sico*m* de hom*m*e, beste, e tiels vives choses. Naamer ne poet nul qi a ceo fere nen est garanti
+p*ar* lei, ou p*ar* especi all fet; par lei, sico*m* pur damage fesant, e pur dettez e contract de
+foreins, car foreins sunt naamables p*ar* renable destresce des biens moebles e nient somonables pur
+ceo qil ne sunt mie fieus tenaunz es lus ou il sunt destreinz, e si com pur dette recov*er*ee ou
+conue le quel ele isse de am*er*cient,[^165] de damages, darrerages dacounte, ou dautre chose; par
+fet, com si vous me doignez ascun amistie[^166] me g*ra*ntez ades-treindre en vostre fieu pur les
+arrerages de cel doun, ou dautre s*er*vice, e obligez vos possessions q*e* ne sunt mie de mon fieu,
+en qi meins q*e* eles deveignent.
+
+¶93 Q*ua*nt lem purra naamer. Naamer poet lem hom*m*e, beste, e tote vif chose, taunt cu*m* len le
+troet el damage e ne mie lendemein ne apres. E ap*res* le t*er*me del paiement **[71]** e ne mie
+ava*n*t. E ne mie chescun jour, car p*ar* dimenche ne fet point a destreindre si noun pur damage
+fesaunt; ne en totes houres car avant le soleil levee, napres le solail recousie, ne nutantre deit
+nul destreindre, si noun pur damage fesaunt.
+
+¶94 Ou len purra naamer. En lus ou ierz[^167] es fieus obligez e ne mie dedenz enfermure.
+
+¶95 De queux biens. Par tutz biens q*e* droit ne defent. Droit defent q*e* nul ne destreigne p*ar*
+une[^168] destresce taunt co*m* len t*ro*eve suffisantm*en*t a naamer en lu overt covenable naam
+mort. E covenable naam mort nest mie p*ar* armeures, p*ar* vessele, p*ar* robes, p*ar* ieueles, par
+es*cri*z, tant co*m* len t*ro*eve autre naam suffisalm*en*t en lu du. Covenable naam vif nen est mie
+p*ar* berbiz, chastriz, motons, ou de meme[^169] mounteure, p*ar* bestes charueres, p*ar* chiens,
+oiseals, polaille, poison, ou p*ar* sauvagine tant com leur t*ro*et autres bestes udives.[^170]
+
+¶96 Naam nest mie enportable, menable, ou chaceable a la volunte del destreignur. Par cas einz si
+ascun destreignur ne t*ro*eve q*e* naamer forq*e* dedenz enclosture, en tieu cas napent autre defrai
+forq*e* de ensealer les biens enclos e de les sequestrer saunz autre violence fere, e si ascun brise
+ou enfreigne tieux sequestrez del seal ou de p*ar*t,[^171] si fet g*ra*ndment countre la pees e
+trespas au Roi e al seignur del fieu e as viscountes e as hundreders pur lur pees enfreinte, e a la
+p*ar*tie pur la delai de son droit; e pur ceo q*e* fet hu e cri lever sur tieux cu*m* sur ceux qi
+sunt countre la pees.
+
+¶97 Naam mort trovie en lu covenable ne naam vif nest[^172] mie portable ne chaceable hors del fieu,
+ou hors del hundred ou del countie, ne metable ne denz enfermure, ou aillours ou celi a qi le naam
+est ne en puisse aver linspeccioun, einz est metable en lu ou li naam e celi q*e* le deit en
+purr*en*t meins estre grevez.
+
+¶98 De ve sunt ij. man*er*es, lune q*ua*nt len vee vif naam **[72]** countre pleges ou gage
+suffisaunt, lautre q*ua*nt len ne se soeffre mie estre destreint a droit. E lun e lautre sunt
+p*er*sonex trespas countre la pees. E dunt si ascun soit naamie a tort, distinctez ou p*ar* ceux qi
+poe*n*t naamer ou p*ar* autres. E si p*ar* autres, adunc tient lieu appeal de robberie ou
+hailif[^173] jugement en fet notoire.
+
+¶99 E si p*ar* ceux qi poent, adunc appent adeliverer la naam p*ar* gage e pleges.
+
+¶100 E si le destreign*ur* e lactour del naam en fet le ve, adunc appent la conussa*u*nce del ve au
+Roi, e issi tient lu remedie p*ar* le bref de replegiari. Pur laise neq*e*dent de teles destresces e
+p*ur* hastier droit, ordena Randulf de Glanville, q*e* visco*n*tes e hundreders preignent sieurte de
+suire des pleintif, e deliverent les naames, e eient[^174] e t*er*minent les pleintes de torcenouses
+destrescez, sauve au Roi sa suite q*ua*nt al ve.
+
+¶101 Deus choses cheent en ceste pleinte p*ar* simples pleintes, prise e detenue. Dunt iiij. degres
+sunt:—ou la p*ri*se est avouable pur droiturele e la detenue aussi sicom pur dette due e atteinte;
+ou ambedeus sunt torcenouses, si co*m* teles qi sont desavouables de touz costes; ou la p*ri*se
+droiturele, sico*m* en damage e la detenue torcenouse sico*m* countre gage e pleges suffisaunt
+offerz; ou la p*ri*se torcenouse, sicom en enfermeure e la detenue droiturele, sicom pur dette
+conue. E de nient plus ne unt juges ordenaires conoissaunce. Mes en cas ou li ple se moet par bref
+apent aconoistre de la p*ri*se, e detenue[^175] tient lu remedie par assise de n*ovele
+disseisine.*[^176]
+
+¶102 Prise e detenue se funt ascun foiz p*ar* j. home ascun fois p*ar* plusours, e ascune fois p*ar*
+corruz[^177] e ascune p*ar* desconuz, mes coment q*e* les p*er*nours soient conuz, les **[73]**
+nouns neq*e*dent de detenours covendra assavoir, e solom lavouerie del auctour ou de soun baillif
+sil ne seit p*re*sent covend*ra* fornir la monstraunce e la pleinte, jointement sur les p*er*nours e
+sur les detenours, ou sev*er*alment sur lun de euz. E si sur ambedeus, adu*n*c issi: atort prist e
+prendre fist p*ar* tiel conu ou desconu, e le chaca ou porta e c*et.*, e atort le detient countre
+gage e pleges e uncore en est seisi. Ou issi: a tort le detint de tiel jour iesqes a tiel q*e* il le
+deliv*er*a p*ar* le baillif le Roi, a ces damages e c*et.* Car cele p*ar*ole q*e* uncore en est
+seisi sert a ceaux qi ne poent aver la veuue[^178] del naam, e a ceux q*e* detenent naam p*ar*
+avouerie de p*ro*priete.
+
+[^162]: *juste*, 1642 and Houard.
+
+[^163]: Corr. *puisse*.
+
+[^164]: Corr. *nallowe* (?).
+
+[^165]: Corr. *amerciment*.
+
+[^166]: Corr. *annuite* (?).
+
+[^167]: Corr. *terres* (?).
+
+[^168]: Corr. *vive*.
+
+[^169]: Corr. *demesne* (?).
+
+[^170]: Corr. *vives* or *oisives* [animalia otiosa].
+
+[^171]: Corr. *parc* or *porte*.
+
+[^172]: *nest* repeated.
+
+[^173]: Corr. *hastif*.
+
+[^174]: Corr. *oient*.
+
+[^175]: *del detinue*, Houard.
+
+[^176]: The manner in which this sentence should be punctuated is uncertain.
+
+[^177]: Corr. *conuz*.
+
+[^178]: Or *venue*.
+
+¶103 *Ch. XXVII. De Contract.*
+
+¶104 Cont*ra*ct est p*ur*parlance dentre gentz q*e* chose nient fet se face. E quitent[^179]
+plusours especes dunt plusours sont p*er*petueles si com done, vente, e mat*ri*moignes, e autres
+sont temporeles, sicom les bails e fermes. E une espece est mixte si com chaunge q*e* ascun foiz se
+fet a tieux[^180] e ascune foiz a james. E une espece est obligacion. E pur ceo q*e* droit ne se
+medle mie de chescun contract, fet aveoir qi porrent fere cont*ra*cts, e de quei.
+
+¶105 Cont*ra*ct list a fere a touz ou droit nel defent. Droit defent q*e* nul ne face cont*ra*ct as
+enemis le Roi celestre ne t*er*estre, ne as mortiex peccheours, ne a ceux q*e* ne sunt a la foi
+crestiene, ne as utlaguez ne as weivees, ne as ceaux qi se sunt conuz pur felouns, ne as escomengez,
+ne a nul qest en garde si noun al p*ro*fit de ceux en garde, ne as sourz ne a muz, ne as foux
+nastres, ne arragez, ne appeles ou enditez de c*ri*m.
+
+¶106 De queles choses list a fere cont*ra*ct. De totes choses **[74]** nient defendues de droit, car
+de lautri droit defent dreit q*e* len ne face cont*ra*ct,[^181] coment si q*e* lem ne pecche ne qe
+pecche male fei seit contenu[^182] el cont*ra*cts sicom usure, deseisine, blemure del cors,
+desheritesoun, ou autre pecchie ou vice.
+
+¶107 Cont*ra*cts sei defent al damage de la partie gaignaunt p*ar* vice, par defense, e par mellure
+de pecchie. Cont*ra*ctz sunt vicious, ascune foiz par mellure de pecchie, ascune foiz p*ar*
+entremellure de male fei, ascun foiz q*ua*nt il se funt countre defens, e ascun fois p*ar* faus
+supposicioun. El p*ri*mer cas cu*m* si jeo otroi q*e* si jeo ne vous face tiele chose ou tele, bien
+list a vo*us* ou a autre a fere de moi le peche de homicide, de plaie, denp*ri*sonement ou de
+deseisine ou de usure, issi q*e* vo*us* me puissez demaunder u c pur x,[^183] ou autre pecchie. El
+secund cu*m* si jeo vo*us* doigne ou baille ou leste, en esp*er*aunce q*e* vous le me redoignez, e
+cel don ne me retournez; ou si com jeo devise en testament avendre ascun de mes tenemenz pur mes
+dettes rendre, ou p*ur* autre chose fere des devers,[^184] e vo*us* executours cel tenement retenez
+heritablement en p*ro*pres us saunz fere execucion; ou si co*m* jeo vou*s* vende, ou moblige, ou
+chaunge, ballie ou donne, ou lesse en beance de aver de vo*us* tantost ou a t*er*mes,[^185] e vo*us*
+me detenez ceo q*e* vo*us* me p*ro*mistes.
+
+¶108 El tierz cas, com si jeo face ascun cont*ra*ct as ceux q*e* ne list. Le cont*ra*ct neq*e*dent
+de mat*ri*moigne nen est mie defendu p*ar* entre enfanz coment q*e* estre soloit, forp*ri*s en
+disp*ar*agacions, car disp*ar*agacion est un pecchie g*ra*ntment defendu.
+
+¶109 El quart cas, com est de chartres e de autres manere de monumenz faus supposanz. Co*m* est de
+chartres de feffem*en*t fetes en lasseisine de doneours, e de chartres de quiteclamance fetes hors
+de la seisine de ceux q*e* les unt, car nule chartre nule vente ne nul doune vaut p*er*petuelement,
+**[75]** si li donour nen est seisi el tens del cont*ra*ct de ij. droiz del droit de la possession e
+del droit de la p*ro*priete. E sicom chartre supposaunt doun estre fet sanz t*ra*nsmutacioun de
+seisin est viude, aussi est quiteclamance de chose dunt li actour de la chartre est memes en
+possession de la chose quiteclame. E sicom les chartres sont viudes avant diz es cas, aussi sunt les
+garanties e q*ua*nt q*e* appent p*ar* tiex es*cri*z, q*e* sunt sanz v*er*tu pur lour fausse
+supposicion.
+
+¶110 Dautrep*ar*t suppose simple monument faus q*e* testmoint doun returnable al donour ou a ses
+heirs, ou autre manere de condicion; car doun est touz jours simple e ment[^186] de tele affectioun
+del donour q*ua*nt al droit del doun q*e* la chose donee soit atteignalment al purchaceour saunz
+esp*er*aunce de rev*er*sion. Simple monument[^187] es*cri*st sanz endenture e pur ceo voet droit
+q*e* les esc*ri*tz tesmonials de cont*ra*cts condicionels e supposanz rev*er*sioun soient endentiez
+e cirog*ra*ffes.
+
+¶111 Cont*ra*cts suppose auxi faus en homage p*ri*s en fraude de la lei, cum si jeo p*re*igne vostre
+homage pur autre service q*e* por s*er*vice issaunt de fieu de haubert.
+
+¶112 Droit defent aussi q*e* nul ne lesse ne p*re*igne terre ne feu ne possession a t*er*me de anz a
+ferme, outre le t*er*me de xl. ans, ne q*e* nul cont*ra*cts ne se face de fieu ferme
+p*er*petuelement, ne a t*er*me rendreent p*ar* an plus q*e* la quarte p*ar*tie de la value. Ne q*e*
+nule fem*m*e soit douueie de avoueison de eglise, ne q*e* nul alienacion davoueison se face hors del
+sanc, si noun p*ar* doun p*er*petuel e pur, ne q*e* avoueison soit p*ar*tie p*ar* entre
+p*ar*cen*er*s, einz remeigne **[76]** ent*er*ement al p*ro*schein heir launcestre ou al einznesce
+fille, ne a nul a t*er*me de ans, ou de vie, ne p*ar* fieu taille; car avoueison deglise est aussi
+com une espiritaltie q*e* ne soeffre nul alienacion forq*e* p*er*petuelle.
+
+¶113 Endroit del contract de baille e daminist*ra*tion dautri biens e deners, bien list a chescun
+ces biens sagement despendre ou folement gastir qi voet, e pur ceo savise chescun daver tieux
+baillifs e aministrours co*m* il entendra tiel fieu bien sauver; e sil cheet en damage p*ar* ascun
+fol serjaunt ou mauveis, recte ceo a son fol contract, quant il ne p*ri*st de li suffisaunte sieurte
+de tote loialte e descretion; e aussi le revers; car ver celi q*e* nad rien ne doune droit nul
+recov*ri*r ne nul remedie forq*e* vengeaunce. Si ascun tel baillif neqedent soit q*e* ne voet loial
+acounte rendre a soun seignur, il est a ceo chaceable p*ar* bref dacounte, qest une accion mixte sil
+eit p*ar* quei il soit justiziable; e sil ne soit destreignable ne fieu tenaunt e defut soun seignur
+e ne voet acounte rendre, p*ur* tele inobedience court laccion mixte en p*er*sonel trespas, e solom
+le chaunge des natures des actions se change la fourme des brefs remedials. E coment q*e* tieus
+soient p*ar* contumace banissables a anes ou a james, nen est nul utlagable, enp*ri*sonable. Einz si
+ascun remeint en arreragez vers soun seignur, distinctez—sil eit du*n*t rendre soit li jugeme*n*t al
+foer de dette atteinte, en autre case le revers.
+
+[^179]: Corr. *de qui sont*, Houard.
+
+[^180]: Corr. *tems*.
+
+[^181]: A new paragraph begins in MS.
+
+[^182]: *Coment que il empesche tout en quoy mal foy est contenue*, Houard.
+
+[^183]: This seems corrupt.
+
+[^184]: Corr. *deners*.
+
+[^185]: Corr. *tems* (?).
+
+[^186]: Corr. *vient*.
+
+[^187]: Supply *est*.
+
+¶114 *Ch. XXVIII. De Naifte.*
+
+¶115 Une action mixte est founde sur j. p*er*sonel trespas q*e* hom*m*e fet a autre q*ua*nt len
+t*ra*vaille franc hom*m*e pur enservir son sanc, e de li fere[^188] vile condicion qest appelle de
+**[77]** naifte. Ceste action est mixte en favour de f*ra*nchise, car rerement se sustret nul del
+fieu soun seignur sil ne se cleime f*ra*nc. Ceste action prent introduction p*ar* somonses e p*ar*
+attachement des fieus.
+
+¶116 Naif nest autre chose q*e* serf. E tut soit q*e* totes creatures diussent estre f*ra*nches
+solom lei de nature, p*ar* constitution neq*e*dent e fet de hom*m*es sunt genz e autres creatures
+enserves, sicom est de bestes en parcs, pesson en servours, e doiseax en cagez.
+
+¶117 Servage de hom*m*e est une subjection issant de si g*ra*nt antiquite q*e* nul f*ra*nc cep nen
+purra estre trove p*ar* humene remembraunce. E le quel s*er*vage solom ascuns ist de la maleiceon
+q*e* Noe dona a Chanaan le filz Cham soun fiz e a sa issue, ou solom autres des Philistiens q*e*
+devindrent serfs p*ar* foer fet a la bataille q*e* se fist p*ar* entre David pur ceux de Isr*el* de
+une part e Golie pur les Philistiens dautre. E sicom autres creatures ens*er*veis sunt gardables,
+aussi sunt serfs agarder de lur possessours. E de ceo sunt dist. E issi sunt genz serfs p*ar* devine
+lei e p*ar* droit de hom*m*e acceptie e p*ar* droit del canon conferme.
+
+¶118 De Sem e de Japhet sunt issus les gentils Cristiens, e de ceux de Chaam les serfs q*e* les
+Crestiens poent doner e vendre si com lur autre chatel, mes nient deviser en testament puis ceo q*e*
+il s*er*ent ascreis[^189] pur ceo q*e* adu*n*c sont annex a f*ra*nc tenement, e de ceux sunt puis
+estriz autres.[^190]
+
+¶119 Ceux sunt serfs q*e* sont engendrez de serfs e nez de s*er*ve, li quel q*e* se eit este en
+mat*ri*moigne ou hors de mat*ri*moigne. Ceux sunt aussi serfs q*e* sont engendrez de serfs e niez de
+f*ra*nche en mat*ri*moigne. E ceux sont serfs qi sont engendrez de f*ra*nc home e de serve e nez
+hors de mat*ri*moigne. Autre manere de serfs sont sicom ceux qi sont atteintz pur serfs p*ar* mi
+brefs de naifte, e lur issue pus.
+
+¶120 **[78]** Serfs devenent f*ra*ncs en plusours maneres ascuns par baptesme, sicom est de ceux
+Sarrazins q*e* sont pris de Cristiens ou achatez e amenez p*ar* de sa la meer de Grece e tenent
+cu*m* lur serfs; ascuns devenent f*ra*ncs p*ar* le merc[^191] sein pere cum est de ceux serfs qi
+su*n*t ordenez de evesq*e* de sudeacone en amount, mes tut seit cel issi suffert pur ceo ne p*er*dra
+nul soun droit q*e* suire le vodra, testmoin le canon meismes.
+
+¶121 Dautre p*ar*t devient serf f*ra*nc si soun seignur li grant daver f*ra*nc estat si com heirs en
+succession de sanc ou sil p*re*igne son homage pur fee, ou si soun seignur li gette de son fieu
+e[^192] li doune sustenaunce, ou sil le met en comune p*ri*son, si ceo ne soit pur crim. Femme aussi
+allegge de la possession soun seignur a f*ra*nc list nest mes chalengeable p*ur* serve tut deveigne
+ele vedue. E si seignur soeffre soun serf respoundre en jugement sanz li sur veniale action ou jurer
+entre francz a foer de f*ra*nc, sachant e saunz recleim del seignur, p*ar* tant ad il excepcion
+contre s*er*vage, sil ne recourt de son gree. Ou si seignur enf*ra*nchist son serf p*ar* manumission
+ou li relest e quitecleime q*ua*nq*e* en li est. E aussi devient serf f*ra*nc p*ar* la defaute del
+seignur el bref de naifte si com p*ar* noun siute de son bref. E aussi p*ar* proeve de f*ra*nc cep,
+ou des f*ra*ncs parentz. E aussi p*ar* le g*ara*nter soun seignur en court, e aussi p*ar*
+p*re*scripcion de tens, e aussi p*ar* defaute de p*ro*eve. E aussi p*ar* le negligence le seignur,
+sicom par le demoere le serf en la citee ou es demeines le Roi p*ar* un an ent*er*ement, ou sil
+soeffre son serf a escient estre suiter dautri court, ou estre jurour en assises e aillurs entre
+f*ra*ncs.
+
+¶122 Si ascun serf defut son seignur reclama*n*t f*ra*nc estat, pur ceo nel purra mie soun seignur
+prendre hors de son fieu **[79]** pur remener, ne en son fieu pus lan, ou pus son bref de naiftie
+attame, einz appent al seignur qil le repurchace p*ar* cest action qest viscountal, e pledable en
+contie p*ar* somonses e p*ar* destresce de soun fieu. Car droit voet q*e* len use jugement e ne mie
+force.
+
+¶123 Presentes les p*ar*ties en jugement en countie e moustre laccion, li defendaunt purra dire en
+fourme dexcepcion qil est f*ra*nc. E pur ceo q*e* f*ra*nc estat est de plus haute nature q*e*
+s*er*vage p*ar* quei li viscounte nad poer a trier si haute excepcion p*ar* le bref de naifte, sunt
+tieux brefs e teles p*ar*oles suspendables iesqes a la venue des justices assignees a touz pleez en
+teles p*ar*ties, si le Roi nen maunde autre chose, mes pur ceo ne sont mie tieus plez aiornable
+forq*e* de courte en autre.
+
+[Margin: La difference entre serfs e vileins.[^193]
+
+¶124 E notez q*e* villeins ne sont mie serfs, car serfs sunt dist de garder sicom dist est. Ceux ne
+poent rien purchaser forq*e* al oes lur seignur, ceux ne sevent le vespre de quoi il s*er*virent al
+matin, ne nul c*er*tein de s*er*vices. Ceux poent les seignurs firgir, ceppir, enp*ri*soner, batre e
+chastier a voluntie, sauve a euz les vies e les menbres entiers. Ceux ne devient capir,[^194] fuir,
+ne adirer de lur seign*ur*s tant cu*m* iles troevent dunt vivre, ne a nul ne list de les recetter
+sanz le gree lur seignurs. Ceux ne poent aver nule man*er*es daccion ver nul hom*m*e saunz lur
+seignurs, forq*e* en felonies. E si tieux serfs tenent fieus de lur seignurs fet aentendre qil ne
+tienent forq*e* de jour en jour a la voluntie des seignurs, ne p*ar* nul c*er*tein de s*er*vices.
+
+¶125 Villeins sunt cotivours de fieu, demoranz en villnages upelande, car de vile est dit villein,
+de bours boriois, e de cite cetezein, e de villeins est mention fete en la chartre des f*ra*nchises,
+ou est dist q*e* villein ne soit mie si griefment **[80]** am*er*cie q*e* sa gaignere ne li soit
+sauve. Car de serfs ne fet ele mie mencion pur ceo q*e* il nu*n*t rien p*ro*pre q*e* p*er*dre. Et de
+villeins sount lur gaigneries appell villenages.
+
+¶126 E notez q*e* tene*n*z f*ra*ncs e quites de touz servages devenent enserver p*ar* cont*ra*ctz
+fetz p*ar* entre seignurs e tenaunz. E sunt de fieus plusours maneres de cont*ra*ctz, sicom de don,
+de vente, de change, e de ferme, q*e* touz se purrent fere a tens ou a james, e quiteme*n*t sanz
+obligacioun e charge de servage ou ovesq*e* charge. E ces cont*ra*ctz sicome tuz autres se funt
+p*ar* esc*ri*tz, chartres e monumenz, q*e* fere se soloient sanz monumenz p*ar* solempne tesmoinage
+al foer del contract de esposaille q*e* deit estre mireour a touz autres cont*ra*ctz. A queu foer
+les cont*ra*ctz avantdiz se firent p*ar* nos p*ri*mers conq*ue*rous, q*ua*nt les countez furent
+feoffez des countees, barons des baronies, chevalers des fieus de chevaler, s*er*ianz de
+s*er*iauntes, villeins de villenages, burgois e marchanz des burgages, dunt ascuns recoivent fieuz
+assouz de chescun obligacioun sicome pur s*er*vice fet, ou en pure amoigne, ascuns a tenir p*ur*
+homage e service al defens del reaume, e ascuns pur villeins custumez darer, aver, charier, sarclir,
+faucher, sier, tasser, batre,[^195] teles autre manere des s*er*vices, e ascun fois saunz rep*ri*se
+de mangier, e dunt plusours fins sunt troveez leveez en la tresorie, q*e* funt mencions de tieux
+s*er*vices e villes custumeez fere, aussi bien cum autres de plus cortois s*er*vices. E dunt, tut
+soit q*e* tiele gent veient[^196] point de chartres ne monumenz, sil soient neqedent engetez ou
+destourbez de lur possessions a tort, droit les socourt p*ar* lassise de n*ovele disseisine* atenir
+en lestat q*e* devant, p*ar* si qil puissent aveuer qil savoient lur c*er*tein de s*er*vices e
+dovenengues[^197] p*ar* an, cum ceux qi auncestres avant ceux furent astrers de plus **[81]** long
+tens, p*ar* cas q*e* les disseisours nen furent seignurs. E de ceo se entremist seint Edward en sons
+tens denquere de totes les g*re*vaunces q*e* len feisoit a tel gaigneours outre lur droitz custumeez
+e enfist g*ra*nz vengeaunces. E pus p*ar* genz q*e* meins doutent pecche q*e* fere ne duissent, sunt
+plusours tieux villeins p*ar* torcenouses destresces chatieux[^198] a fere a lur seignurs le
+s*er*vice de rechat de sanc, e plusours autres custumes volentrifs pur mener les en s*er*vage a lur
+poer, dunt lur remedie p*ar* le ne vexes enmorti p*ar* la negligence des Rois.
+
+[^188]: Supply *de*.
+
+[^189]: Corr. *astriers*.
+
+[^190]: This seems to be corrupt. Read *e de puis sunt ascriz a terres* (?).
+
+[^191]: *le mere Saint Piere*, 1642; *le mérite de Saint Piere*, Houard.
+
+[^192]: Supply *ne*.
+
+[^193]: This stands in the margin.
+
+[^194]: This seems to be corrupt.
+
+[^195]: Supply *ou*.
+
+[^196]: Corr. *neient*.
+
+[^197]: Corr. *doveraignes* [*operationes*].
+
+[^198]: Corr. *chases*.
+
+¶127 *Ch. XXIX. De Somounses.*
+
+¶128 Cest title fet mencion de especiale somounses a la difference de somounce gen*er*al ou touz
+fieu tenaunz e autres devient venir solom la nature de la c*ri*e; e dunt chescun del people poet
+fere la somounse par com*mon*e criee, mes de cele somounce ne fet ceste chapit*re* nient plus de
+mencioun.
+
+¶129 Somonce especial est amiable a*m*monicion damendement de tort. E pur ceo q*e* nul nest tenu a
+respoundre a nuli action reale ne mixte avant somounces, fet a veoir queux p*ur*rent somondre, queux
+sont somonables, ou len est somonable, cu*m* loinz, a qi custages, quant de foiz, q*ue*ux p*ur*rent
+estre somenours, e quele somounce est renable.
+
+¶130 Auctorite de fere somoundre unt touz ceux qi unt juresdiction.
+
+¶131 Somonables sont touz ceaux as queux lei nel defent. Nul nest somonable pur p*er*sonel pecchie
+ne nul q*e* nen est fieu tenaunt.
+
+¶132 En touz lus nen est len mie somonable car nul nest somonable ne tenu a receivre somons hors del
+fieu del actour de la somounse, ne aillurs forq*e* el fieu appendaunt a cele court ou len deit
+respondre, ne en touz lus del fieu, einz soulement al tenement mis en la demande.
+
+¶133 **[82]** Com loinz len est somonable. Ne mie hors del fieu de la court a la quel lem deit
+respondre.
+
+¶134 A qi custages. As custages de ceaux qi en sunt les p*ri*mers causes, forpris en jurees e
+enquestes aussi com doffice. Car nul f*ra*nc home ne poet lem enserver de parer en jugement loinz a
+t*ra*vailler a ses p*ro*pres custages, tut voille droit q*e* chescun tenaunt soit obeissaunt a
+somonses son seignur.
+
+¶135 Quan de foiz len est somonable. Forq*e* une foiz sur une cause, resomonse neqedent tient lu en
+cas.
+
+¶136 Queux poent e deivent estre somenours. Somenour nestoit nul home estre sil ne voille de son
+gre, touz ceux neqedent poent estre somenours qi vodrent as queux lei nel defent; fem*m*es ne serfs,
+nenfanz, ne nul infams, ne nul q*e* nen est covenable en testmoignage, ne nul q*e* nest fieu
+tenaunt, ne poet estre bon somenour.
+
+¶137 Renable somonce est q*ua*nt ele est testmoignable p*ar* ij. loials f*ra*ncz tesmoigns veisins
+fete a la p*er*sone ou a la mesnee ou al tenement contenu en la demaunde, ovesq*e* garnissement del
+jour, lu, p*ar*tie, juge e de laccion, e renable respet al meins de xv. jours de porvir respons e de
+parer en jugement. En jurees neqedent ne enquestes ne covendra mie pleinement tant de respit.
+
+¶138 *Ch. XXX. De Essoignes.*
+
+¶139 Essoigne est excusation de defaute p*ar* ascun desturbaunce encheminant ver la court, e ceo
+aussi bien pur lactour cu*m* pur le defendaunt. Le droit de chescune essoigne est q*e* la cause de
+la destourbance soit enroullee en le non del essoneur, issi q*e* ci la p*ar*tie adv*er*se ou soun
+attournee ou essoneour voille la cause t*ra*verser, a ceo est recevable, q*e* si ele soit trovee
+fausse, adunq*e* feit lesoigne tornable en une defaute.
+
+¶140 Excuser se purrent touz ceux as queux droit nel defent.
+
+¶141 **[83]** Excuser ne se poent nul defendaunt en p*er*sonels accions, ne nul apres defaute, ne a
+nul p*re*sent en court, ne en scire facias, ne en venire facias, ne en recordari facias loquelam, ne
+en amesurement de pasture, ne ap*res* ceo q*e* p*ar*ties se s*er*rent assentu en jugement, tut ne
+viegnent jurours, nen cas ou li plaintif nad mie trove sieurte a suire, ne ou latturne est assoneie,
+ne ou len ad attornee en court si andeus[^199] ne soient essoneiez, ne en nule somonse nest
+testmoignee, ne apres essoigne nient garantie, ne a celi q*e* point ne fu nomee el brief, ou en la
+pleinte forp*ri*s en garanties, ne nul q*e* est resomons en mort dauncestre e dreint p*re*sent, ne
+q*ua*nt le jour nest venu, ne ou lessoneour vient trop tart, ne nul q*e* adv*er*saire est mort ou
+ascun de ces p*ar*ceners, ne celi qest aiorne de jour en jour, ne ministre le Rei tant cum ministre,
+ne celi a qi est maunde qil viegne sil voille. Nul essoigne nest allouable si ele ne seit
+ordeneem*en*t gette, ne a enfant dedenz age, ne a nul qi est garde, ne a plusours eanz j. droit, si
+la cause se div*er*se.
+
+¶142 Essoneours purrent estre touz ces as queux droit nel defent.
+
+¶143 Defendu est a fem*m*es, a enfanz, a serfs e a touz ceux qi sunt engarde, as arrages, as
+escom*en*gez, as foxnastres, as juges e as parties en meme les plez, a essoneours autre foiz nie*n*t
+garanties, ou atteinz de faus delai, a c*ri*minale gent, e a ceux qi ne sunt a la fei crestiene, ou
+a la foi le Roi; qil ne soient essoneours.
+
+¶144 Deus man*er*es de essoignes sont p*ri*ncipalment. Lune del service le Roi e lautre de
+destorbaunce. La p*ri*mera est devisable, ou del service le Roi celestre ou del Roi t*er*restre. Del
+Roi celestre en iij. man*er*es, ou pur le **[84]** gen*er*al passage de touz croizez a la t*er*re de
+Ier*usa*lem, cele essoigne nest mie autrement aiornable mes q*e* les p*ar*ties senvoissent sanz
+jour, e se eide lactour p*ar* resomonse al revenir del deffenda*n*t. Ceste essoigne nest jam*m*es
+allouable as actours, ne al defendant renablement somons avant son p*ar*tir de sa meeson ver soun
+pelrinage, ne a nul en p*er*sonel accion, nen autre forq*e* en ple q*e* touche heritage meu p*ar*
+bref de droit overt, mes nient en doweire ne de burgage. Lautre essoigne del s*er*vice le Rei
+celestre est de commun pelrinage doutre meer en la t*er*re seinte. E cele p*ri*nt respit par j. an.
+Cele essoigne ne tient lu forq*e* solom ceo q*e* lautre fet. La tierce de pelrinage de decea la meer
+de Grece sicom a Roume, ou a seint Jage. E cele p*ri*nt respit par d*e*mi an. E sunt cestes
+essoignes garantizables as p*ro*scheins courtz suanz les t*er*mes aiornees. Apres resomonses tient
+lu la commune essoigne del mal de venue, e ausi apres le t*er*me de leniornement, mes jam*m*es ne
+tient lu cele com*on*e essoigne avant les iij. essoignes avantditz. E lessoigne del s*er*vice le Roi
+t*er*restre en ij. maneres. Lune sicome est de ceux qi le s*er*vent come soudoiers, com mesuenges,
+ou co*m* ministres; e cele essoigne ne p*ri*nt respit forq*e* de court en court, ou de comun jour en
+comun jour, al foer de comun essoigne, si ele nesoit garantie a la p*ro*schein court p*ar* le bref
+le Roi si iert tornable en defaute. Lautre est de ceux qi s*er*vent le Roi par obligacion de lur
+fieus pur le defens del reaume, e cele ne receit nul jour, einz fet adire al pleintif qil sen voist
+sanz jour e face resomondre la p*ar*ole destre en meme lestat q*ua*nt son adv*er*saire serra
+retornee.
+
+¶145 Cestes derreins essoignes sunt allouables en ples **[85]** somonables as pleintifs e as
+defendanz, forpris en doweires dunt fem*m*e rien nad, quare impedit, drein p*re*sent; ne a fem*m*es,
+ne a enfanz, ne a celi qi sest pris a langour en lessoigne de mal delist, ne a fol nastre, ne a
+sourd e mut, ne arragiez, ne a nul qi est en garde, ou qi nest f*ra*nc de sei, ne a nul atturne tant
+cu*m* attorne, ne ou lessoneour conust en jugement la cause estre fausse ou q*e* tant vaut, ne apres
+nule cape ne ap*res* destresce fete de fieu.
+
+¶146 Apres lessoigne del s*er*vice le Roi tient lu lessoigne del mal venue mes nemie le revers.
+
+¶147 Lessoigne de destourbaunce est devisable ou de maladie ou dautre destourbaunce, cu*m* est de
+ceux qi sunt p*ri*s de enemis cheminant ver la court, e issi destourbez, ou par ponz brisez ou euues
+desruees, ou par tempeste ou dautre renable destorbaunce, qil neunt poer de parer en jugement al
+jour.
+
+¶148 Lessoigne de destourbaunce de maladie est devisable:—ou de langour qest appelle del mal delit e
+cele p*ri*nt respit p*ar* j. an, ou de maladie passant e cele ne p*ri*nt respit forq*e* al foer de
+lessoigne commune e cestes essoignes de destourbaunce sont essoignes del mal devenue. Ceste essoigne
+tient lu apres chescun somonse e resomonse gen*er*ale ou especiale mue sur ple, forpris a jurours e
+a ceux qi sont somons pur comun prov. Mes des aiornemenz fet a destincter; car en eire des justices
+est lenjornement le iij. jours ou le iiij., ou plus ou meins, solom ceo q*e* les lieus sunt
+p*ro*scheines ou lointeins, e as foreins prent cele essoigne respit p*ar* xv. jours al meins.
+
+¶149 Lessoigne de maladie passant tient la[^200] devant lessoigne del mal delit, e aussi apres lan
+de la langour. E ou ele tient lu devant apparaunce tient lu e apres, forp*ri*ses iiij. assises, e
+p*ar* la ou ele tient lu es accions tenent lu es garanties.
+
+¶150 **[86]** Ceste com*mon*e essoigne nest allouable es cas avantdiz, ne forq*e* une foiz puis
+lacord de p*ar*ties en juree ou enqueste, ne apres ceo q*e* p*ar*ties se averent assentu de venir
+sanz essoigne, ne la ou maundie est a evesq*e*s q*e* il eit ou face venir tel son clerk, ne la ou
+plusours cleime*n*t p*ar* j. droit ou soient tenanz de j. droit, ne a hom*m*e e a sa femme ne a
+p*ar*ceners, ne a plusours e j. heir forq*e* al foer de un soule p*er*sone. Mes si ascun p*ar*cener
+moerge sanz heir de sei ap*res* bref purchace e attaimee, le bref iert p*ar* tant abatable, pur ceo
+q*e* al jour de la date nout lactour nul action vers les autres p*ar*ceners vifs q*ua*nt a la
+portion en crue. Ceste comune essoigne tient lu aussi bien a enfanz p*ar* la ou il sunt enpledez de
+lur purchaz, cu*m* as genz de pleine eage. E sicom ele est allouable al tenant, aussi est ele al
+garaunt, ou nule langour nest a jugee. Cest essoigne est allouable de jour en jour solom com*m*uns
+aiornemenz en bref de droit, jesqes atant q*e* langour e soit a juge, si li tenant ne se leve avant
+de sa langour. Lever neqedent ne purra nul en tiel cas, si non del coungie del actour, ou del
+comandement le Roi si lactour ne li voudra congie doner.
+
+¶151 Ceste essoigne tient lu el bref de droit overt mandie al seignur de fieu, e el bref clos de
+fieu tenu en chief de Roi, e el bref de custumes de services ap*res* ceo q*e* li deforceour av*er*a
+respondu e dit coment bataille ou g*ra*nt assise e purra joindre.
+
+¶152 Lessoigne de mal delit est getable en court par ij. amis ou messages en lu de essoneours
+q*ua*nt la maladie se court en langour. Ceste essoigne ne tient mie lu a actour. E pus langour a
+jugee, est ele aiornable p*ar* j. an de respit a la tour de Lond*res*. Langour ne tient mie lu en
+nul bref de droit ap*res* apparaunce forq*e* p*ar* la ou bataille purra joindre ou g*ra*nt assise
+
+¶153 **[87]** Cest essoigne de mal del lit niert jam*m*es allouable a nul attorne, ne a nul garant
+einzces qil eit garantie, ne devant la com*mon*e essoigne gette pur le tenaunt, ne a nul apres
+langour agardee e tenue sanz lever, ne en eire des justices, ne es brefs de quo jure, ne de renables
+devises, ne de quo warranto, ne de custumes e des s*er*vices einzces q*e* la court seit c*er*tefie
+q*e* bataille ipuisse joindre ou g*ra*nt assize.
+
+¶154 Lessoigne de maladie supp*re*nant est appele del mal de la vile, e cele tient lu en cas ou
+ascun q*e* fist profert[^201] le p*ri*mer jour en jugement est suppris de maladie en la ville
+sodenement qil ne poet lendemein retorner en court. Cele essoigne est getable le secund jour p*ar*
+j., mes le tierz jour p*ar* autre, e le quart par le tierz. En quel cas appent al juge a fere
+receivre les attornez de tieux malades, mes ceste essoigne ne tient mie lu forq*e* p*ar* la ou
+lessoigne del mal delit tient lu.
+
+[^199]: Corr. *ambideus*.
+
+[^200]: Corr. *lu*.
+
+[^201]: Corr. *fust present* (?).
+
+¶155 *Ch. XXXI. De Atturnez.*
+
+¶156 Avant parole mue en court p*ar* essoigne, p*ar* attachement ou p*ar* apparaunce des p*ar*ties
+nest nul recevable p*ur* atturnie, nient pl*us* q*e* p*ar*ole est remuable hors de court
+requis[^202] en plus haute court ou la pleinte ou le bref nestoit mie attamee. Car nul ne est
+recevable pur attorne en p*ar*ole q*e* fu, nen p*ar*ole resera,[^203] einz soulement en p*ar*ole
+qest pendaunt. E si ascun ert fet attorne ceo p*ar*ole pendant en countie ou aillours, ou ele est
+attamee p*ar* bref le Roi, e cele p*ar*ole soit puis remue en plus haut court pur cel remuement nest
+mie latturne remue; ne nul attorne nest remuable sanz celi a qi attornee il est qi veignt en court
+en p*ro*pre p*er*sone e le remue, e si noun en cas ou len ad gen*er*als attornez, car gen*er*als
+attornez poent mettre especialx e remuer. Ne nul poet rescevire attorne apres **[88]** p*ar*ole
+attame forq*e* le Roi ou autre garanti p*ar* especial bref, si noun en p*re*sence des p*ar*ties.
+
+¶157 Attornez poent estre touz ceux, as queux lei nel soeffre. Femmes ne poent mie estre attornez,
+ne enfanz, ne serfs, ne nul qi est engarde ou autrement nient f*ra*nc de sei, ne nul c*ri*minous, ne
+nul escom*en*ge, ne nul q*e* nest a la fei le Roi, ne nul q*e* ne porra estre contour, ne nul en
+nule p*er*sonele accion, ne en acounte, ne en naifte. Actours neq*e*dent poent aver attornez en
+personels accions. Ne apeser ne rendre en jugement ne poet nul p*ar* atturnee, einz deseisist son
+client q*ua*nt il le fet.
+
+[^202]: Corr. *jesques*.
+
+[^203]: Corr. *qe serra*.

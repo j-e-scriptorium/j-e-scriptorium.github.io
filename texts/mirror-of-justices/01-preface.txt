@@ -1,0 +1,86 @@
+# [mirror-of-justices/preface] Preface
+Tom G. Turner — University of St. Isidore — December 2026
+From: The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026),
+  attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W.
+  Maitland, preface by Tom G. Turner
+URL: https://j-e-scriptorium.github.io/mirror-of-justices.html#preface
+
+¶1 I am not a legal historian, and the *Mirror of Justices* [c.1300] is not the law of any
+particular historical era. Sir Edward Coke thought it was, but, as F.W. Maitland’s learned
+Introduction [1895] explains, he was mistaken. Coke’s convenient error about the *Mirror* is the
+origin, or one of them, of the old yarn about the Norman yoke and the need to restore our
+Anglo-Saxon rights and privileges. That is the book’s historical significance.
+
+¶2 I, however, am more interested in the author’s literary achievement. As Maitland shows
+exhaustively, the *Mirror* pretends to be a sort of legal hornbook, but it is no such thing, despite
+the name attached to it, “Andrew Horne.” It is unlikely that the pun was intentional, the term
+“hornbook” postdating the *Mirror* by centuries—but one should never underestimate a work of genius.
+Andrew Horne, or Horn (spelling being fluid in the days before the printing press), was a real man,
+and he may have been the author, but then, he may not have. The book seems to have been written by
+someone who somewhat knows his way around the law and somewhat doesn’t, or else is pretending not
+to, is playing a practical joke or pursuing a now-obscure polemic, or both. It was not popular; only
+one copy survived and it was little read, until the printing press and protestantism arrived. Its
+attitude is protestant *avant la lettre*. A reader generally familiar with English letters may be
+reminded of Piers Ploughman or John Ball, though the *Mirror* was ground and polished some decades
+earlier.
+
+¶3 When exactly it was written is apparently hard to say. The manuscript seems to date to the 1310s,
+but internal evidence suggests the book is “set” in 1289, to the extent it makes sense to speak of a
+pseudohornbook having a setting. In that year King Edward returned from a three-year stay abroad,
+found a deluge of complaints about judicial corruption, and put the entire judiciary on trial. Our
+author claims Boethius-like to have composed his *Mirror* while imprisoned by the corrupt judges,
+and, one infers, to have been freed upon the king’s return. The term “mirror” was a common one in
+the medieval era for legal compilation; the *Sachsenspiegel*, “Saxon Mirror,” was the first law-book
+in German, not quite a century before *Le Mireur a Justices* was written in Law French. But the
+latter’s mirror seems to be held up not to the people, but to the corrupt “Justices” whom the author
+seeks to confront with their own reflected crimes. Those crimes, or, in the *Mirror*’s preferred
+vocabulary, sins, include, for example, multiplying the forms of pleadable writs, curtailing trial
+by combat, and treating rape as a capital offense.
+
+¶4 The most striking passage in the book is when the narrator tells the sins of the forty-four
+judges hanged by the legendary King Alfred “for their false judgments.” The King hanged Watling, who
+had judged Sidulf to death for receiving his son Edulf, “who was afterwards acquitted of the
+principal crime.” He hanged Eadwine, who, when three jurors of the twelve were for saving Hathewy,
+removed them and put three others in their place. He hanged Coel for judging to death Yve, a
+lunatic, and Athulf for hanging Copping, a minor. He hanged Oswyn, “for that at night time he judged
+Blithe to death,” and Vivelin, who hanged Iselgrim on a general indictment, and Piron, who had a
+judgment executed while an appeal was pending. He hanged Osketil, who judged Culling to death on a
+confession made under torture. He hanged Freberne, who judged Harpin to death when the jurors were
+in doubt, “for in case of doubt one should rather save than condemn.” He hanged Billing, who said to
+the people, “Sit down all of you who did not kill the man,” and sent Lefston to the gallows for
+staying on his feet. And, near the end of the catalog, with perhaps no more significance than the
+rest: “He hanged Horn, for that on a prohibited day he hanged Swein.” The names, many drawn from
+London streets, are a thirteenth-century man’s poor guess of what ninth-century England might have
+sounded like. The crimes are violations of rules of criminal procedure, mostly real ones. The notion
+that violating such rules is itself a hanging offense is sheer hallucination, in the
+recently-developed sense of a citation to a nonexistent precedent.
+
+¶5 When I encountered the *Mirror* and read Maitland’s Introduction, I felt that I had entered a
+hall of mirrors from which there was no escape. The “Horne” author first struck me as ancestor of
+today’s sovereign citizens, who from a hundred half-understood references weave legal theories with
+the upshot that the American regime has been illegitimate since, perhaps, the adoption of the
+Uniform Commercial Code, so that anyone who incants a certain order of words in a court of law or
+written brief can magically escape its clutches. But sovereign citizens have a clear if implausible
+goal—tax evasion, usually—while the *Mirror* does not. Then I thought of *Utopia*, and *New
+Atlantis*, two works by practicing lawyers (indeed, of lord chancellors of England) that seek to
+re-imagine the isle of Britain as it will be when the imperfections of the law have been entirely
+ironed out. Writing in the age of discovery, More and Bacon placed their other-Englands on the other
+side of the globe; the thought never occurring to the pre-Columbian perhaps-Horn, he places his
+instead in the distant past. Which made all the difference for its historical legacy: a
+pseudo-history can, perhaps by accident, exert a kind of authority that a pseudo-geography never
+could. At least until archivists began to map the past as thoroughly as geographers had mapped the
+globe: roughly, in Maitland’s time.
+
+¶6 In this Preface I have done little more than summarize Maitland’s almost Nabokovian Introduction,
+and record my own response to it. The *Mirror* itself is harder going—while the catalog of hanged
+judges is a striking interlude, what comes before and after might easily seem dull stuff. But I
+nevertheless recommend it, and not merely for the intrinsic pleasure of reading archival curiosities
+and struggling to make sense of them. You will not learn anything about the laws of Plantagenet
+England, at least not anything reliable. But you will, I think, learn something about how men in
+medieval England understood law—its contents, and how they were ascertained (by what evidence,
+requiring what expertise), and how they could and should and should not be altered. You may
+recognize in some of the author’s complaints underlying concerns (as to due process, proportionate
+punishment, and the like) that remain live today; and in others (such as his recurring argument that
+the rape of non-virgins should be no mortal sin) you may recognize something quite different.
+Throughout, you will find an original mind at work, which is more than can be said for most of what
+in every age has passed for legal commentary.

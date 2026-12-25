@@ -1,0 +1,825 @@
+# [mirror-of-justices/book-3-english] Book III. Of Exceptions (English)
+From: The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026),
+  attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W.
+  Maitland, preface by Tom G. Turner
+URL: https://j-e-scriptorium.github.io/mirror-of-justices.html#book-3
+Parallel text: ¶n of the English file translates ¶n of the Law French file.
+
+¶1 **[89]** BOOK III. OF EXCEPTIONS.
+
+¶2     1. Of exceptions.
+    2. What is an exception, and of the order of excepting.
+    3. Dilatory exceptions.
+    4. The exception of clergy.
+    5. The replication of bigamy.
+    6. [Exceptions to] the power of the judge.
+    7. Exceptions to the person of the judge.
+    8. Exceptions founded on time.
+    9. Exceptions to the place.
+    10. Exceptions to the person of the plaintiff.
+    11. Exceptions founded on imprisonment and wardship.
+    12. Exceptions to summonses.
+    13. Exceptions to vicious counts.
+    14. Exceptions against approvers.
+    15. Exceptions to indictments.
+    16. Answer in a case of treason.
+    17. Answer in a case of arson.
+    18. Arson and homicide.
+    19. Of larceny.
+    20. Of hamsoken.
+    21. Of rape.
+    22. Of imprisonment.
+    23. Of mayhem.
+    24. Of the oath of battle.
+    25. The order of combat.
+    26. Exceptions in cases of personal trespass.
+    27. Of purprestures.
+    28. Of treasure trove.
+    29. Of wreck.
+    30. Of usury.
+    31. Of hunting.
+    32. Of obligation.
+    33. Of attaint.
+    34. The order of an attaint.
+    35. Of oaths.
+    36. Of homage.
+    37. Fealty annexed to homage.
+    38. Common oaths.
+    39. Of accords.
+
+¶3 **[90]** BOOK III.
+
+¶4 OF EXCEPTIONS.
+
+¶5 *Ch. I. Of Exceptions.*
+
+¶6 When the declaration of the plaintiff has been heard, the adversary is concerned to make a good
+answer. And because folk do not generally know all the ‘exceptions’ which can be used by way of
+answer, pleaders are necessary who know how to set forth causes and to defend them according to the
+rules of the law and the usage of the realm, and they are the more necessary for the defence in
+indictments and appeals of felony than in venial causes. And to aid our memory which is always
+slipping into oblivion, we must say what an exception is, and how exceptions are divided, and of the
+order in which they can be put forward, for some folk make themselves guilty by not answering in
+court or answering badly or insufficiently. Thus, for instance, if one vouches to warranty a
+previous judgment, such an answer, if he does not say in what year, where, and before what judges
+the judgment passed, is no more admissible than if he gave no answer at all. And so in other cases.
+
+¶7 And albeit an answer is necessary, it is not everyone who can be properly received to make
+answer, for some may be received to answer without tutors in all actions, and others only in
+felonies, and others cannot answer without tutors in any case.
+
+¶8 Everyone may answer without a tutor who is not forbidden by law. Married women are forbidden to
+answer without their husbands. But we must distinguish: **[91]** for if the married woman be within
+the age of twenty-one, she shall in no case answer without her husband, and is not receivable except
+it be that her disherison or what is equivalent thereto (is imperilled) by the negligence or malice
+of her husband; but if she be of full age she must answer alone in mortal cases and felonies. And so
+it is with men of religion and with serfs and with all those who are in ward and are not *sui
+iuris*.
+
+¶9 *Ch. II. What is an Exception and of the order of Excepting.*
+
+¶10 An exception is something alleged by way of answer in order to delay or to destroy an
+action.[^62] And of exceptions there are two kinds, dilatory and peremptory.
+
+¶11 The order of excepting is this, that peremptory exceptions are the highest, for from a dilatory
+one may have recourse to a peremptory, but not *vice versa*. And of the dilatory some are principal
+and some secondary, and from the secondary one cannot have recourse to the principal. And they are
+here stated in part according to their various degrees in aid of our memories. And some exceptions
+are encounterable by replications, and these by triplications, and so on until the truth is
+clarified in the process of pleading so that one may securely condescend to a clear judgment.
+
+¶12 There can be no voucher to warranty in a personal action, though averments by records or by
+muniments and evidence are available.
+
+[^62]: In this instance the reading of the old edition adopted by Houard seems much better than that
+  of the MS.
+
+¶13 *Ch. III. Dilatory Exceptions.*
+
+¶14 Dilatory exceptions are of divers kinds. The first is to the judge, and this may be of various
+kinds. One is to the power of the judge, and of this there are two kinds as there are two kinds of
+jurisdiction. One may, on the one hand, except to the king or his judge delegate that he **[92]**
+has no power to entertain the cause; such is the case where the party is a clerk, and this by reason
+of the Church’s privilege; or, on the other hand, one may except that the judge ordinary has no
+power to entertain the cause because it is foreign; for none has cognisance of a deed done outside
+his jurisdiction, and no one within franchise has cognisance of what is done in the geldable, and no
+king or men of one county or one land can have cognisance of what is done in another county or land.
+
+¶15 *Ch. IV. The Exception of Clergy.*
+
+¶16 [An exception may be based] on the privilege of clergy, as if an ordained clerk brought into
+court before a lay judge to answer for a personal trespass and more particularly in a criminal and
+mortal cause, says that he is a clerk, the judge can take no further cognisance of the matter; for
+the Church has this franchise that no lay judge can have cognisance of a clerk, albeit that clerk
+himself is willing to acknowledge him as judge; and in such a case [the clerk] is to be delivered
+without delay to his ordinary. Nevertheless in order that plaintiffs may be able to proceed in their
+appeals and indictments against the accessories, it is right that the judge should at once inquire
+*ex officio* by the oath of good men in the presence of the clerk, whether he be guilty or no; and
+if he be found guilty, then he ought to be delivered to his ordinary without any difficulty, and the
+plaintiff can at once sue against the accessories in the king’s court and against the clerk in court
+Christian; and the clerk, after due purgation, shall have back again all his movables and fees
+without difficulty.
+
+¶17 *Ch. V. The Replication of Bigamy.*
+
+¶18 Sometimes the exception of clergy may be encountered by the replication of bigamy—in this
+manner: ‘Sir, he ought not to enjoy the benefit of this privilege, for he has forfeited it by the
+vice of bigamy, being one who has espoused a widow **[93]** or several wives.’ Note that matrimony
+is a kind of lawful union of man and woman by the assent of God and of good Christian folk, and as
+of deity and humanity there has been made an indivisible unity, so it is in matrimony, and this
+union of man and woman is after the form of the unity of deity and humanity, and therefore none can
+remain in this unity who betakes himself to plurality, but from plurality there ariseth this vice of
+bigamy, which drags down clerks to the level of the laity.
+
+¶19 And note that bigamy may be committed in two ways: first, by a plurality of women, as if one
+espouses two or more women, one after the other’s death, or one while the other is alive; secondly,
+by a plurality of men, as is the case of a woman who departs from unity, as, for instance, a widow
+who allows herself to be espoused to a second husband, whether her widowhood arises from the death
+of her husband or from a divorce. And, therefore, it is necessary to allege in what manner the clerk
+is bigamous, so that the bigamy may be tried in a lay court; but if the jurors say that they are
+ignorant, then a certificate about this point must come from the ordinary at the king’s command, in
+the same manner as if a marriage had been denied.
+
+¶20 And then, again, a clerk may be met by other replications, as if he be known for a notorious
+murderer and robber and a man of such a kind that the Church ought not to warrant him out of a
+respect for the king’s peace.
+
+¶21 *Ch. VI. [Exceptions to] the Power of the Judge.*
+
+¶22 A defendant can aid himself by other dilatory exceptions against the power of the judge in this
+manner:—‘Sir, I demand sight and hearing of the commission by which you claim jurisdiction over me.’
+And if the judge refuses or cannot show the commission, no one need acknowledge him as a judge
+delegate.
+
+¶23 When the commission has been shown, then he may still say, ‘Sir, I have no need to obey this
+commission, for it makes no mention of the cause in respect of which I am **[94]** brought into
+court,’ or, ‘It does not authorise you to take cognisance of such or such a point’; or he may urge
+that the commission is vicious, and this it may be in divers ways, as if it be not sealed with the
+seal of the king’s chancery, for to the king’s privy seal, or the seal of the exchequer, or any
+other seal, save only the seal that is appointed to be known by the commonalty of the people, one is
+not bound (more particularly in the matter of jurisdiction and original writs) to render obedience
+touching the laws and usages of the realm, but only in such matters as concern the king. Or it may
+be vicious because the seal is counterfeit or otherwise falsified, or because the king is not named
+in the writ or does not attest the writ, and yet is not outside his realm nor in ward; or because
+the writ makes mention of a summons or citation where the action is personal, or of an attachment
+where the action is real or mixed; or because the seal is not firm on the parchment, but can be
+removed and replaced at will; or because the writ was purchased too soon or too late; or because
+there is in it a rasure or an interlineation or a diversity of handwriting or of phraseology, or
+because there is false Latin; or because it is written on paper or on a forbidden kind of parchment;
+or because a default is found in the writ such as an omission or transposition of a word, syllable,
+or clause, as is the case with abateable writs; or because the king died before the writ was
+commenced; or because the power thereby delegated has been revoked; or because the writ states
+falsely the day of its date; or because the commission requires the commissioner to associate with
+himself some man who is not present; or because the writ has never been sealed; or because the deed
+was done without the jurisdiction or in such a place that the question cannot be there determined;
+or because the quality or quantity of the matter in debate is beyond the cognisance of the judge.
+
+¶24 **[95]** *Ch. VII. Exception to the Person of the Judge.*
+
+¶25 Albeit the writ is in due form and the power sufficient, still there are dilatory exceptions to
+the person of the judge, as is the case with such persons as ought not to be judges.
+
+¶26 *Ch. VIII. Exceptions founded on Time.*
+
+¶27 Other dilatory exceptions are founded on time, place, hour, manner. And note that there are
+three kinds of times which are exempt from pleading, during which no process runs,[^63] and if a
+judgment be given, it is not valid, albeit the parties agree to the contrary. Two of these seasons
+are forbidden by law and the third by the king’s will. The one season contains the two months of
+August and September, which are appointed for the harvest. The other season comprises the festivals
+and Sundays, which are appointed for feasting in honour of God and His saints, which festivals are
+these—the days of Christmas, S. Stephen, S. Sylvester, the Epiphany, the Purification of Our Lady,
+Easter with the whole week, the Rogations, which comprise three days, the Ascension, Pentecost, the
+Nativity of S. John Baptist, the twelve Apostles, S. Lawrence, the Assumption of the Mother of God,
+her Nativity, S. Michael, All Saints, and S. Martin, with those feasts which all bishops observe in
+their bishoprics provided they be canonised; also the day of the Relics, the Annunciation of the
+Mother of God and her Conception, and the Invention of the Holy Cross. And note that because God
+commanded men to keep holy the Sabbath day, it behoves us after the Resurrection to keep Sundays
+holy. The third season is that banned by the king’s protection.
+
+¶28 Exception may be taken to the hour, for after the hour of noon or by night no one can hold plea
+so that it will be stable.
+
+[^63]: Translation doubtful.
+
+¶29 **[96]** *Ch. IX. Exceptions to the Place.*
+
+¶30 Dilatory exceptions may arise from the mode of holding the court, for none can be held by those
+who are riding or walking; it must not be held in a tavern or elsewhere than in a place which is
+publicly known as a consistory.
+
+¶31 *Ch. X. Exceptions to the Person of the Plaintiff.*
+
+¶32 Other dilatory exceptions are founded on the personality of certain plaintiffs, as is the case
+of those who may be rebutted from accusations.
+
+¶33 Other dilatory exceptions are against the persons of the pleaders, attornies, essoiners, for no
+one may do by attorney what he cannot do in person, and no one can be a pleader, attorney, or
+essoiner who cannot be a plaintiff.
+
+¶34 *Ch. XI. Exceptions founded on Imprisonment and Wardship.*
+
+¶35 Or one may find matter for an exception in one’s own person, and say that one has not liege
+power over oneself, as if one be in prison for a sin greater than that now charged against one, or
+in bail, or appealed or indicted of a crime or of a higher crime; or one may say that one is not
+bound to answer to this charge because one has not been brought into court by due process, and due
+process requires that one shall not be distrained by one’s body so long as one is distrainable by
+one’s fee or other goods, unless it be for a personal sin.
+
+¶36 Or one may say that one is not bound to answer to any action which touches loss of life or
+member, or the right of property, until one is of the full age of twenty-one years or upwards. And
+there are other dilatory [exceptions] founded on the personality of the respondents, as appears
+above.
+
+¶37 **[97]** *Ch. XII. Exceptions to Summonses.*
+
+¶38 In a plea commenced by summons one may say that one need not answer, because the plaintiff has
+no suit or deraignment or other manner of proof at hand, or because the plaintiff has not found
+surety to prosecute his plaint; or because one was not summoned, or not reasonably summoned, since
+one did not receive the summons from a free man, or received it from but one free man; or because
+one was summoned too late, or because one was not summoned upon the fee in question; or because one
+had no notice of the matter to which one was to answer; or because one was never summoned in respect
+of such plaintiff.
+
+¶39 *Ch. XIII. Exceptions to Vicious Counts.*
+
+¶40 As vicious writs are abateable, so also are vicious appeals; as if an appeal be not commenced
+within a year after the felony was done, or be not commenced before the coroner, or not in the
+county where the sin was done, or not at a proper place. Or, again, because of a variance or a want
+of affirmation in the appeal; or because of an omission or an interruption; or because the plaintiff
+has in the same appeal made default against other appellees.
+
+¶41 Sometimes it happens that a thing that has been robbed or stolen is found in the possession of a
+lawful man against whom the lord of the property or of the possession makes his appeal, alleging
+that he knows no other robber or thief of that thing. In such case we must distinguish, for if such
+a possessor alleges that the accuser gave or sold or bailed the thing to him, and avows the thing
+without collusion, then the possessor is quit or at least plevisable until the coming of the
+justices; and so of several mesne [owners] up to the last, and he must abide his judgment. And when
+the justices come the first possessor must be first arraigned, and he must say how the thing came to
+him; but though he may wish to vouch to warranty he cannot do this, and no law compels him in a
+personal suit to plead the title by **[98]** which he held possession; but, by way of voucher, he
+may say that he has a defender and that he came by the thing in a lawful way, *e.g.* by purchase in
+such a market or other place, without saying from whom, if he does not know or does not wish to say.
+In this case the sheriff of the place must be bidden to cause jurors to come; and if the answer be
+found true he will go quit, and if not he is to be condemned just as though the plaintiff had proved
+the felony. And if any [third] person puts himself forward and avows the thing as his own, he is not
+at once to be received as a party, but in the first place the cause must be tried between those who
+have first made themselves parties to it; and this done, let the stranger make himself a party if he
+pleases. And if the supposed sale took place within a liberty and the sheriff returns that he cannot
+execute the writ because of the franchise of such or such an honour or place, but has bidden the
+lord of the franchise or the bailiffs make a return and they have done nothing, then the sheriff
+must be told ‘*quod non omittat propter talem libertatem*,’ but must enter and do execution. And if
+the possessor says that he came to the thing by the hand of such and such a man, whom he names, and
+that man be present, and will enter into the defence without collusion, then he shall be received to
+do this, and the other [the person originally accused] shall go quit. But if he [the third person]
+denies the alleged contract, then this affirmative and negative must be tried by battle or jury.
+Nevertheless, at the suit of the king, the possessor must plead his title to possession or must
+purge himself, for two things are necessary to us, conscience making for us and a good reputation
+among our neighbours. And what is said about showing title to possession holds good also when one is
+charged at the king’s suit with having a forged writ or bad money, or stolen goods, or things that
+have been lost and found, or that have been mislaid, or that have strayed. And albeit that the last
+possessor acquits himself of the felony, nevertheless if the plaintiff proves that the thing is his
+as having been stolen, mislaid, or otherwise lost out of his possession, the **[99]** law wills that
+he shall recover his thing without being compelled to pay for it.
+
+¶42 Again, we may have a dilatory exception to a vicious count on the ground of a variance between
+the words of th{e} writ and the nature of the action and the count, as if t{he} plaintiff omits a
+charging word, or puts into his count {a} charging word which should not have been pronounced in
+that action, *e.g.* ‘felony’ in a venial action.
+
+¶43 And as a defendant has a dilatory exception to abate a vicious count, so the plaintiff has a
+replication against the defendant for a vicious defence. But because, in an appeal of felony, no one
+ought to be treated or judged as undefended, it is enough for anyone to deny the felony
+compendiously, although he does not use in his defence every word that is set forth in the appeal.
+But in venial actions where the defendants say nothing by way of excuse against that which is
+surmised against them, they may be adjudged and condemned as undefended, and the like is the case if
+one defends oneself improperly or insufficiently.
+
+¶44 *Ch. XIV. Exceptions against Approvers.*
+
+¶45 To an approver one may answer thus:—‘Sir, I am a lawful man and in the king’s faith and pledged
+by frank pledges, and this approver is a felon attainted by confession and outside the king’s faith,
+and therefore outside the peace, so that he has lost his free voice and forfeited every right and
+every action, so that he has no *persona* that is receivable in any action, any more than has one
+who is outlawed by judgment.’ Or one may say that he ought not to answer because he was not named in
+his accuser’s first appeal nor before the coroner. And the defendant is not bound to answer, but is
+to be delivered to his frank pledges, if he be in a tithing, or to other mainpernors who will
+produce him if he be appealed or indicted, unless indeed the approver can aid himself by a
+replication to the effect that the appellee is indicted of the same crime or is in some manner
+outside the king’s faith.
+
+¶46 **[100]** *Ch. XV. Exceptions to Indictments.*
+
+¶47 To indictments there are these exceptions:—‘Sire, I crave an inspection of the indictment
+whereby exceptions may accrue to me, as to the person of the indictors and to the manner of the
+indictment.’ For serfs can indict no one. Or if the indictment be not made by a complete dozen of
+free men, or be made by those who cannot indict anyone, or be not sealed with the seal of twelve or
+more jurors and put on record by a judge authorised thereto, or if the indictment make no mention of
+any particular deed, or be not made within the year and by credible folk of good fame, no one is
+bound to answer it; nor if it be not made by neighbours of the same county, nor if it be in general
+words, for a general slander will not defame anyone nor force him to answer, as if the indictment be
+that such an one is a homicide, or a thief, or an evil doer, without saying what particular sin he
+has committed; for to the empty voice of the people one must not give hearing, credence, or faith.
+
+¶48 Or one may say that since the felony was committed there has been an eyre of the justices in
+which nothing was alleged about it.
+
+¶49 *Ch. XVI. Answer in a Case of Treason.*
+
+¶50 Dorling, who is here, defends all treasons and felonies and all that is against the peace of our
+lord the king. And as regards the confederation, he may say thus:—‘Sir, albeit there was an alliance
+between us by homage at a certain time, nevertheless at the time at which, according to his count, I
+was guilty of this treason, I had surrendered to him all the fee that I held of him,’ or ‘had lost
+it by judgment,’ or ‘by a disseisin which the plaintiff did to me,’ or ‘he himself assigned me over
+that I should acknowledge another as my immediate lord for the whole fee.’ In which case the charge
+of felony is destroyed and the plaintiff is to be condemned.
+
+¶51 **[101]** And as to the confederation by oath of fealty, he may say that the plaintiff undid the
+alliance between them at this or that point. Or he may say thus:—‘The fealty in question issued from
+a fee of which the defendant is not tenant either in demesne or in seignory.’
+
+¶52 And as to an alliance by courtesy, he may say, that the said benefit endured only for a time
+which had elapsed before the time named in the appeal, for never after that did the appellor pay him
+the pension or other courtesy save under stress of judgment and against his will. Or thus, that
+before the time set forth in the appeal the appellee surrendered to the appellor the writings that
+secured the said pension, or released or quitclaimed him, whereby the alliance was undone. In these
+cases there will be judgment for the defendant.
+
+¶53 *Ch. XVII. Answer in a Case of Arson.*
+
+¶54 To a charge of arson one may say that the event was the outcome of mischance and not of
+forethought felony.
+
+¶55 *Ch. XVIII. Arson and Homicide.*
+
+¶56 To an appeal of homicide he may say, that the action does not belong to the female plaintiff,
+since the dead man was not slain in her arms or in her seisin. Or thus:—‘Sir, this plaintiff has no
+action, since there is one nearer in blood to the dead man who has entered his appeal and is the
+person to make the accusation.’ Or he may say that he is not bound to answer in England for a deed
+done out of the realm unless it be for something that touches the right of the king, *e.g.* the
+king’s person or heritage; nor need he answer in a privileged place where the king’s writ does not
+run for what was done outside its boundaries, nor *vice versa*, nor in a franchise for what was done
+in the geldable, nor *vice versa*.
+
+¶57 Or he can say:—‘not feloniously, but by misadventure, or by lawful judgment.’ Or thus:—‘not
+against the peace **[102]** but as one slain while fleeing from justice, or as a notorious felon, or
+as one who when slain was not in the king’s peace or in the king’s faith.’
+
+¶58 *Ch. XIX. Of Larceny.*
+
+¶59 To the appeal of robbery or larceny he may say:—that wrongfully he makes this appeal, since he
+himself brought an action against the same persons venially in the form of trespass before such and
+such judges. And if anyone wishes to cover his larceny by avowing the goods as waif or stray, he
+ought to show a title to the franchise of waif and stray; but this exception may be encountered by
+this peremptory replication:—‘Sir, such an avowry ought not to avail, for that he at once renewed
+this estray, or waif, or those goods that had been found, or hid them, or sold or slew the beasts in
+question, or put them where no view or notice of them could be had by the neighbours, whereas he
+ought to have published the matter by solemn cry in the neighbouring markets and churches, and
+displayed and kept them in a public place for a whole year.’
+
+¶60 To the exception founded on a distress there is this replication:—‘Sir, this avowry should not
+avail him, for he was not a known bailiff in this hundred,’ or ‘for he did it not in the way of
+distress, for he did not take the things at a proper season or hour, and he showed no warrant, but
+by night,’ or in some other manner, ‘he robbed or stole them feloniously,’ &c. And in the same
+manner there may be a replication as to robbery done under colour of disseisin.
+
+¶61 *Ch. XX. Of Hamsoken.*
+
+¶62 To a charge of hamsoken he may say that he entered into the tenement without felony and not
+against the peace but as into his own demesne.
+
+¶63 **[103]** *Ch. XXI. Of Rape.*
+
+¶64 In an appeal of rape he may defend the felony and say that he did not corrupt her against her
+will, but with her assent, as fully appeared from this that she conceived a child by him at the same
+hour, and on the other hand no presumption arises that he took her against her will since there were
+no torn clothes, bloodshed, hue and cry, or other evidence of violence.
+
+¶65 *Ch. XXII. Of Imprisonment.*
+
+¶66 To an appeal of imprisonment he may say that what he did, he did by the lawful judgment of such
+a judge. But to this exception there is the replication that, after a warrant had come to him for
+the delivery of the appellor, he kept him in prison for the time named in the appeal.
+
+¶67 *Ch. XXIII. Of Mayhem.*
+
+¶68 In mayhem he may defend the words that have to be defended and crave a view of the wound, for
+the appellor may be complaining of a wound given to such a part of his body that it cannot be
+adjudged a mayhem. And so with an appeal of wounding.
+
+¶69 [^64]On the king’s death his seals are put away in safety, all pleas are suspended, all gaols
+opened; no justice, bailiff, or minister of the king can discharge any duty, for his warrant fails
+him; and all outlaws and waifs and those who have abjured or been banished from the realm, return,
+save those who have been exiled or banished for ever.
+
+¶70 In case anyone returns before this, he is not therefor to be pursued unless he will not come
+into the peace and submit to justice; and if he be brought into court and **[104]** accused of
+outlawry, he can say that he has been inlawed by the king’s charter; or he can say that the outlawry
+should not hurt him, since he had not reached the age of twenty-one years on the day of the
+outlawry; or that he was not outlawed for felony; or that the felony was not done in that county; or
+that he was not outlawed in England, or not in the land of the king where his writ runs, (for an
+outlawry pronounced against a man in the bishopric of Durham or elsewhere in the lands where the
+king’s writ does not run harms no one who dwells in the land where that writ does run, and *vice
+versa*); or because the felony was not done in the time of the king that now is, or was not done
+since the last eyre of the justices in such a county; or because the process of outlawry was false
+or upon a false warrant or without warrant; or because he was lying sick in bed under an essoin *de
+malo lecti*; or because the man for whose death he was outlawed is alive; or because on the day of
+the outlawry he was in prison; or because he was in the service of the King of heaven on his way to
+the land of Jerusalem, or in the service of the earthly king for the common good of the realm; or
+because he was in the king’s protection; or because he was mad with a continuous madness, or a born
+fool, or deaf and dumb, or professed in religion: in which cases if he prays to be received to
+answer, he is receivable, and then the question must be put to the plaintiff, or proclamation must
+be made that if anyone knows any cause why this man should not be inlawed, he must appear on a
+certain day.
+
+¶71 When all necessary parties are present in court and the writs, the original writ and the
+justices’ commission, have been read in their hearing, then the plaintiff must set forth the
+quantity and quality of his plaint, and then the disseisor or his bailiffs must, each for himself,
+make answer in this manner:—He answers and says for himself that he has done no tort and no
+disseisin, and has nothing in the tenements mentioned in the plaint. And so each one answers in the
+same way, until it comes to the tenant in whose name the disseisin was done, and he may answer
+**[105]** and say that he entered not by disseisin but by the feoffment of one *D.* who is not named
+in the writ, and it may be that *D.* entered by *E.*, and so there may be several mesne tenants by
+divers feoffments between the first disseisor and the now tenant; but in this case there can be no
+voucher to warranty, because of the personal trespass; and therefore everyone should beware how he
+makes a contract touching a thing that is vicious, and should take such a security or pledge in the
+contract that he may, if need be, have a way of recovery open to him if he loses the thing, for a
+little covetousness often returns a hurtful reward. And for this reason lords are wont to guard
+their fees so well that no one may enter them by intrusions or disseisins or by other vicious
+contracts, or otherwise than by contracts which are solemnly recorded in the full courts of those
+lords, so that the lords may not be obliged to receive their enemies into their fees, or against
+their wills take the homage of their enemies; and also it is usual that no one shall enter until
+pledges have been found to make restitution to the purchaser or his heirs of the thing or its value,
+in case by lawful judgment he shall afterwards lose the thing by the sin of the alienor or by his
+inability to warrant. The person charged as a principal disseisor should take good care that the
+plaintiff does not put too much land into his plaint, so that he, the defendant, does not answer for
+a larger quantity than he can avow. He can say that there is a variance between the original writ
+and the justices’ commission, or that there is some vice in one of the writs.
+
+¶72 In the writ it is said:—‘*A.* complains to you that *B. E.*’;—to these words an exception may be
+taken on the score of a mistake in names or surnames, as if Reynold be put for Arnold, or Margery
+for Margaret, or the like. Or he may say that the writ is vicious because of a flaw in the surnames,
+or the omission of titles of dignity. Thus if a bishop, abbot, prior, or other prelate be disseised
+in right of his dignity and complains simply of a trespass done to his person and not to his church
+or dignity, and speaks **[106]** thus: ‘*A.* complains to you,’ whereas in this case he should have
+said ‘*A.*, Bishop of London, complains to you’; and so it is with the names of the disseisors.
+
+¶73 Or he may say that the writ is vicious, for that the plaintiff who is named in the plaint as
+sole plaintiff has no action unless it be in right of another who is not named in the writ; or
+because the writ says ‘*disseisivit eum*,’ where it ought to have said ‘*disseisivit eam*’ or
+‘*eos*,’ or that it should have said not ‘*eam*’ but ‘*eum*,’ or *vice versa*.
+
+¶74 And the writ says ‘*injuste et sine judicio*’; and to this one may say ‘not wrongfully, but
+rightfully as one who was repelling the violence of another or making a speedy re-ejectment.’
+
+¶75 And note that one may be disseised ‘*injuste et sine judicio*,’ or ‘*injuste*’ but not ‘*sine
+judicio*,’ as is the case of those who are disseised of their freehold by justices who have no
+warrant to do this, but nevertheless adjudge that a man be ejected from his possession. And one may
+be disseised ‘*juste*’ but ‘*sine judicio*,’ as in the cases [of speedy re-ejectment] mentioned
+above. Or again it may be both ‘*juste*’ and ‘*per judicium*.’ And out of this exceptions may arise;
+thus—‘not *sine judicio* but *per judicium*,’ and this may be by the judgment of judges delegate or
+of judges ordinary, such as are the suitors of a court.
+
+¶76 Again, a writ may be vicious because of the misnomer of the vill, as if a hamlet be called a
+vill, or a vill be not rightly named, or if the vill be not distinguished where there are two vills
+of the same name in one county.
+
+¶77 And an exception may arise out of the words ‘*infra terminum*,’ if the disseisin took place
+before the term of limitation.
+
+¶78 A distress one may avow as having been made for the arrears of a pension or under an obligation
+by specialty, but with the saving clause that one has done no tort. [And an exception may be taken]
+because another writ in the same action is pending between the same parties. Or the tenant may say
+that the plaintiff complains wrongfully, because **[107]** the plaintiff on his own plaint has
+already by a lawful judgment lost this land to the tenant, or has released or quitclaimed all his
+right to the tenant, or otherwise ratified the tenant’s estate, or on a previous occasion withdrew
+from his action before such and such judges.
+
+¶79 [^65]By way of aid for men’s memory, writings, charters and muniments are very necessary to
+testify the conditions and the terms of contracts under a statute of Leuthfred, who ordained that
+one might deny . . . sayings and contracts . . . by making one’s law,[^66] and that plaintiffs
+should prove their writings or charters when these have been traversed and cannot be proved by
+jurors in England, being contracts made in foreign parts or in franchises, or elsewhere where the
+king’s writ does not run, either by jurors or by battle, according to the nature of the plaintiff’s
+action, and not by copies or a collation of other seals.
+
+¶80 In order to provide matter for respondents who are in search of exceptions, it is well to know
+the periods of limitation for actions and pleas, that so pleas may find their limits, and for this
+purpose prescriptions and usucapions were ordained. And about this matter Thurmod ordained that
+criminal actions in pursuit of vengeance should cease at the end of the first year, if they were not
+entered before that period, and he assigned the same period in actions for wreck, waif, estray and
+lost goods, for ‘vigilantibus’ only will the law aid. In personal venial actions he fixed the last
+eyre in those parts as a term of limitation, and in real and mixed actions he allowed forty years.
+But time does not run against the king in respect of the rights of the crown or his free estate.
+
+¶81 In an action of account, he may say that he never was the plaintiff’s receiver, nor the
+administrator of his money and goods, so as to be bound to account, and that what he received he
+received by title of loan and under a writing which provided for redelivery at a time certain. Or
+thus:—‘Albeit he was the plaintiff’s receiver or administrator **[108]** in France or elsewhere out
+of the realm or within some franchise, he is not bound to render an account in this realm, or where
+the king’s writ runs, or in the geldable, and *vice versa*.
+
+¶82 Or one can say that the writ is vicious because of a false supposal, in that it falsely supposes
+the defendant to be a fugitive and also no fee tenant within the bailiwick of him to whom the writ
+is sent. Or again, that he is not bound to account, for that one was only the plaintiff’s receiver
+from hand to mouth and rendered daily account of daily receipts, or spent and bought nothing save
+under the eyes of the plaintiff or of his folk. Or, for that the plaintiff is seised of the tallies
+and rolls and all that would enable the defendant to render an account. Or, because the defendant
+has an acquittance. Or, because he never was guardian of the plaintiff’s inheritance as being the
+plaintiff’s guardian, but was guardian of the thing as of his own proper thing during the time in
+question as he to whom the wardship of the fee belonged by right, whether that fee were socage or
+otherwise.
+
+¶83 In an action of naifty, the defendant may say that he is free, and if he proves this now or on
+another occasion by writ *de libertate probanda*, then he is quit for ever from all claim on the
+part of the plaintiff, unless some reasonable exception encounters him. And as to the seisin of
+villain services, he may say that these services he did wrongfully and under the extortion and
+duress of the plaintiff and his bailiffs, or by way of the services due from the villainage or
+villain fee that he held of the plaintiff, and not by reason of any serfage in his blood. And note
+two things: first, that if the defendant can show a free stock among his ancestors at his
+conception, or his birth, or afterwards, he is accounted a free man for ever, although there be
+present his father, mother, brothers, cousins, and all his kindred, who confess themselves to be the
+plaintiff’s serfs and testify that the defendant is a serf; secondly, that long tenure of villainage
+will not make a serf out of a free man any more than long tenure of a free fee will make a free man
+out of **[109]** a serf, for freedom is never destroyed by prescription of time.
+
+¶84 Proofs of controverted statements are given in divers ways, sometimes by record, sometimes by
+battle, sometimes by witnesses, sometimes by the confession of the adverse parties.
+
+¶85 (i.) By record, as if the parties have assented to some enrolment, or to the award of some judge
+ordinary or delegate.
+
+¶86 (ii.) By battle, for this usage is held for law in England by the warrant of our Lord God in the
+matter of the battle joined between David on behalf of the people of Israel of the one part, and
+Goliath on the part of the Philistines of the other part, so that proof in cases of felony and in
+other cases is made by combat. But there are distinctions to be drawn according to the diversity of
+actions, for as there are personal and real actions, so there are personal and real combats—personal
+combats in personal actions, real in real. And these combats differ thus: in personal combats for
+felony no one can fight for another, though in venial personal actions it is lawful for a plaintiff
+to do battle by the body of a lawful witness; but in the case of real combats, because no one can be
+a witness on his own behalf and no one can be allowed to deraign his own real right, it is right
+that such combats should be fought on the plaintiff’s part by a witness, but a defendant may
+nevertheless defend his own right by his own body or by the body of a free man of his. And there is
+this further difference that in appeals no one can fight in the stead of another, but in real
+actions it is otherwise, for if a mischance happens to one of the parties so that he cannot fight,
+his eldest legitimate son may do battle for him.
+
+¶87 Combat is a battle between two men, and this suffices to prove the truth, in that victory is
+accounted proof. Battles are joined in other cases besides felonies, for they are used for the
+attainting of various falsehoods, for if anyone has done me any falsehood in deed or in word, and if
+this is appealed or impeached in court, then if he denies it, I can **[110]** prove against him by
+jurors, or by my body, or by the body of a witness. And if my complaint be of a false judgment given
+by more than one, then I need prove this only against him who pronounced the judgment on behalf of
+the court. And so if you deny your gift, bailment, sale, pledge, writing, seal, or other contract or
+speech or deed said or done by you.
+
+¶88 Nevertheless we must draw a distinction as regards the quality of causes, for, as already said,
+in appeals of felony no one can fight for another, but in venial cases, although one be slain in the
+battle, for all that no homicide is considered to have been committed, but those who are vanquished
+or their clients for them are wont to render to the vanquishers sixty shillings in the name of
+‘recreancy’ and a halfpenny for a purse to put this money in, and besides this there is judgment
+against the principal. In a case in which battle cannot be joined and there is no witness, men used
+to have recourse in personal actions to the miracles of God, in this manner:—if the defendant was a
+woman or of such condition that battle could not be joined and the plaintiff had no witnesses to
+prove his case, then it was at the election of the defendant to purge his fame by the miracle of God
+or to concede the proof to the plaintiff. And in the reverse case [where the plaintiff could not
+fight] the proof [by ordeal] belonged to the plaintiff only. On the day of the proof or purgation,
+after the benediction and malediction by the priest robed in his mass vestments, and after the oaths
+of the parties, the practice was to keep the party in ward[^67] and to place in the middle of his
+hand a piece of red-hot iron, in case he was a free man, or if he were not a free man then to put
+his hand or foot in boiling water—or something else that it was impossible for him to do without a
+miracle of God, and if he suffered no harm, the adverse party remained as one attainted. But holy
+Christianity would not suffer that God [should be tempted thus if it could be avoided].
+
+¶89 Battle cannot be joined between all folk, for it can only be joined between ‘peer-equals,’ nor
+even between all peers, **[111]** for not between father and son, nor between women, nor infants,
+nor clerks, nor kinsmen by blood or by affinity. Men and women are not ‘peer-equals,’ nor a holy man
+and an excommunicate, nor a Christian and one who is no Christian, nor a sound man and a leper, nor
+a man in good estate and a mad man, nor a sane man and a born fool, nor a whole man and a maimed
+man, nor a man and a child, nor a clerk and a layman, nor a man professed in religion and one who is
+secular, nor a loyal man and a felon, nor a man who is in the king’s faith and one who is not, nor
+lord and tenant or servant.
+
+¶90 Battle also may be prevented by the triviality of the thing that lies in debate or demand, or by
+many other reason{s} as appears in the law of fees; but nevertheless if those between whom battle
+does not lie wish to fight and battle is joined between them, this is no injury to them; and if a
+man offers to fight armed and was not originally tendered as a champion by either of the parties,
+and the adverse party craves judgment of his opponent’s default as having tendered a witness who
+offered to deraign the matter and now tenders to furnish the battle by another who has not
+previously been seen or heard in court, and who therefore cannot fight or furnish the battle, then
+this exception must be tried as one that is peremptory of the action, if the parties will demur on
+this point.
+
+[^64]: It is plain that here or hereabouts a new chapter begins; but we have scrupled to interfere
+  with the numeration of the chapters given in the old edition, as references may have been made to
+  it.
+
+[^65]: This paragraph occurs again; see IV. c. xxvii.
+
+[^66]: The text as it stands is unintelligible.
+
+[^67]: Translation doubtful.
+
+¶91 *Ch. XXIV. The Oath of Battle.*
+
+¶92 After battle joined and adjourned, when the parties are present and duly armed, the defendant
+shall swear in the first place as follows:—Hear this thou man whom I hold by the hand, who hast
+thyself called N. by thy right name of baptism, never did I slay such an one thy father—or never did
+or said such a thing on such a day, &c.—so help me God and the holy Gospels.
+
+¶93 Afterwards the plaintiff shall swear thus:—Hear this thou man whom I hold by the hand, who hast
+thyself **[112]** called J. by thy right name of baptism, that thou art perjured, for that on such a
+day etc. feloniously didst thou slay—or, saidest or didst such a thing etc.
+
+¶94 *Ch. XXV. The Order of Combat.*
+
+¶95 The oaths having been taken, it must be observed that the parties, of whatever condition they
+may be, whether knights or others, are armed according to the ancient usage. The ancient usage as to
+armour in all sorts of battles is this: the bodies shall be armed without iron, horn or whalebone,
+and the heads, necks and hands shall be bare, and the reins, thighs, legs and feet shall be armed
+with leather, and each shall have a shield of leather and a horned baton of a certain length.
+
+¶96 The plaintiff shall come to his post facing the east, and the defendant facing the west, and at
+their posts they shall swear that they have not on them any charm or deceit, and that they have
+eaten, drunken and used nothing whereby the truth may be disturbed or abased or the law of the devil
+exalted, so help them God and the holy gospels. After this a cry shall be made that none do disturb
+the battle by deed, cry or noise, upon pain of corporal punishment. And thereupon they are to begin
+their strokes, and if the defendant can defend himself until the sun goes down and craves judgment
+of the plaintiff’s default, in that case judgment is given for the defendant. And if fraud be found
+in one of the parties, as a privy weapon or other unallowable thing, and his adversary craves
+judgment of the fraud, then they shall at once be separated and judgment shall at once be given. And
+if the vanquished confesses his sin in the hearing of the people, or says the horrible word ‘craven’
+in sign of his recreancy, or his left foot be disarmed and uncovered in sign of his recreancy,
+judgment is at once given upon the principal matter.
+
+¶97 **[113]** *Ch. XXVI. Exceptions in cases of Personal Trespass.*
+
+¶98 As to personal trespasses this exception is available: ‘Sir, wrongfully he impleads me for this
+trespass, for he himself impleaded another or others before such and such judges at such a place for
+the same trespass and said nothing of me in his plaint; and forasmuch as he recovered by judgment
+full damages against those who were thus named in his plaint, and now is only bringing this suit
+against me to recover damages, and law will not concede that one should have double damages for one
+wrong, I crave judgment of his action.’
+
+¶99 As regards alienations and occupation of the royal franchises belonging to the dignity of the
+crown, there can be no voucher to warranty, nor demand of a view, nor reliance on a title by
+prescription, for as regards these dignities no one can aid himself by the exception of long
+prescription, but such avowries of long continuance are rather to be reckoned as persistence in
+wrongdoing than as lawful exceptions, since no time runs against the king in his franchises, but the
+king is treated in the likeness of an infant who cannot lose [by negligence]; so that it behoves
+every person to excuse himself for his own personal trespass against the king or another in
+occupying a franchise; and this he may do in two ways: either he may allege that his ancestor whose
+heir he is died seised, so that he has used the franchise as a thing annexed to his fee; or he may
+allege that he from whom he purchased his fee was seised of this franchise as annexed to that fee so
+long as he was in possession. But this exception is encounterable by this replication:—‘Sir, by this
+avowry he cannot shield or excuse himself, for albeit such a one his predecessor was seised, he
+could not alienate such a franchise, for kings never make feoffments in such wise that their
+feoffees can make assigns.’
+
+¶100 **[114]** *Ch. XXVII. Of Purprestures.*
+
+¶101 As to purprestures, if the defendant can excuse his tort, he need not answer without writ, any
+more than to an action for franchises, or to an action founded on some wrong done by him in respect
+of land or fee or appurtenances against some one other than the king, not even at the king’s command
+unless it be in the king’s presence. And if the original tort [of purpresture] was not the deed of
+the defendant, then there may be voucher to warranty.
+
+¶102 *Ch. XXVIII. Of Treasure Trove.*
+
+¶103 An alienation of treasure trove one may avow if one has privilege or authority in the matter,
+or one may say that oneself put the treasure where it was found, or some one else within time of
+memory, so that the king has no action.
+
+¶104 *Ch. XXIX. Of Wreck.*
+
+¶105 In an action of wreck he may say that the king has no right, for that the year given to the
+other [*i.e.* the owner of wrecked goods] for his action, is not yet passed; and so with waif,
+estray, or other goods lost and found; or, for that the man to whom the goods belonged is known and
+alive; or, for that the goods were taken far out at sea and were not thrown on the land by the tide.
+
+¶106 *Ch. XXX. [Of Usury.]*
+
+¶107 To a charge of usury he may say that although he lent his corn in the winter and was to receive
+in September the best price that could have been obtained for it during the mean time; or, although
+he lent his money and was to receive for it the best return[^68] by the year—for all this, he was no
+usurer.
+
+[^68]: Translation doubtful.
+
+¶108 **[115]** *Ch. XXXI. Of Hunting.*
+
+¶109 To actions for hunting, coursing or fishing he can say that he has done no injury, because it
+was his right to hunt and course there, or because it was his common fishery appendant to his fee in
+such a place.
+
+¶110 *Ch. XXXII. Of Obligation.*
+
+¶111 As to obligations, he can say that although this obligation is his deed, it cannot charge him,
+being one that is vicious, or founded on a false supposal, or because he has received no penny or
+other thing by way of equivalent, or because of an intermixture of sin or bad faith, as has been
+said above about contracts that are abateable as vicious; or he can allege payment or quit-claim, or
+a later contract.
+
+¶112 In a case of waste [he may say] that he has done nothing which can be adjudged waste, or that
+he has taken nothing beyond reasonable estovers for his housebote and haybote, or he may claim a fee
+in the tenement by some lawful title.
+
+¶113 *Ch. XXXIII. Of Attaint.*
+
+¶114 If either party say that the jurors in any jury have made false oath, the law will succour the
+plaintiff by an action of attaint, which must be taken before twenty-four jurors, so that each false
+witness may be attainted by two jurors. In which case if the first jurors [contest the falsity of
+their oath], it behoves the plaintiff to have present under the seal of the king, or of the party,
+or of the judge, the process of the plea and to say in what particular they swore falsely; or else
+the tenant may say that the plaintiff should not be answered in this attaint because the former
+judgment has not yet taken full effect, because the principal matter in whole or in part, or as
+regards the satisfaction of damages, has yet to be executed. Other exceptions there are which go to
+challenge the persons of the jurors, as will appear in the following chapter.
+
+¶115 **[116]** *Ch. XXXIV. The Order of an Attaint.*
+
+¶116 For that it is the plaintiff’s duty to prove his action, and the affirmer must prove his
+affirmative, not the denier his negative, and according to the word of God two proper witnesses are
+sufficient for every testimony, our usages decree that the affirming party shall by the aid of the
+court cause to come the fittest of the neighbours as witnesses, so that a jury may be formed of at
+least twelve men, as has been ordained by an ancient assize, and if two of these men are by the full
+verdict of themselves and the other jurors, or (in case all the jurors are not of one opinion) then
+by good examination of all the jurors, found to be fit witnesses,[^69] this is sufficient, and if
+this be not so, or if the jurors say quite generally that they know nothing or are in doubt, or if
+they do not find expressly against the defendant, or if they find for the defendant, in such cases
+judgment must be given against the plaintiff, since he has not proved his assertion. And although
+the defendant may wish to have recourse to some other defence, he is not to be received to this.
+
+Challenges may be made against jurors, as against witnesses, in this manner:—‘Sir, such an one is
+not a fit juror, for he is one of those who indicted me of mortal crime, so that if I was not
+destroyed I owe him no thanks for that, and thus he is my mortal enemy:’ or some other cause of
+enmity may be named—or ‘because he is excommunicate or indicted or appealed of mortal felony;’ or,
+‘because he is not in the king’s faith—or, has been previously attainted of a false oath, or of
+false witness—or, has suffered such and such a corporal punishment through his sin—or, is otherwise
+infamous—or, is the familiar, the cousin or kinsman of the adverse party or connected with **[117]**
+him by alliance or affinity—or, is a serf or otherwise in ward—or, is [hired] or procured by or the
+tenant of my adversary—or, is a woman—or, was outlawed or has abjured the realm—or, has procured
+himself to be on the jury—or, is within age, or lunatic or frantic.’ And many other exceptions by
+way of challenge are allowable, and if these be denied, the challenge shall be tried by fit and
+proper jurors, and according to this trial the juror shall be received or repelled. And if for want
+of jurors a jury cannot be taken at one time, it must be taken at another.
+
+[^69]: This is the only translation that we can give without suggesting large emendations. The
+  author, who has just referred to the canonical rule about two witnesses, seems to require that
+  there shall be among the twelve jurors two men who are proved, by the opinion of their fellows or
+  by an examination made by the judge, to be witnesses of the fact in dispute. But the passage may
+  be corrupt.
+
+¶117 *Ch. XXXV. Of Oaths.*
+
+¶118 Oaths vary in divers ways. The chief is the oath of fealty which is annexed to every homage
+issuing from a fee, and sometimes the oath of fealty issues from a residence or dwelling on the fee
+of another, and sometimes from a retainer in the service of another. The oath of fealty is in these
+words:—‘I will bear faith to such a king of life, member and worldly worship against all those who
+can live and die, from this day forward, so help me God and the holy gospels.’
+
+¶119 *Ch. XXXVI. [Of Homage.]*
+
+¶120 Homage is done in these words:—‘I become your man of such a fee,’ so that the quantity of the
+fee be expressed and specified and certain, and the lord may know how much and in what manner he
+must warrant to his tenant, and to how much he obliges his fee by the warranty, and the tenant may
+know for how much he becomes his lord’s man.
+
+¶121 *Ch. XXXVII. [Fealty annexed to Homage.]*
+
+¶122 The oath of fealty annexed to homage is in these words:—‘I will bear faith to such an one
+(naming him) of life and member etc. so long as I shall be his tenant, against all those etc.,
+saving my faith to the oath that I have **[118]** made to such a king.’ And if I have already sworn
+fealty to others than the king, then I must say thus:—‘saving my faith which I have sworn to the
+king and to my other lords.’ And if homage is to be done to the king or to another to whom the
+tenant has already sworn fealty, it is needless to swear fealty again, unless the alliance has been
+broken for some cause or another.
+
+¶123 *Ch. XXXVIII. Common Oaths.*
+
+¶124 Common oaths are made in these words:—‘I will speak truth of that which you shall ask of me
+about such a matter, so help me God etc.’ Oaths in assizes are made in these words:—‘I will speak
+truth concerning the fee of which I have had a view by the authority of this assize—or, concerning
+the fee about which this action of redisseisin is summoned—or, of the pasture and fee—or, of the
+nuisance, wall, ditch, pond, water-course, church, rent—or, of the fee burdened with the right in
+question—and for naught will I let to tell the truth etc.’
+
+¶125 The words ‘of life and member and worldly worship’ mean that he will never assent that the king
+or his other lord shall have damage in life or in member, or that his honour shall in any wise be
+diminished in power or fame.
+
+¶126 *Ch. XXXIX. Of Accords.*
+
+¶127 No law forbids peace and accord, and therefore everyone may agree with his adversary and
+release and quitclaim his right and his action. Nevertheless, so soon as one has affirmed and
+entered a personal action which imports infamy, he cannot make peace without the leave of the judge,
+though he may ‘subtract’ himself from his action, for every plaintiff in an action that imports
+infamy, if he does not attaint his adversary according to the words of the plaint that he has
+raised, may be adjudged infamous, just as his adversary would have been had he been attainted.
+However, in order to save from death men who are not **[119]** attainted of mortal sin, the parties
+are suffered to make accord after battle has been waged, but one of them will remain infamous.
+
+¶128 No one can make accord who is not of the age of twenty-one years or upwards, no one who is in
+ward, no one by attorney. In ward are serfs, married women, those professed in religion, infants
+within the age of fourteen years, heirs who are born fools, heirs who are deaf and dumb, heirs who
+are lepers, those who are in prison or under mainprise, and women who are in ward to the ‘advocates’
+who have the right to give them in marriage.

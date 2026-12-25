@@ -109,6 +109,25 @@ This is a plain-text edition of its books, one UTF-8 file per essay or section. 
 - [A Table of the Principal Matters](https://j-e-scriptorium.github.io/texts/coke-reports-verse/06-subject-table.txt): anonymous 18th c. poet
 - [End Matter](https://j-e-scriptorium.github.io/texts/coke-reports-verse/07-end-matter.txt)
 
+## The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026), attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W. Maitland, preface by Tom G. Turner
+
+- [Preface](https://j-e-scriptorium.github.io/texts/mirror-of-justices/01-preface.txt): Tom G. Turner
+- [Note on This Edition](https://j-e-scriptorium.github.io/texts/mirror-of-justices/02-note.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Introduction](https://j-e-scriptorium.github.io/texts/mirror-of-justices/03-introduction.txt): F. W. Maitland
+- [The Mirror of Justices (English)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/04-prologue-english.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [The Mirror of Justices (Law French)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/05-prologue-law-french.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Book I. Of Sins Against the Holy Peace (English)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/06-book-1-english.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Book I. Of Sins Against the Holy Peace (Law French)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/07-book-1-law-french.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Book II. Of Actions (English)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/08-book-2-english.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Book II. Of Actions (Law French)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/09-book-2-law-french.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Book III. Of Exceptions (English)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/10-book-3-english.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Book III. Of Exceptions (Law French)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/11-book-3-law-french.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Book IV. Of Judgment (English)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/12-book-4-english.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Book IV. Of Judgment (Law French)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/13-book-4-law-french.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Book V. Of Abuses (English)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/14-book-5-english.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [Book V. Of Abuses (Law French)](https://j-e-scriptorium.github.io/texts/mirror-of-justices/15-book-5-law-french.txt): attributed to Andrew Horne, trans. W. J. Whittaker
+- [End Matter](https://j-e-scriptorium.github.io/texts/mirror-of-justices/16-end-matter.txt)
+
 ## Index
 
 - [Index of all text files](https://j-e-scriptorium.github.io/texts/index.txt): every file with id, title, author, word count, and path

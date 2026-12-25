@@ -1,0 +1,79 @@
+# [mirror-of-justices/prologue-english] The Mirror of Justices (English)
+From: The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026),
+  attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W.
+  Maitland, preface by Tom G. Turner
+URL: https://j-e-scriptorium.github.io/mirror-of-justices.html#prologue
+Parallel text: ¶n of the English file translates ¶n of the Law French file.
+
+¶1 **[1]** THE MIRROR OF JUSTICES.
+
+¶2     Read me, whoe’er the substance of the laws
+    Desires to see, or plead with sage applause.
+    Here Ivory’s grace attracts apprentice eyes,
+    While profit for the coif our book supplies.
+    Horn—Andrew Horn—the author is who writes
+    [Thus Horn with Ivory, Truth with Grace unites].
+
+¶3 When I perceived that divers of those who should govern the law by rules of right had regard to
+their own earthly profit, and to the pleasing of princes and lords and friends, and to the amassing
+of lordships and goods, and would never assent that the right usages should be put in writing,
+whereby would be taken from them the power of arresting some by colour of judgment, and of exiling,
+imprisoning, or disheriting others, without suffering punishment therefor, and when I saw them
+cloaking their sin by the ‘exceptions’[^1] of error and ignorance, and having little or no regard to
+the salvation of the souls of sinners from damnation by lawful judgments, as their office demands,
+and having hitherto used to judge folk out of their own heads by abuses and precedents of others
+erring in the law, and not by the right rules of Holy Writ, to the great hindrance of your
+endeavour, all ye who build without foundation, and take on yourselves to judge before that ye are
+learned in jurisdiction, which is the very groundwork of your profession, and hold yourselves out as
+learned in the law of land before ye have mastered the law of **[2]** persons[^2] (like to those who
+study the liberal arts before the parts of speech[^3]): I, the prosecutor of false judges, and
+falsely imprisoned by their order, in my sojourn [in gaol] searched out the privileges[^4] of the
+king and the old rolls of his treasury, wherewith my friends solaced me, and there discovered the
+foundation and the generation of the customs of England which are established as law, and the
+guerdons of good judges and the punishment of others, and as briefly as I could I set in remembrance
+what is essential, for which end my companions aided me in the study of the Old Testament and the
+New, and the canon and the written law.
+
+¶4 And we discovered that law is nothing else than the rules laid down by our holy predecessors in
+Holy Writ for the salvation of souls from everlasting damnation, although it be obscured by false
+judges. And we found that all Holy Writ consists of the Old Testament and of the New. The Old
+contains three divisions—the law, the prophets, and the hagiographers. In the law there are the
+five[^5] volumes of the Pentateuch: to wit, Genesis, Exodus, Leviticus, Numbers, and Deuteronomy. In
+the class of the prophets there are eight volumes: to wit, Joshua, Judges, Samuel (which is the
+First and Second of Kings); the fourth is Malachiel, concerning the kings, and contains the Third
+and Fourth Books of Kings; the fifth is Isaiah, the sixth Jeremiah, the seventh Ezechiel, the eighth
+is the book of the twelve minor prophets. In the class of hagiographers there are nine volumes: to
+wit, Job, Psalms, Proverbs of Solomon, Ecclesiastes, the Song of Songs, Daniel, the Chronicles,
+Esdras, and Esther. And besides there are other books in the Old Testament, albeit they are not in
+the canon, such as Tobit, Judith, Maccabees, and **[3]** what is therein of Solomon and
+Ecclesiastes. The New Testament contains the Evangelists, the Apostles, and the Holy Fathers. The
+Evangelists contain four volumes; the writings of the Apostles contain four, the Epistles of Paul,
+the Canonical Epistles, the Apocalypse, and the Acts of the Apostles. Of the writings of the Holy
+Fathers there is no certain number determined.
+
+¶5 And I made a concordance of our usages with the Scriptures. And in a language easy to be
+understood, and for your aid and that of the commonalty of the people, and to the shame of false
+judges, I compiled this little summary of the law of persons, or the law of the folk, in five
+chapters: to wit, (1) Of sins against the holy peace, (2) Of actions, (3) Of exceptions, (4) Of
+judgments, (5) Of abuses. And this summary I have called The Mirror for Justices, according as I
+found the virtues and the substances sanctioned by bulls and by holy usages which have obtained
+since the time of King Arthur in accordance with the rules aforesaid.[^6] And I pray you to redress
+and adjust the defaults as best you may be warranted by good warrant, and to procure that the daily
+abuses of the law may be reproved and brought to naught.
+
+[^1]: We might say ‘special pleas,’ or simply excuses; but our author chooses to use a technical
+  term.
+
+[^2]: It appears from the last sentence of the book that our author regards his work as a treatise
+  on ‘the law of persons,’ which is more elementary than the law of land.
+
+[^3]: It is believed that this jingling contrast between *artes* and *partes* was not uncommon.
+
+[^4]: Perhaps in the sense of *privilegia* granted by the king—charters of immunity and the like.
+
+[^5]: As the text stands our author seems to make six volumes by adding the Pentateuch to its five
+  component books.
+
+[^6]: Apparently, *embullees* (Lat. *imbullatas*) must mean comprised in bulls or charters under
+  seal, such as those *privileges* of the kings to which the author has recently referred. He is to
+  give us the virtues and substances, that is, the force and substance of charters and usages.

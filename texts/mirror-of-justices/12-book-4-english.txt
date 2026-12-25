@@ -1,0 +1,876 @@
+# [mirror-of-justices/book-4-english] Book IV. Of Judgment (English)
+From: The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026),
+  attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W.
+  Maitland, preface by Tom G. Turner
+URL: https://j-e-scriptorium.github.io/mirror-of-justices.html#book-4
+Parallel text: ¶n of the English file translates ¶n of the Law French file.
+
+¶1 **[120]** BOOK IV. OF JUDGMENT.
+
+¶2     1. Of judgment.
+    2. The order of judgment.
+    3. Of jurisdiction.
+    4. Of punishable defaults.
+    5. Of defaults.
+    6. Of personal actions.
+    7. Of defaults in a real action.
+    8. Of mixed actions.
+    9. Of pledges and mainpernors.
+    10. Of defaults after summons.
+    11. Of a champion.
+    12. Of punishments.
+    13. Of the infamous.
+    14. Of *laesa majestas*.
+    15. Of arson.
+    16. Of the judgment of homicide.
+    17. Of various kinds of punishment.
+    18. Of false justices.
+    19. Of perjury.
+    20. Of the office of justices in eyre.
+    21. The articles of the eyre.
+    22. Of franchises.
+    23. Of the satisfaction of debts.
+    24. Disseisin.
+    25. Of amercements.
+    26. Of taxable amercements.
+    27. Of the office of justices in eyre.
+
+¶3 **[121]** BOOK IV.
+
+¶4 OF JUDGMENT.
+
+¶5 *Ch. I. Of Judgment.*
+
+¶6 The flower and the essence of the law are to be found in holy judgment, without which the law
+cannot take effect or attain its due end. And therefore we must pass to judgments. And these are not
+[to be pronounced] altogether according to the rigour of the Old Testament and the usages that were
+used by Moses and the prophets before the Incarnation of God, but with mitigation and temperament of
+grace and truth, of mercy and right, such as God Himself used upon earth, and in the New Testament
+commanded to be used, and such as the apostles and their successors have used since the incarnation,
+and according to the judgments of the wise men of old in pleas touching the usages of this realm.
+
+¶7 *Ch. II. The Order of Judgment.*
+
+¶8 Judgment springs from jurisdiction, which is the highest dignity belonging to the king. And there
+are two kinds of jurisdiction—ordinary and delegate. Ordinary jurisdiction has everyone who is not
+deprived of it by sin, for everyone may judge his neighbour according to the holy rules of right.
+But this jurisdiction is now restrained by the power of kings, so that none but the king has power
+to hold plea of trespass or debt, if it exceeds forty shillings, and no one can have cognisance of
+fee without writ; but still it is lawful for everyone to slay mortal sinners where, having good
+testimony, he finds them in the very act of their sin, **[122]** and this is warranted by his
+ordinary jurisdiction, be the sinners clerks or lay, within age or over age, and all others of
+whatever condition they be. In such cases the sins are called notorious sins. Of notoriety there are
+two kinds—notoriety in fact, and notoriety in law. Notoriety in fact: this is where no denial is
+possible and there is need of no jury by reason of the testimony of the people. Notoriety in law:
+this is where the sinners are attainted of their sin by confession or by jurors who bear testimony,
+or otherwise in court. Jurisdiction of this kind no one can claim by assignment.
+
+¶9 Assigned [or delegated] jurisdiction is that which the king assigns by the commissions of his
+writs, for without writ he cannot lawfully assign any jurisdiction, unless it be in the presence and
+with the assent of the parties. No one can assign jurisdiction but the king, and he may do this
+because he is not able to bear without assistance the charge that belongs to him for the punishment
+of the trespassers and the absolution of the sinners whom he has to govern. And therefore our
+forefathers ordained a seal and a chancellor to keep it and to grant remedial writs to all
+plaintiffs without [charge].
+
+¶10 Writs used to be of this fashion: they were without rasure, interlineation or false Latin,
+without transposition,[^70] without any flaw in the parchment, in the ink, or the writing, and they
+were written in English characters in a hand well-known as that of the Chancery. And they contained
+the names of the parties, the substance of the plaint, the name of the judge, and the name of the
+king or other the witness to the writ. Sometimes they were addressed to the lord of the fee,
+sometimes to the bailiff, sometimes to the justices of the bench, sometimes to the justices in eyre,
+sometimes to men whose names were given, sometimes to men whose names were not given, but who were
+addressed as bailiffs, justices, or sheriffs; and every plaintiff had a commission to his judge by
+writ patent as aforesaid. And now justices, sheriffs, and their clerks can falsify and suppress
+**[123]** and lose and amend and impair writs without discovery or punishment, because the writs now
+are close writs by an abuse of the law. And by the said seal only is jurisdiction assignable to all
+plaintiffs, and no difficulty should be made; and the chancellor is charged to do this, by oath upon
+his allegiance, for he is charged by the king that he will not sell or delay or deny remedial writ
+to anyone.
+
+[^70]: We cannot translate the *usuele* of the text.
+
+¶11 *Ch. III. Of Jurisdiction.*
+
+¶12 Jurisdiction is the power *jus dicere*. This power God gave to Moses, and this power have those
+who now hold His place upon earth, such as the pope and the emperor, and beneath them the king has
+now this power in his realm.
+
+¶13 The king by the authority of his dignity makes his justices in divers degrees and limits each
+his power, and this in various ways, sometimes for one special case, as in the commissions for the
+petty assizes, sometimes with a greater generality, as in the commissions of the justices in eyre,
+and of the chief justices who hold the pleas of the king, and of the justices of the bench, to whom
+power is given to hear and determine cases of the infringement of fines, grand assizes, pleas that
+have been removed into their court, and those which concern the rights of the king or the queen in
+respect of their fees, and suits founded on the king’s writs, where they are named generally or
+specially.
+
+Beside this, the barons of the exchequer have jurisdiction over the king’s receivers and bailiffs,
+and over the alienation of fees and rights belonging to the king in right of his crown. Sometimes
+jurisdiction is given to sheriffs on default being made by others, as appears when a writ says *Quod
+nisi feceris, vicecomes meus de comitatu illo faciet;* and sometimes by the default of those who
+have the return of returnable writs [*i.e.* the franchise *returnus brevium*]. Sometimes
+jurisdiction accrues to the justices of the bench, as when causes are removed out of the county
+courts, that they may come before the said justices; and sometimes in **[124]** order that record of
+suits [pending] in the inferior courts without writ may come before the justices of the bench; but
+whereas the *recordari facias* ought not to avail a plaintiff until after judgment has been given
+[by those to whom] the suits ought to be returned, and as suits begun by writ of right are to be
+sent back from the bench to the courts of the lords in case the lords have not made any default of
+right, so also suits which have been removed by *pone* are to be returned to the county courts in
+case they were removed before the parties had ever appeared in the county courts for the purpose of
+pleading.
+
+¶14 To the office of the chief justices it belongs to redress the wrongful judgments, the wrongs and
+errors of other justices, and to punish them; but this must be done by writ *Quod venire facias
+coram ipso rege processum et recordum cum brevi originali*. And it is before these justices that all
+writs are pleadable and returnable and to be determined in which are the words *coram ipso rege*,
+and writs which are not pleadable and returnable *coram rege* are returnable in the chancery. And it
+belongs to their office to hear and determine all plaints of personal torts done within twelve
+leagues round the place where the king is, and to deliver the gaols of all prisoners who are
+deliverable, and to determine all that is determinable by justices in eyre—but their power may be
+greater or less according to the nature of their commission.
+
+¶15 And again there is a kind of jurisdiction which is called ‘arbitral,’ and which is neither
+‘ordinary’ nor ‘assigned’; such is that which comes from the agreement of the parties.
+
+¶16 From jurisdiction arises judgment, but judgment has several meanings. In one of these judgment
+is the same as absolution of sins. In another it is the same as sentence, which sometimes sounds in
+good, as when it is for a reward, or for an acquittal from punishment, and sometimes it sounds in
+ill, as when it is for excommunication. In another sense judgment is the issue of a plea and the end
+of an ‘assigned’ jurisdiction, and this may be a temporary or a final end: temporary, as when there
+is a dilatory exception **[125]** but the suit remains in its integrity; final, as when there is a
+definitive sentence in the action.
+
+¶17 Judgments vary as sins vary; but for like sins there should be like judgments; for mortal sins
+according to the warrant of the Old Testament are absolved by death upon this earth, so far as lay
+judges are concerned. For in the Old Testament it is found that God commanded Moses that he should
+not suffer felons to live, so that a temporal punishment excuses sinners from the eternal
+punishment. But before we say any more of punishments we ought to see by what means and by what
+judgments contumacious sinners can be driven to appear in court.
+
+¶18 *Ch. IV. Of Punishable Defaults.*
+
+¶19 Defaults are punishable in divers ways. In appeals of felony they are punishable by judgment of
+outlawry, which judgment is this, that when on account of a felony anyone has been ordered by solemn
+cry to come to the king’s peace in three successive county courts, and he does not come, then he
+shall be accounted a wolf, and ‘Wolfshead!’ shall be cried against him, for that a wolf is a beast
+hated of all folk; and from that time forward it is lawful for anyone to slay him like a wolf. And
+there was a custom to bring the heads to the chief place in the county or the franchise, and one
+received ten marks from the county for the head of every outlaw or wolf. And these fugitives forfeit
+by their contumacy the realm, the peace, their friends and all that is of the peace or at the peace,
+and every kind of right that they ever had by any title, and all manner of law, not only for
+themselves but for their heirs for ever. And again, all confederation of homage, alliance, affinity,
+service, friendship, oaths, and all manner of obligations between outlaws and those of better
+condition are broken, disjoined, and undone by the judgment, and all manner of gifts, sales,
+contracts, and all manner of actions which they had against any are annulled, **[126]** and not
+merely as from the date of the judgment but as from the date of the felony in respect whereof the
+judgment is given, and from thenceforth he never can go back [behind the outlawry] to a denial of
+the felony unless the process of outlawry was vicious, except it be by the great mercy and grace of
+the king. Women are [not] pledged and put in tithing like men, but are waived [instead of being
+outlawed].
+
+¶20 *Ch. V. Of Defaults.*
+
+¶21 In venial personal actions defaults were punished thus: one took from the defendant moveable
+goods or immovables to the amount of the demand, and then they were summoned to hear judgment on
+their defaults. And on default after default judgment was given for the plaintiff. Afterwards the
+usage was changed in the time of king Henry I. so that no free man should be distrained by his body
+in a venial personal action so long as he had a fee, in which case judgment was given by default,
+[and this was so] until the time of king Henry III., so that the plaintiff, after the default,
+recovered seisin of the fee to hold in demesne until due satisfaction was made, so that a default
+brought more damage than profit to the person guilty of contumacy.
+
+¶22 Some actions are personal by name, but mixed in their introduction, such as ‘naifty,’ ‘account,’
+and ‘vee de naam.’ And there are some actions which savour of personal actions or of real actions in
+their introduction, but which, nevertheless, do not observe the rules of the actions of which they
+savour; such is the case in the ‘recognitions’ of the petty assizes; for if in these the tenants
+make default, there is no distress and no taking of the fee or any other thing into the king’s hand,
+but they are taken as if they were recognitions *ex officio*, and the judgments are pronounced
+according to the verdict of the jurors notwithstanding such defaults.[^71]
+
+[^71]: In the petty assizes the mesne process is not directed against the thing in dispute. Bracton
+  would not have called them real actions.
+
+¶23 **[127]** *Ch. VI. Of Personal Actions.*
+
+¶24 In the venial personal actions, if the defendants are not fee tenants, defaults used to be
+punished in this wise: in the first place it was awarded that their bodies should be taken, and if
+they could not be found they were put in exigend in whatever court the plea was, and they were
+demanded and cried for in three courts and no more, and if they did not appear at the fourth court,
+they were banished from the jurisdiction of the lord or the bailiffs of the court for years or for
+ever according to the amount of the trespass.
+
+¶25 *Ch. VII. Of Default in a Real Action.*
+
+¶26 Default in a real action is punishable thus: on the first default the thing demanded or its
+value is taken into the hand of the lord of the court, and the tenant is summoned to hear judgment
+of the default; but if the default be made after appearance, then the seisin is awarded to the
+plaintiff to hold by way of distress until he shall be ousted of it by lawful judgment; and then, if
+the tenant appears, in the first place he must replevy the thing that is demanded, and then must
+without delay answer for his default. And in this case he may deny the summons, saying that he was
+never summoned or never duly summoned, and about this he may make his law against the testimony of
+the summoners, although they be present; and if he can furnish his law he shall answer then to the
+action or the plaint.
+
+¶27 *Ch. VIII. Of Mixed Actions.*
+
+¶28 Defaults in mixed actions are punishable thus: the defendants are distrained by all their
+movable goods and their fees, save that they are not ejected from their possessions, and this from
+court to court until they appear and answer, and the issues come to the profit of the lord of the
+court.
+
+¶29 **[128]** *Ch. IX. Of Pledges and Mainpernors.*
+
+¶30 Pledges and mainpernors are all one, though they have different names; but pledges are those who
+pledge something other than a man’s body, as in real and mixed actions; mainpernors are found in
+personal actions only, and they pledge a man’s body. Safe pledges are those who are sufficient to
+render the thing in question or its value, and are free men and fee tenants of him to whom the
+complaint is made and in whose court the plea is to be commenced, and if anyone loses his body or
+his fee by a default, this is punishment enough without his being amerced, but the sinner is not at
+once amerciable until he has appeared in court and has not been able to excuse his tort or salve his
+default. And as no one is amerciable who appears before summons, so also the plaintiff and his
+pledges for prosecution are not to be amerced for a non-suit if the tenant renders according to the
+words of the writ which warrants the summons, or otherwise makes satisfaction. Thus if the king bids
+the sheriff order a certain person to render or to do something and that if he does not do it and
+the plaintiff finds surety to sue, then he is to summon, attach, or distrain the defendant etc., in
+this case if the sheriff does not admonish the defendant to render or to do according to the terms
+of the warrant, but at once takes security from the plaintiff, he, the sheriff, does an injury. So
+the plaintiff and his pledges for prosecution do not become amerciable until the defendant proffers
+himself in court against them and the plaintiff then makes default by non-suit.
+
+¶31 And those sheriffs also do wrong who defer to execute the commands of the king until the
+plaintiffs have found surety for the prosecution, when the writs make no mention of any requirement
+of surety.
+
+¶32 **[129]** *Ch. X. Of Defaults after Summons.*
+
+¶33 As there may be default of persons, so there may be default of things, *e.g.* of services
+issuing from a fee which is bound to render them. And if rent, suit, or other service due to any
+lord from his fee be in arrear, the tenant is not to be distrained by his movable goods, but ought
+to be summoned to salve his default, or to make satisfaction, or to answer why the services due to
+his lord from his possessions are in arrear; and if he does not appear on the summons, then by the
+award of the suitors of the lord’s court the fee is to be taken into the lord’s hand until he shall
+find pledges that he will submit to justice, and in addition he is to be summoned to hear judgment
+for his default; and if he comes not at the second summons, he is not amerciable for that until he
+appears, for he may still surrender the fee, or allege a privilege, or give some reason for not
+having obeyed the summons. And if the lord has no court or suitors of his own, or has not the power
+to do justice on his tenants in manner aforesaid, then this is to be done in the county, or in the
+hundred court, or else in the king’s court, or in the last resort by a writ of ‘customs and
+services,’ or some other remedial writ. And if the tenant has a mesne [lord] who is bound to acquit
+him, the lord by this loses nothing of his right, though he may be delayed; but the lord as
+aforesaid shall betake himself to his fee and the tenant may recover his damages wherever he can do
+so, and he must account it his own folly that he entered or abode in another man’s fee without the
+leave of the lord. And if anyone alienates another’s fee and enfeoffs a third person of the tenement
+to hold of him (the alienor), and thus makes himself a mesne between lord and tenant, to the
+prejudice of the lord, in that case the law used to take the course which will be described below.
+
+¶34 **[130]** *Ch. XI. Of a Champion.*
+
+¶35 If anyone says or does to the lord of whom he holds anything which makes for the damage of his
+body, or for his disherison, or for his great dishonour, in the first place by the award of the
+lord’s court or some other court, such person, if he is the lord’s tenant, is to be summoned, and
+then if he makes default he is to be distrained by his fee, or by his seigniory, until he appears;
+and if he appears and cannot acquit himself by his law with twelve hands or fewer according to the
+award of the court, then he shall be disinherited of the tenancy which he holds of his lord in that
+fee by the judgment of the suitors. And therefore it is fit that the tenants shall leave their mesne
+lords and achieve themselves immediately to the chief lords.[^72] And if anyone denies a service
+that he owes, then on the part of the lord it may be said that wrongfully he denies it, in whole or
+in part, and wrongfully because etc., and so forth, the lord counting on the seisin that he has had
+of the service by the hand of such an one whom he names, and then going on to say ‘and that such is
+his right etc.’ as will be explained below. And the tenant may elect to defend that right by his own
+body or by that of another, or may descend to the grand assize and pray that a recognition be made
+whether he hath greater right to hold the said fee of A [the lord] acquitted from that service as he
+now holds it, or the said A to have the said fee in demesne as he claims it.
+
+¶36 If the defendant wishes to defend his right by the body of another, then we must distinguish,
+for if the action is personal, then it is not necessary for him to have present any suit; but if the
+action is real and the tenant has his champion present, then the plaintiff must present his champion
+against the defendant’s champion, or he loses his count and his writ; but if the defendant has no
+champion **[131]** present, then the parties, if they have submitted to battle, must be adjourned to
+the next court, in order that they may then have their champions present. And this appears in
+Saxling’s case: Hunstan had bound himself in a debt of ten pounds to Saxling by an obligatory
+writing made at Rome; Hunstan denied the writing as ‘not his deed’; Saxling answered by way of
+replication, that wrongfully did Hunstan deny it, and wrongfully for that it was sealed with his
+seal, or with the seal of such an one which [Hunstan] had borrowed in such a day, year, and place;
+and [Saxling added] that if Hunstan would deny this, he, Saxling, was ready to prove it by the body
+of *A*, who saw it, or by *B* or *C*, who saw it, and if any mischance should befall them, then by
+another who could and would prove it. And thus it appears that there is no need to have suit present
+on the first day in these personal actions, but, as already said, the parties may be adjourned. And
+if anyone who cannot be a proper witness, or who is a hired [?] champion and was not named when the
+battle was waged, proffers himself to fight for one of the parties, and the adverse party challenges
+him and demands judgment of the default, then judgment must be given against him who proffers this
+champion. And in case any mischance happens to a champion so that he cannot fight according to his
+proffer, no one may be received to do battle in his stead, unless it be his eldest legitimate son,
+as has been said above.[^73] And if the champion of the tenant is vanquished, thereby all homage,
+alliance and oaths of fealty and homage between the lord who is plaintiff and the tenant who is
+defendant are undone, and the lord shall recover his fee to hold in demesne, as he would have
+recovered it by a grand assize. And if the lord’s champion is vanquished, then the judgment is that
+the tenant do hold his fee for ever quit of the service that has been demanded.
+
+¶37 If the king does any tort to any man of his who holds a fee of him in chief, the same procedure
+is to be observed, but the earls in parliament and the other suitors there have **[132]**
+jurisdiction, for the king cannot hear and determine such causes or give judgment in them by
+himself, nor by his judges, because the king is plaintiff. And as the lords may challenge their
+tenants for tort and despite done to them within the terms of their fealty, so the lords may be
+challenged for tort and despite done by them to their tenants; and if the lords will not deign to
+appear in court to answer their tenants, then it should be adjudged that the tenants do them no
+service for their fees until the lords have answered them.
+
+[^72]: If the mesne lord drops out of the tenure by forfeiting his rights, the sub-tenant must
+  achieve himself [*se accapitare*] to the superior lord, whose immediate tenant he now becomes.
+
+[^73]: P. 109.
+
+¶38 *Ch. XII. Of Punishments.*
+
+¶39 Punishment is satisfaction for a trespass or a sin.
+
+There are two kinds of punishments, (1) voluntary, (2) violent. A voluntary punishment is one to
+which a man submits himself of his own free will, as in the case of a compromise, and thus men may
+be driven to fulfil their contracts; but with such punishments the law does not concern itself. It
+concerns itself with violent punishments, which are of two kinds, (*a*) corporal, (*b*) pecuniary.
+Of corporal punishments some are mortal, some venial. Of mortal punishments some are by loss of
+head, some by a long ‘drawing,’ some by hanging, some by burning, some by burial alive, some by leap
+from a cliff or other perilous place, some by drowning, and some otherwise according to ancient
+privileges or usages. The sins which demand mortal punishments are the mortal sins. Of venial
+corporal punishments some are by loss of limb (as for the felony of mayhem where a member has been
+destroyed), others by loss of thumb (such is the punishment of false notaries, and of the cutting of
+purses with larceny of less than twelve, but more than six pence, but King Richard substituted for
+this the loss of an ear), others by loss of the tip of the tongue (as was the case with false
+witnesses); some by wound, some by imprisonment as a punishment for false imprisonment, some by loss
+of all goods movable and immovable (as in the case of delegated judges who give **[133]** false
+judgment, and of usurers attainted of usury after their deaths, but not if attainted while alive,
+for in that case they only lose their movables and may amend their sin by penance and repentance and
+have heirs); some by exile and abjuration of christendom, or of the realm, or of the vill or the fee
+and . . . . (as is the case of those attainted of personal trespass who have not wherewith to make
+satisfaction), some by banishment (as said above about those who are contumacious in venial personal
+actions and who hold no fee); some by other corporal punishments, as will appear incidentally
+hereafter.
+
+¶40 And albeit one sins by deed or by word, in all judgments in personal actions seven things must
+be weighed in the balance of holy conscience, to wit, (1) the cause, (2) the person, (3) the place,
+(4) the time, (5) the quality, (6) the quantity, (7) the event.[^74] (1) the cause—this may be
+mortal or venial; (2) the person of the plaintiff and of the defendant; (3) the place—whether in
+sanctuary or no; (4) the time—whether by day or by night; (5) the quality—whether the trespass be
+light or grave; (6) the quantity— this is self-evident; (7) the event—*e.g.* whether a taking was
+made by way of distress and lawful impounding, or by way of larceny and unlawful alienation.
+
+[^74]: Dig. xlviii. 19, 16; Bracton, f. 105.
+
+¶41 *Ch. XIII. Of the Infamous.*
+
+¶42 All who are lawfully attainted of a sin whence corporal punishment ensues are infamous. All who
+sin mortally or feloniously are infamous; all who perjure themselves by false testimony; all false
+judges; all usurers; and all who are attainted of those personal trespasses for which open penance
+is enjoined by right judgment but is forborne in favour of fines and amercements, the infliction of
+which instead of open penance is warranted by compassion. Also they are infamous who hunt after
+tombs and coffins by night or hidden things for evil purposes; also those who enslave a free man
+against his will or blemish the repute of **[134]** his liberty by extortion or by purchasing
+[writs]; also those who bring attaints and cannot prove the perjury, and thus bring slander on
+lawful jurors; also those who wrongfully indict or appeal an innocent man to the blemishment of his
+repute for any crime or other infamous personal trespass. For these three pleas are accounted
+odious: the first because holy writ does not agree with vengeance, but God has retained for Himself
+vengeance for crimes and enjoins mercy—and this is against the appeal of felony; the second, namely,
+the attaint for perjury, is odious because of the corporal punishment to which it leads; the third
+is odious because the law of nature forbids it and will not accord with the serfage of man or of any
+other creature.
+
+¶43 Also those are infamous who do mortal battle for hire; those who are vanquished in a battle
+adjudged between two men; those who withdraw from the battle after they have affirmed that they will
+fight, if the default be due to them; those who keep brothels of hired women; those who knowingly
+take back their wives when guilty of the sin of adultery; those who retain their wives whom they
+suspect of that sin; those who commit the sin of adultery; those who while their wives are alive
+espouse other women; those who elope with or corrupt a nun; those who take reward for suffering
+fornication; those who overlie their children to death; those who corrupt their relations by
+consanguinity or affinity; those who espouse a woman within a year after the deaths of their former
+wives; those who suffer themselves to be married within a year after the death of their former
+husbands; those who, being married, affirm that they have other wives or husbands; those women who
+purify themselves too soon:—these and divers others are infamous and punishable by corporal
+punishment in divers manners.
+
+¶44 **[135]** *Ch. XIV. Of Laesa Majestas.*
+
+¶45 The mortal sin of laesa majestas against the heavenly King, namely by sodomy, is punished by
+burying the sinners alive in the earth that their memory may be extinct, because of the great
+abomination of the deed, since this sin cries for vengeance and is more horrible than that of
+corrupting one’s mother. But this sin is never attainted before a judge by accusation, for the
+hearing of it is forbidden.
+
+¶46 The judgment of renegation is provided by fire and by burning to dust.
+
+¶47 The judgment of heresy is quadruple: the first element is excommunication, the second
+degradation, the third disherison, and the fourth burning to cinders.
+
+¶48 The judgment for laesa majestas against the earthly king is executed by torment according to the
+ordinance and will of the king and by death. The judgment of forgery and treason is that one be
+drawn and hanged.
+
+¶49 *Ch. XV. Of Arson.*
+
+¶50 The judgment for arson is that one be hanged to death; it used to be that one be burned; and in
+case the fire that did the damage was due to the drunkenness of an habitual drunkard, one used to
+throw him on the fire and burn him if one caught him freshly in the act.
+
+¶51 *Ch. XVI. Of the Judgment of Homicide.*
+
+¶52 The judgment of homicide is usually that one be hanged to death if the felony be not notorious;
+but if it be notorious, then that one lose one’s head. But as to homicides we must distinguish; for
+some men are homicides who do not sin or deserve punishment, some are homicides in signification
+though not in name, and some are homicides of themselves. (1) The first case is that of lawful
+judges **[136]** who kill by right judgment and holy conscience, and that of the ministers who
+assent to and execute lawful judgments of death; such is also the case of those who kill without a
+judgment, but still without sin, being homicides without discretion, *e.g.* madmen, born fools, and
+infants under seven years of age; and such is also the case of those who kill to maintain the peace
+or who kill by law, *e.g.* who kill mortal sinners in sins which are notorious in fact, or those who
+kill to save themselves and could not otherwise escape death.
+
+¶53 (2) Our second case is that of those who have the will to kill but do not kill, *e.g.* those who
+abandon infants, old or sick folk in places where they intend them to die for want of help, and
+those who torture an innocent man and make him acknowledge and confess felony and mortal sin; and
+these are to be adjudged to death for their corrupt intention, albeit they did not kill according to
+their purpose. Such is the case also of those who are homicides in will, who appeal or indict an
+innocent man of a mortal crime and do not prove their appeals or their assertions; and such were
+formerly adjudged to death, but King Henry I. ordained this mitigation, that they should be
+adjudged, not to death, but to corporal punishment. And as to those who make wrongful appeals, let
+us distinguish; for if a man has appealed another so falsely that he has no title for his appeal in
+any indictment or other reasonable proof, in such a case he shall be awarded to make satisfaction to
+the party grieved and also to suffer corporal punishment.
+
+¶54 As to mainpernors, King Knut used to judge them as though they were principals when the
+principals did not appear in court; but King Henry I. made this distinction, that Knut’s ordinance
+should hold good if the mainpernors were consenting to the flight, but if not, then they were to be
+condemnable to make satisfaction to the plaintiff as their principals would have been condemnable
+had they been present, but as regards the king they should only be condemned to a pecuniary
+punishment.
+
+¶55 **[137]** (3) Our third case is that of those who burn, hang, drown, or otherwise kill
+themselves.
+
+And then again we must make distinctions as to other homicides: thus physicians, leeches, justices,
+witnesses, those who strike but do not slay, fools, madmen, fugitives. Physicians and surgeons being
+learned in their faculties and provably making lawful cures, and having clear consciences, so that
+in nothing have they failed their patients that to their art belongs, if their patients die, are not
+homicides nor mayhemers; but if they undertake to make a cure which they do not know how to bring to
+a successful end, or, although they have such knowledge, they behave stupidly or negligently, as by
+applying heat instead of cold, or the reverse, or too little of the cure, or if they do not apply a
+due diligence, more especially in their cauterisings and amputations, which are things that cannot
+lawfully be done save at the peril of the practitioners, then, if their patients die or lose a limb,
+they are homicides or mayhemers. As to judges who falsely adjudge a man to death, sometimes they do
+this knowingly, sometimes in ignorance. In the first case they are homicides and should be adjudged
+to be hanged; and not they only, but those also who execute their judgments, sit with them, or
+consent to their doings, and also those who do not interfere with them when able so to do.
+
+¶56 In the other case we must distinguish, for one kind of ignorance is that of a thing that is
+unknown and not to be known, and this is an excuse; another is ignorance of a thing that is unknown
+but which is to be known though one is not bound to know it, and this also is an excuse; but the
+third is ignorance of that which one is bound to know, and this is no excuse. And note that
+ignorance in itself is no sin, but neglect to know is a sin; and the judge does not sin by not
+knowing the law, but he does sin if of his folly he undertakes to judge and does so foolishly or
+falsely.
+
+¶57 And there is a fourth kind of ignorance which consists in thinking otherwise than is right of
+some matter, and if this be ignorance of fact it excuses, but if it be ignorance **[138]** of law it
+is no excuse. Or put it thus: there is an ignorance that is superable, and that is no excuse; and
+there is an ignorance that is insuperable, and that is an excuse, whether it arises from nature, as
+from excessive age, or from a malady, such as madness. And what has been said of judges is to be
+understood also of jurors who testify in notorious cases.
+
+¶58 Where divers persons are engaged in a felonious medley and one of them is killed, but no one
+thought to kill him; and again, where a child is killed by too much beating; and again, where divers
+persons have wounded a man and he dies of one wound—in these cases all of them in mass are to be
+adjudged homicides upon the open evidence of the fact, for the will of the strikers who did not wish
+to kill no one can judge save God only, albeit that some took part in the medley for the prevention
+of evil and with good intentions. Some command others to go, and this may be for good or for ill;
+some hold down while others strike; some let the evil-doers into the house while others are keeping
+watch to prevent their being interrupted: if such cases as these be not notorious, then acquittal
+and condemnation must be left to the discretion of the jurors. So also when men kill who are
+defending themselves or their right, as is apt to happen in disseisins. On the other hand, if a man
+shoots at another with a bolt from a bow or with an arrow and wounds him as it were mortally—if none
+the less the wounded man recovers, the wounder is not to be adjudged a homicide by human judgment,
+albeit his intent was to kill, for man can judge only of deeds and not of thoughts.
+
+¶59 Then as to fools let us distinguish, for all fools can be adjudged homicides except natural
+fools and children within the age of seven years; for there can be no crime or sin without a corrupt
+will, and there can be no corruption of will where there is no discretion and an innocent
+conscience, save in the case of raging fools (?). And therefore Robert Walerand ordained that heirs
+who were born fools should be in ward to the king, to be married along with **[139]** their
+inheritances, of whosesoever fees those inheritances might be held.[^75] As to madmen we must
+distinguish, for those who are frantic or lunatic can sin feloniously, and thus may sometimes be
+accountable and adjudged as homicides; but not those who are continuously mad.
+
+¶60 As to infants who are homicides and infants who are slain we must distinguish thus: homicides
+who are within the age of twenty-one years are not to be adjudged to death until they have attained
+full age, unless their crime be ‘notorious in fact.’ As to an infant who is slain we must
+distinguish whether he is slain *en ventre sa mère* or after birth, for in the former case there is
+no homicide, for no one can be adjudged an infant until he has been seen in the world so that it may
+be known whether he is a monster or no; and as to infants slain in their first year, this belongs to
+the cognisance of the church.
+
+¶61 As to fugitives and those who defend themselves the distinction is this—that if one kill a
+fugitive after that he has surrendered to the peace and the fugitive’s crime be not ‘notorious in
+fact,’ then one is to be adjudged to death as a homicide; otherwise not. And one who in self-defence
+slays a man, if he (the slayer) could have fled and avoided the killing, is to be adjudged to death;
+otherwise not.
+
+¶62 As to the sins of robbery, larceny, and hamsoken, where the damage and the affray exceeds twelve
+pence, the sinners taken in their sins are to be killed by loss of their heads if there be people
+present who can testify to the fact and the felony. But in cases that are not notorious the judgment
+is death by hanging.
+
+¶63 If the defendant is a woman, then we must distinguish whether she is married or no and whether
+she is still vested [with a husband], and as to the action whether it is mortal or no, for if she
+is, and was, an unmarried woman and without a husband whom she espoused at the church door and the
+action is mortal, she must answer by herself **[140]** like a man; and if she is coverte of a
+husband, then we distinguish, for if she is accused of mortal crime as a principal she must answer,
+and if as an accessory then we must distinguish, for if she is accused of consenting to the felony
+of her husband or to that of another with her husband’s knowledge, then once more we must
+distinguish, for to the crime of larceny or of hamsoken and all other lesser sins she may answer
+that she is under her husband’s rod and that she may not contradict him, and in larceny this answer
+is peremptory; but if what she did was done without her husband’s knowledge, then she must answer.
+And an unmarried woman accused of being in the company of a thief at midnight or for a little while
+may plead that she was only in his company as a hired prostitute.
+
+¶64 The effect of a judgment of death, of outlawry, of abjuration of the realm, of those who are
+vanquished in battle for a mortal felony or otherwise attainted of a mortal sin, whether notorious
+or not notorious, is that by the corruption of the stock, which is mortified by the mortal felony of
+the sinners, the right of blood is extinguished and the descent of every right in the blood, so that
+nothing can descend from them to any of their heirs, near or remote, either by descent or by resort,
+but such rights remain escheated to the lords of the fees from the time when the sins were
+committed, whoever may have become tenants, so that contracts made in the meantime and all fealties,
+contracts, and obligations are undone; and they are treated in the manner set forth above in
+connexion with outlawry; and such movable goods as remain, when those that were held in right of
+another are subtracted, are forfeited to the king; and the king in remembrance of their felonies and
+in despite of the felons shall cause their houses to be pulled down, their gardens to be rooted up,
+their woods to be cut down and wasted, their meadows to be ploughed or otherwise destroyed; but King
+Henry I. modified this at the request of the community, so that, to save the fees from villainous
+waste, the kings took into their hands the fees of mortal felons, of whosesoever fee they might be,
+**[141]** and held them and took the profits thereof for a year, if [the lords] made agreement with
+him that he should have this instead of wasting the land.
+
+¶65 The punishment for the crime of rape is nowadays death by hanging, and this whether the ravished
+woman were a maid or no, and without regard to her rank, and whether the conviction be at her
+personal suit or at the king’s suit; and until the time of King Edward II. this crime was punished
+by tearing out of eyes and loss of testicles, because of the appetite which entered through the eyes
+and the heat of fornication which came into the reins of the lechers.[^76]
+
+¶66 There are seven causes which disturb a mortal judgment:[^77]—(1) a false or foolish judgment;
+(2) false testimony; (3) default of a better answer; (4) the hastiness of the king; (5) in the case
+of a woman, pregnancy—the first three causes give respite for forty days, the fourth for thirty
+days, the fifth for forty weeks, or more if the child be not then born; (6) want of discretion, as
+in the case of born fools, madmen, infants, and . . . ;[^78] (7) poverty.
+
+¶67 In the case of poverty we must distinguish poverty of the sinner and poverty of the thing in
+question. For the poor man who to escape starvation takes victuals to sustain his life, or a garment
+to prevent death by cold, if thereby he saves himself from death, is not to be adjudged to death, if
+he had no power to buy or borrow, for such doings are warranted by the law natural. And albeit the
+law only has regard to the sinner’s heart, nevertheless King Edward set a limit to the amount of
+robbery or larceny [that would serve to hang a man] in this manner, to wit, that no one should be
+adjudged to death if his larceny, hamsoken, or robbery did not exceed twelve pence sterling.
+
+¶68 And note that King Henry I.[^79] by Randolph Glanvill ordained that in all mortal actions if the
+action was met **[142]** by an affirmative exception, this affirmative should be first received in
+proof, and this in favour of the salvation of defendants. And formerly if one man surmised felony
+against another and that other replied to the action by giving the lie, then the proof of this
+affirmation, namely, the ‘You lie,’ was awarded to the defendant and was to be given by his body or
+otherwise. And so too if the defendant said that he could not have been present at the crime at the
+time and place alleged, for that he was in some other place, such that the presumption was that he
+could not have been at the deed, or if he said that he came to the thing in dispute by some lawful
+title, then in favour of salvation the proof was awarded to the defendant, but under a peremptory
+peril of being defeated both in the exception and the action. But if the defendant simply traverses
+or denies the action, then in this case the proof is with the plaintiff.
+
+¶69 The judgment of death by hanging is provided for outlaws, and waifs, and for persons who have
+been banished or exiled or have abjured the realm, if they return before the lawful term and are
+taken and detained.
+
+[^75]: The introduction of the rule that all idiots are in ward to the king is ascribed to Robert
+  Walerand, a favourite and a justice of Henry III. See Britton, i. 243, and *English Historical
+  Review*, vi. 369.
+
+[^76]: By Edward II. our author means the king whom we call Edward I.; he refers to Stat. West. II.
+  c. 34.
+
+[^77]: These are causes for arrest of judgment.
+
+[^78]: The last words of this sentence have not been translated.
+
+[^79]: Either this should be Henry II., or our author has forgotten Glanvill’s date.
+
+¶70 *Ch. XVII. Of various Kinds of Punishment.*
+
+¶71 Having treated of mortal corporal punishments, we must descend to venial corporal punishments,
+which take the form of public and infamatory penances. And first we speak of retaliatory
+punishments, and these are awarded in three cases, to wit, mayhem, wounding, and imprisonment, in
+which cases if the pleas be commenced by way of appeals of felony for vengeance only, then
+retaliatory judgments are to be given, thus, mayhem for mayhem, wound for wound, imprisonment for
+imprisonment; but if the pleas be commenced venially in the form of trespass, then the judgment is
+that the sinners do make reasonable satisfaction to the plaintiffs, and further an overt penance
+according to the quantity of the trespass is to be awarded them. Overt penances are these:
+[compulsion to] the repair of highways, footways, or bridges, being put in the pillory or the
+tumbrel, **[143]** imprisonment under judgment, abjuration of the realm, exile, banishment from the
+place, or the vill, or the land, or the fee, to enter such a place or to leave it under judgment,
+and ransom of such punishments by a pecuniary punishment or some other fine—and other such sorts of
+penal judgments.
+
+¶72 And if the sinners are infants or otherwise in ward, their guardians are adjudged to pay the
+damages and may betake themselves to the goods of the trespassers, but the overt penance is
+suspended so long as the sinner is in ward. And punishments vary according to distinctions between
+sins and between sinners in manner following. And first of false judges whose sins are heavier than
+those of others, since they are of higher rank than others.
+
+¶73 *Ch. XVIII. Of False Justices.*
+
+¶74 As to false justices delegate, King Alfred ordained this judgment, that (for the despite which
+they do to God, whose vicars they make themselves, and to the king, who has honoured them by placing
+them in a noble seat, namely in the chair of God, and has given them the great dignity of
+representing the person of God and of the king for the punishment of sinners), they should first be
+adjudged to make satisfaction to the injured, and that the remnant of their goods should be
+forfeited to the king, with a saving for the rights and debts of others, and that all their
+possessions should be forfeited, and all the possessions purchased by them, into whosesoever hands
+they shall have come, and that then they should be cast down, after the likeness of the false
+Lucifer, so low that they should never rise again, and that their bodies should be punishable and
+exileable at the king’s will; and that for a false mortal judgment they should be hanged like other
+homicides, and mayhem for mayhem, wound for wound, imprisonment for imprisonment, and like for like
+in all particulars of place and condition.
+
+¶75 The judgment of false judges ordinary in the case of venial judgments is not so heavy as that of
+judges delegate, **[144]** which has been stated above, but in the first place they are to be
+condemned to satisfy the plaintiffs, and then to be punished in relation to the king by pecuniary
+penalties, and they are to be forjudged of every jurisdiction; but in mortal cases, and those which
+demand retaliation, they are to be punished like other judges in manner aforesaid.
+
+¶76 *Ch. XIX. Of Perjury.*
+
+¶77 As to the great sin of perjury, we distinguish between perjury by false testimony and perjury by
+belying the faith of one’s oath of fealty. In the former case we distinguish mortal from venial
+perjury. In the case of mortal perjury there is mortal judgment, as in the case of open homicide.
+And note that in all personal actions [entered as tortious] at the suit of the party, the judgment
+is that due satisfaction be made to the plaintiff, and that the sinners be punished by a corporal
+punishment, which can be redeemed by a ransom in money. And for venial perjury those convicted may
+be condemned to exile for years or for ever, and their woods, meadows, houses, and gardens may be
+destroyed as though they were homicides, but their heirs will not be disinherited.
+
+¶78 As to the other sort of perjury, we distinguish between faith belied to the king and faith
+belied to another. And in the king’s case we distinguish whether the swearer was his tenant or no.
+If the oath of fealty was issuing from the fee, and the fealty is blemished in any point, then the
+procedure is that described in our chapter on defaults. If the fealty does not issue from the fee,
+then we must distinguish the common fealty sworn to the king by those who dwell within his fee, in
+which case there is a simple corporal punishment, which exceeds at the king’s will the punishment
+which would be awarded to others who are not the king’s ministers.
+
+¶79 **[145]** *Ch. XX. Of the Office of Justices in Eyre.*
+
+¶80 Presentments of sins are made *ex officio* to the coroners, sheriffs, and bailiffs at turns and
+views [of frankpledge], to inquisitors and special justices, and *ex officio* to the kings or their
+chief justices or general justices. And because some have no power to ‘determine’ the sins thus
+presented, or to punish the trespassers, and others who can do it will not, or will not duly do what
+law requires, or punish the innocent and spare the guilty, it was ordained of old that the kings in
+person, or by their chief justices, or their general justices appointed to hear and determine all
+pleas, should journey every seven years throughout all counties to receive the rolls of all justices
+delegate, coroners, inquisitors, escheators, sheriffs, hundredors, and bailiffs, and of all
+stewards, containing all their judgments, inquests, presentments, and official doings, and should
+diligently examine these rolls, to see whether any one had erred in any point in the law, or to the
+damage of the king, or to the grievance of his people; and what they found undetermined they were to
+determine in their eyre, and should redress the deeds of officials, and punish neglects according to
+the rules of right, and afterwards inquire of all sins which are within the king’s jurisdiction and
+prosecution. And note that though the king has suit [of] mortal sins and of wrongs done to the law
+or to the right of the crown, still it is not to be understood that he can make suit for all sins.
+But if any plaintiff will not pursue his plaint after that he has affirmed it, then we must
+distinguish, for if it be for a venial personal sin, that is enough for the defendants, for non-suit
+supposes a satisfaction of the harm done; and even if it be for a mortal sin, still the king cannot
+sue unless he has warrant for this in an appeal or an indictment, in which case it behoves the
+appellees or indictees to be quick to get an acquittal, for until then no one will be obliged to
+answer them in any lower action, because the exception of mortal infamy will bar them.
+
+¶81 **[146]** *Ch. XXI. The Articles of the Eyre.*
+
+¶82 Every county was warned at least forty days in advance of the king’s coming by a general
+summons; and then after the essoins were adjourned, and the assizes of victual were ordained, and
+the bans of ordinances were proclaimed, and days were given to the men of the franchises, and the
+jurors were challenged, sworn and charged with their articles, and the claims of franchises, and the
+rolls of the justices and the coroners and the stewards, and others, and of all manner of pleas and
+presentments since the last eyre, were taken and received—after all this, then the first business
+was to inquire of, hear, and determine the matters which were presented in the last eyre, and which
+were then commenced but not finished; and the next was to hear and determine the plaints and writs,
+to deliver the prisoners, examine the rolls, and redress errors and all injuries, by lawful judgment
+without respect of persons. And all these judges ordinary or assigned, sheriffs, bailiffs, stewards
+of the lords of fees, and all others who claimed jurisdiction could be attainted of any tort done
+against the holy rules of right, and were condemned by the judgment provided for tortious judges,
+with due respect to their degrees. Coroners, escheators, sheriffs, bailiffs, and other officers
+guilty of wrongs against the king and the people were punished like other men, and in addition they
+were punished at the king’s will. The sinners who were found using false scales and false weights,
+and making gain by breach of the assize of bread, wine, ale, cloth, and other merchandise, were
+sent, if males to the pillory, if women to the tumbrel, and were forbidden further merchandise, and
+were not allowed to excuse themselves by the usage or franchise of any town or place, for such a
+usage would be contrary to law. Cutpurses were seized in their crimes ‘notorious in fact,’ and for
+cutting a purse, or taking other goods to the value of less than twelve, but more than six, pence,
+one **[147]** used, on the spot, without taking them to prison or elsewhere before a judge delegate,
+to cut an ear off for a first offence, and to banish them from the vill or from the fee for a second
+offence; and if the larceny was to a less amount than sixpence, they were put in the pillory for the
+first and banished for the second offence.
+
+¶83 As regards the taxation of the damages that were laid in venial personal actions, Martin of
+Pateshull used to proceed thus: he inquired *ex officio* from the jurors by whom any of the
+principal trespassers had been attainted before him, concerning the names of all who were guilty as
+principals or as accessories, and then he proceeded to give judgment for the damages according to
+the number of the persons thus indicted, so that no plaintiff should recover his whole damages more
+than once for one trespass committed by several trespassers by means of a plurality of [plaints].
+
+¶84 *Ch. XXII. Of Franchises.*
+
+¶85 As to franchises, note that as the king in his enjoyment of the [rights] and dignities of his
+crown is comparable to an infant (*fungitur vice minoris*), no feoffment of a lawful franchise is so
+stable that kings cannot repeal it by right process on making recompense for its value as in the
+case of a warranty. And everyone who thinks himself grieved can make suit for the king to annul a
+franchise forfeited by contumacy (as if a bailiff of a franchise does not execute the king’s command
+which the sheriff has handed to him for his return), or by abuse or disuse of the franchise, as if
+its limits are exceeded or it is not duly observed; for by the writ which follows on such a
+procedure, and which bids the sheriff enter the franchise, the king recovers his seisin, and so that
+which before was enfranchised becomes geldable. And all those forfeit the franchise of keeping a
+gaol in fee by reason of the franchise of infangthief or of return of writs, who will not send to
+the gaol of the geldable all those who have been arrested in **[148]** their franchise for felonies
+committed in the geldable, so that the king may not lose the pelf [stolen goods] nor the chattels of
+the felons, nor other profits and rights; for the king gives no franchise to the prejudice of
+himself or of another, more especially the return of writs and the custody of gaols. To take an
+example: just as if two neighbours enjoy franchises, one cannot retain a prisoner to the prejudice
+of the other, so no man with a franchise can retain a prisoner to the prejudice of the king, and if
+he does it he forfeits his franchise. And it behoves also that jurors must come from the franchises
+before the king and his commissioners into the geldable and elsewhere at his command, as well in
+criminal as in real actions. And if anyone knowingly receives a felon into his franchise, it is
+challengeable on that account.
+
+¶86 *Ch. XXIII. Of the Satisfaction of Debts.*
+
+¶87 If damages be recovered against one or more, judgment [in a subsequent action] must be given
+against the plaintiff; in this case, for example, namely, if divers persons owe a debt in such wise
+that each of them is bound for the whole, then if one of them makes accord with the plaintiff,
+albeit he does not expressly make the accord on behalf of all the debtors, nevertheless all of them
+are quit, for satisfaction has relation to the debt, and not to the persons of the debtors.
+
+¶88 *Ch. XXIV. Cases of Disseisin.*
+
+¶89 If the jurors in petty assizes are of one mind, let one of them on behalf of all give their
+common verdict; and if they say that they know nothing, the plaintiff will recover nothing, for he
+has not proved his action; and if they are of different minds, they are not on that account to be
+threatened or imprisoned, but are to be separated from each other, and argued with, and diligently
+examined; and if any two jurors out of the whole set agree, that is enough **[149]** for the party
+for whom they testify; and they are not to be examined about his title to the possession, for it is
+enough for the judge to know that the plaintiff was disseised from his possession, whether that
+possession were rightful or wrongful; for albeit it was wrongful, nevertheless because the defendant
+had recourse to force instead of judgment, and made himself a judge, judgment shall be given for the
+plaintiff, that he recover his seisin such as it was, with a saving for every right which may be
+asserted under any other writ; but there cannot be assize upon assize, or attaint upon attaint,
+between the same parties as to the same tenement. And if jurors find for one party, then judgment
+must be given for him, whether they have been sworn to give a verdict on the action or on an
+‘exception.’ And inquiry must be made as to the other persons named in the writ, and as to whether
+the disseisors came with force and arms; and if they came with force and arms, albeit they did no
+damage to the body of anyone, all of them shall be adjudged to a corporal punishment according to
+the quantity of their sin. And if they ejected the plaintiff from his mansion or his house where
+some of his family dwelt, the felony of this hamsoken is punishable at the suit of the king or of
+the party; for no one is to be ejected without judgment from his house in which he has dwelt and
+which he has used as his own for one year, albeit he has no title save by disseisin or intrusion.
+And there is ‘force and arms’ enough if there be but a show of arms to frighten the adverse party;
+and under the name of ‘arms’ are comprised bows, arrows, cross-bows, axes, lances, swords, staves,
+slings, shields and armour whether of linen or of iron. And afterwards inquiry must be made as to
+the damages, that is, of the issues of the tenements after the disseisin, to whose hands those
+issues have come, and of the costs, charges, and reasonable expenses to which the plaintiff has been
+put in and about his recovery, and in all respects how much he is damaged by decrease of his goods
+or of his honour. And the damages being taxed, it shall be awarded that the plaintiff do recover his
+seisin, such as it was, by the **[150]** view of the jurors, and his damages, and the disseisors are
+punishable according to the particulars of their sins.
+
+¶90 As to the goods found in the tenement, of which the value cannot perhaps be estimated, *e.g.*
+charters, legal writings, treasure, and other things that are locked up, the plaintiff has his
+action by appeal of robbery or writ of trespass.
+
+¶91 The judgment for larceny, when this has been proved in a venial action, is for satisfaction to
+the plaintiffs to the double value of the things stolen, and in case of robbery to the fourfold
+value.
+
+¶92 *Ch. XXV. Of Amercements.*
+
+¶93 Pecuniary punishments we call amercements, which are real, personal, or mixed, and sometimes are
+certain and sometimes uncertain. Amercements are certain in some cases according to the dignity of
+the persons amerced; thus it is with earls and barons, for one who holds a whole earldom is amerced
+at one hundred pounds at the least, and a baron for a whole barony at a hundred marks; and those who
+hold less or more are amerciable in proportion to what they hold. In some other cases the amercement
+is fixed by a certain assize, as is the case where prisoners have escaped. And here you must
+distinguish whether the escape be from the king’s prison or from another prison, and if from the
+king’s prison, then whether the cause of imprisonment was mortal or venial, and if mortal, whether
+this cause had been proved [attainted] or no; and if it has been proved, whether by notoriety of
+fact or notoriety of law, then there is an uncertain corporal punishment; for in this case if the
+guardian or guardians of the prison were assenting to the escape then a mortal punishment ensues;
+but if the cause was not yet proved, and the guardian was not the king’s minister and was not
+assenting to the escape, then the assessment of the punishment is a hundred shillings sterling, or
+more or less according to the usage of the country or place or prison. And if the cause be venial,
+then the escape is not punishable. And if the escape be **[151]** from a prison of some one other
+than the king, you must distinguish whether the cause of arrest be mortal or venial; and if it be
+mortal, then the aforesaid pecuniary penalty is applicable; and if it be venial, then there is no
+punishment for the escape.
+
+¶94 *Ch. XXVI. Of Taxable Amercements.*
+
+¶95 Common amercements are taxable by the oath and affeerment of the peers of those who fall into
+mercy according to the constitution of the charter of liberties,[^80] which wills that the
+amercement of a free man shall be affeered according to the quantity of the trespass and so that his
+countenance be not abased, and the merchant with a saving for his merchandise, and the villain with
+a saving for his wainage. And the affeerors are to be chosen by the assent of the parties if they
+wish to be present. But the king’s ministers are to be more severely charged, because of their
+broken faith.
+
+¶96 There are divers cases in which corporal punishments are redeemed by fines in money; and these
+fines are called ransoms, which means that they are redemptions of corporal punishments. And some
+fines are ‘common,’ such as the murder fines and those inflicted on vills and communes for personal
+trespasses, and as to these King Edward ordained that they should be assessed in the presence of the
+justices, so that the names of those who ought to scot for them should be set down in the justices’
+rolls, so that the estreats might come to the sheriffs in parcels and not in gross sums.[^81]
+
+In cases where one recovers debts or damages by judgment, King Edward ordained that it should be in
+the election of the creditors to have execution made by levying such debts or damages from the
+movable goods of the debtors, or to have all their movable goods at the true price to the extent of
+the demand, save oxen and beasts of the plough, together with a moiety of the lands and tenements
+**[152]** of the debtors, if the movable goods were not sufficient, to hold according to a fixed
+‘extent’ until the debts and damages should be levied.[^82]
+
+¶97 As to those who are appealed or indicted of felony and who are not to be found, it behoves that
+inquiry be made, and more particularly before the king and his justices in eyre, as to their credit.
+And if they be believed to be guilty, then command is to be given that they be put in exigend, so
+that the first county court after the eyre shall be the first of the days [for their exaction], and
+then they are demandable at three county courts until they are outlawed, unless they will surrender
+themselves to the peace.
+
+[^80]: Mag. Cart. 1215, c. 20.
+
+[^81]: Stat. West. I. c. 18.
+
+[^82]: Stat. West. II. c. 18.
+
+¶98 *Ch. XXVII. The Office of Justices in Eyre.*
+
+¶99 To the office of justices in eyre it especially belongs to inquire by jurors and by examination
+of the coroners’ rolls concerning all those outlawed since the last eyre, and, after their names
+have been certified, to inquire also as to the names of their pledges, that is to say, where they
+were in tithing or view of frankpledge; and if their pledges are of the same county, then they are
+punishable by a pecuniary punishment for not having produced those who were in their mainprise; and
+if the pledges be elsewhere, then inquiry must be made as to who received those men in that county
+and in whose mainpast they were, and these are punishable as pledges would be, and for the same
+reason.
+
+¶100 To aid the memory of men, writings, charters, and muniments are very necessary, to testify the
+conditions and particulars of contracts, gifts, sales, and so forth, by the statute of Leuthfred,
+who ordained that one might deny by one’s law injurious words and contracts which are naked and
+devested, and he ordained that plaintiffs should produce their documents if they were denied and
+were not provable by neighbours in England, because they were foreign, and should prove these
+documents by battle, or by copy and collation of other seals, or by jurors, according to the
+election of the plaintiffs.[^83]
+
+¶101 **[153]** If perchance jurors have too obscurely, dubiously, or insufficiently given their
+verdict in court on any action or ‘exception,’ or either of the parties feels aggrieved thereby, in
+that case there is a remedy by a commission of ‘certification,’ under which the jurors and the
+parties are again summoned, and it behoves the plaintiffs to have, under the king’s seal or that of
+the judge, or that of the party, the process of the said suit, and to point out the default and sin
+of the jurors. And in this case if the judge finds doubt, then by an examination [of the jurors] the
+doubt may be reduced to certainty, and obscurity into clearness, and error into truth, and thus the
+first judgment may be redressed.
+
+[^83]: Text obscure and translation doubtful.

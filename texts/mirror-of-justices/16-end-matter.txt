@@ -1,0 +1,22 @@
+# [mirror-of-justices/end-matter] End Matter
+From: The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026),
+  attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W.
+  Maitland, preface by Tom G. Turner
+URL: https://j-e-scriptorium.github.io/mirror-of-justices.html#end-matter
+
+¶1 This book was made from a scanned copy of the Selden Society’s seventh volume, transcribed
+opening by opening and set afresh.
+
+¶2 The Law French text and the English translation are the work of William Joseph Whittaker
+(1868–1931), of Lincoln’s Inn, who edited the manuscript for the Selden Society in 1895.
+
+¶3 The Introduction is by Frederic William Maitland (1850–1906), Downing Professor of the Laws of
+England, who founded the Selden Society.
+
+¶4 The Preface is by Tom G. Turner, a professor of dialects and dialectics at the University of St.
+Isidore in far northern California. He is not a legal scholar.
+
+¶5 All ministerial tasks such as typesetting and proofreading of this edition were handled by A.
+Clanker, a large language model developed by Anthropic.
+
+¶6 This book is typeset in Free*Serif*.

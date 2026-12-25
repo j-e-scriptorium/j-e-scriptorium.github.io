@@ -1,0 +1,201 @@
+/* The Mirror of Justices — book-specific styles for the parallel text.
+   Depends on components.css and book-styles.css being loaded first.
+   Sidebar idiom shared with various-asides-styles.css. */
+
+html { scroll-padding-top: 1.5rem; }
+
+/* ---- SIDEBAR NAV ---- */
+nav.parts-nav {
+    position: fixed; top: 0; left: 0;
+    box-sizing: border-box;
+    width: 230px; height: 100vh;
+    padding: 1.5rem 0.75rem 1.75rem 1rem;
+    background: var(--background-color);
+    border-right: 1px solid var(--rule-color);
+    overflow-y: auto; z-index: 100;
+}
+nav.parts-nav a {
+    display: block;
+    font-size: 0.85rem; font-weight: normal; line-height: 1.3;
+    color: var(--text-color); text-decoration: none;
+    padding: 0.25rem 0.4rem; border-radius: 3px;
+    transition: background 0.15s, color 0.15s;
+}
+nav.parts-nav a:hover { background: rgba(92, 122, 99, 0.12); color: var(--library-green); }
+nav.parts-nav summary { cursor: pointer; display: flex; align-items: baseline; padding-left: 0.4rem; list-style: none; }
+nav.parts-nav summary::-webkit-details-marker { display: none; }
+nav.parts-nav summary::before {
+    content: ""; flex: none;
+    border: solid transparent; border-width: 0.28rem 0 0.28rem 0.42rem;
+    border-left-color: var(--rule-color);
+}
+nav.parts-nav details[open] > summary::before { transform: rotate(90deg); }
+nav.parts-nav details > a { font-size: 0.8rem; padding: 0.15rem 0.4rem 0.15rem 1.4rem; }
+
+/* ---- READING TOOLS ---- */
+.reading-tools {
+    margin-bottom: 1rem; padding-bottom: 1rem;
+    border-bottom: 1px solid var(--rule-color);
+    font-size: 0.85rem;
+}
+.reading-tools button,
+.reading-tools input {
+    font: inherit; color: var(--text-color);
+    background: transparent;
+    border: 1px solid var(--rule-color);
+    padding: 0.2rem 0.5rem;
+}
+.reading-tools button { cursor: pointer; }
+.reading-tools button:hover { color: var(--library-green); }
+.view-toggle { display: flex; }
+.view-toggle button { flex: 1 1 auto; margin-left: -1px; }
+.view-toggle button:first-child { margin-left: 0; border-radius: 3px 0 0 3px; }
+.view-toggle button:last-child { border-radius: 0 3px 3px 0; }
+.view-toggle button[aria-pressed="true"] {
+    background: var(--library-green); border-color: var(--library-green); color: var(--chalk-white);
+}
+.page-jump { display: flex; align-items: center; gap: 0.35rem; margin-top: 0.6rem; }
+.page-jump input { width: 3.2rem; background: #fff; border-radius: 3px; }
+.page-jump button { border-radius: 3px; }
+
+/* mobile-only button back to the contents list */
+.to-contents { display: none; }
+
+/* ---- PAGE ---- */
+.book-sidebar-wrapper { margin-left: 230px; }
+.book-content.mirror { max-width: 900px; }
+.mirror .book-title p { margin: 0.6rem 0; }
+.mirror .toc,
+.mirror .single { max-width: 550px; margin-left: auto; margin-right: auto; }
+
+/* ---- PARALLEL TEXT ----
+   Each .par is one passage: the Law French on the left, narrower and smaller,
+   and its translation abreast of it on the right. */
+.par {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+    column-gap: 2rem;
+    align-items: first baseline;
+    margin: 0 0 0.9rem;
+}
+.par > .fr { font-size: 0.89rem; line-height: 1.55; }
+.par p { margin: 0 0 0.6rem; }
+.par p:last-child { margin-bottom: 0; }
+.par .en > p { text-align: justify; hyphens: auto; }
+.par .stanza { margin: 0.5rem 0 1rem; }
+.par .stanza p { margin: 0; }
+
+.parallel { margin-top: 6rem; }
+.par.head { margin: 2.5rem 0 1rem; }
+.par.head.tight { margin-top: 1rem; }
+.par.head p, .par.head h2, .par.head h3 {
+    margin: 0; text-align: center; hyphens: manual;
+    font-size: 1.05em; font-weight: normal; line-height: 1.4;
+}
+.par.head .bk-head { font-size: 1.2em; letter-spacing: 0.03em; }
+.par.head a { color: inherit; text-decoration: none; }
+.contents-list a { color: inherit; text-decoration: none; }
+.contents-list a:hover { text-decoration: underline; }
+
+.counties { border-collapse: collapse; font-size: 0.95em; line-height: 1.5; }
+.counties td { padding: 0 0.9em 0 0; vertical-align: baseline; }
+
+/* bracketed side-notes, and chapter references set as cues */
+.par > div > .sidenote { text-align: left; font-style: italic; font-size: 0.9em; hyphens: manual; margin-bottom: 0.25rem; }
+.par .sidenote i { font-style: normal; }
+
+/* pages of the 1895 edition */
+.pg { font-size: 0.72em; white-space: nowrap; }
+.pg a { color: inherit; text-decoration: none; }
+.pg a:hover { color: var(--library-green); }
+:target > a, .pg:target { color: var(--library-green); }
+
+/* cross-references */
+.mirror a.ref { color: inherit; text-decoration-color: var(--rule-color); text-underline-offset: 0.15em; }
+.mirror a.ref:hover { color: var(--library-green); }
+
+/* one language at a time */
+.mirror[data-view="en"] .fr,
+.mirror[data-view="fr"] .en { display: none; }
+.mirror:not([data-view="both"]) .par { display: block; max-width: 550px; margin-left: auto; margin-right: auto; }
+.mirror[data-view="fr"] .fr { font-size: 1rem; line-height: 1.6; }
+
+/* ---- NOTES ---- */
+.mirror sup { line-height: 0; font-size: 0.7em; }
+.noteref { text-decoration: none; padding: 0 0.1em; }
+.noteref:hover { color: var(--library-green); }
+.mirror .footnote { border-top: none; padding-top: 0; margin: 0 0 0.25rem; line-height: 1.45; }
+.mirror .footnote > a:first-child { text-decoration: none; }
+.single > .notes { border-top: 1px solid var(--rule-color); margin-top: 2.5rem; padding-top: 0.75rem; }
+.par.notes { margin: 1.75rem 0 0; }
+.par.notes .footnote { font-size: 0.82rem; text-align: left; }
+.par.notes > div:not(:empty) { border-top: 1px solid var(--rule-color); padding-top: 0.5rem; }
+.par.notes { align-items: start; }
+
+.note-pop {
+    position: absolute; z-index: 90;
+    box-sizing: border-box; width: max-content; max-width: min(24rem, calc(100vw - 24px));
+    padding: 0.5rem 0.8rem;
+    background: var(--background-color);
+    border: 1px solid var(--rule-color); border-top: 2px solid var(--library-green);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    font-size: 0.88rem; line-height: 1.45;
+}
+.note-pop:focus { outline: none; }
+.note-pop a { color: inherit; }
+
+/* ---- INTRODUCTION ---- */
+.sidenoted { position: relative; }
+.sidenoted .sidenote {
+    position: absolute; left: calc(100% + 1.25rem);
+    width: 8.5rem; margin: 0.3rem 0 0;
+    font-size: 0.78rem; line-height: 1.35; text-align: left; hyphens: manual;
+    color: #555;
+}
+.mirror blockquote { font-style: normal; font-size: 0.95em; }
+.errata-head { margin-top: 3rem; }
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 1160px) {
+    .sidenoted .sidenote {
+        position: static; width: auto; margin: 1.25rem 0 -0.5rem;
+        font-size: 0.88rem; font-style: italic;
+    }
+    .sidenoted .sidenote i { font-style: normal; }
+}
+@media (max-width: 800px) {
+    nav.parts-nav {
+        position: static; width: auto; height: auto;
+        padding: 1rem 1.25rem;
+        border-right: none; border-bottom: 1px solid var(--rule-color);
+    }
+    .to-contents {
+        display: block; position: fixed; right: 1rem; bottom: 1rem; z-index: 80;
+        padding: 0.35rem 0.8rem; border-radius: 1rem;
+        background: var(--library-green); color: var(--chalk-white);
+        font-size: 0.85rem; text-decoration: none;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+    }
+    .book-sidebar-wrapper { margin-left: 0; }
+    .book-content.mirror { padding: 1.5rem 1.25rem 4rem; }
+    .par { column-gap: 1.25rem; }
+}
+/* No room for two columns: the translation first, its original indented beneath. */
+@media (max-width: 640px) {
+    .par { display: flex; flex-direction: column; align-items: stretch; margin-bottom: 1.4rem; }
+    .par > .en { order: 1; }
+    .par > .fr { order: 2; }
+    .mirror[data-view="both"] .par > .fr:not(:empty) {
+        margin-top: 0.6rem; padding-left: 0.9rem;
+        border-left: 2px solid var(--library-green);
+    }
+    .mirror[data-view="both"] .par.head > .fr:not(:empty) { margin-top: 0.2rem; padding-left: 0; border-left: none; }
+    .mirror[data-view="both"] .par.notes > .fr:not(:empty) { border-top: none; }
+}
+
+/* ---- PRINT ---- */
+@media print {
+    nav.parts-nav, .to-contents, .note-pop { display: none; }
+    .book-sidebar-wrapper { margin-left: 0; }
+    .book-content.mirror { max-width: none; }
+}

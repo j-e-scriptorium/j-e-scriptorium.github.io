@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Isid. UP - Le Mireur a Justices: The Mirror of Justices</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="alternate icon" href="favicon.ico">
+    <link rel="stylesheet" href="components.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main class="container">
+        <div class="book-entry book-page">
+            <div class="book-cover">
+                <img src="covers/mirror-of-justices-cover-small.png" alt="Le Mireur a Justices: The Mirror of Justices">
+            </div>
+            <div class="book-details">
+                <h1>Le Mireur a Justices: The Mirror of Justices</h1>
+                <p class="author">attributed to Andrew Horne<br>translated by W. J. Whittaker<br>with an introduction by F. W. Maitland<br>and a preface by Tom G. Turner</p>
+                <p class="pub-date">December 2026</p>
+                <p class="book-blurb">Sir Edward Coke took this law-French manuscript for an account of the constitution of England before the Conquest. It is something like a satire, something like a flight of fancy, and something like the confused ramblings of a man half-educated in the law: perhaps the most successful legal fiction of all time, and certainly the strangest. The Selden Society text of 1895, with the Law French and the English side by side.</p>
+                <div class="book-links">
+                    <a href="mirror-of-justices.html">Read Online</a>
+                    <a href="books/Horne.A.Mirror.of.Justices.pdf">Download PDF</a>
+                    <a href="covers/mirror-of-justices-cover.pdf">View Full Cover</a>
+                    <a href="https://www.amazon.com/dp/B0HXMVLH3M">Buy on Amazon</a>
+                </div>
+                <p class="isbn">ISBN 979-8-1948-0026-1</p>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        async function loadComponents() {
+            const response = await fetch('components.html');
+            const text = await response.text();
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(text, 'text/html');
+            
+            const headerTemplate = doc.getElementById('site-header');
+            document.getElementById('header-placeholder').innerHTML = headerTemplate.innerHTML;
+            
+            const footerTemplate = doc.getElementById('site-footer');
+            document.getElementById('footer-placeholder').innerHTML = footerTemplate.innerHTML;
+        }
+
+        loadComponents();
+    </script>
+</body>
+</html>

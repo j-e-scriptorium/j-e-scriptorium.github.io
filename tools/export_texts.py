@@ -61,7 +61,17 @@ BOOKS = {
         "The Reports of Sir Edward Coke, Kt. In Verse (1742; digitized edition 2026), "
         "by an anonymous 18th c. poet, edited by A. Clanker as directed by E. Lawrence Hayward",
         "anonymous 18th c. poet"),
+    "mirror-of-justices": (
+        "The Mirror of Justices",
+        "The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026), "
+        "attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by "
+        "F. W. Maitland, preface by Tom G. Turner",
+        "attributed to Andrew Horne, trans. W. J. Whittaker"),
 }
+
+# Languages of a parallel text (section.parallel), each exported to a file of
+# its own: column class -> (file id suffix, title suffix).
+COLUMNS = {"en": ("english", "English"), "fr": ("law-french", "Law French")}
 
 # Content that sits in <main> outside any top-level <section> but belongs to
 # the book rather than its navigation: annotated contents, a facsimile title
@@ -100,6 +110,8 @@ def inline(el, pre=False):
         return ""
     if el.name == "br":
         return "\n"
+    if "noteref" in (el.get("class") or []):
+        return f"[^{el.get_text()}]"
     pre = pre or el.name == "pre" or bool(PRE_CLASSES & set(el.get("class") or []))
     inner = "".join(inline(c, pre) for c in el.children)
     if el.name in ("em", "i") and inner.strip():
@@ -164,6 +176,10 @@ def verse_block_lines(vb):
     return lines
 
 
+def notes_of(el):
+    return [re.sub(r"^(\d+)\.", r"[^\1]:", clean(inline(p))) for p in el.select(".footnote")]
+
+
 def is_leaf_div(el):
     return not any(isinstance(c, Tag) and c.name in BLOCK_TAGS for c in el.children)
 
@@ -195,6 +211,11 @@ def blocks_of(container, skip=()):
         elif el.name in ("ul", "ol"):
             for li in el.find_all("li", recursive=False):
                 yield ("item", clean(inline(li)))
+        elif "notes" in cls:                                           # (ext)
+            for t in notes_of(el):
+                yield ("note", t)
+        elif "sidenote" in cls:                                        # (ext)
+            yield ("figure", f"[Margin: {clean(inline(el)).strip('[]')}]")
         elif el.name in ("p", "h3", "h4", "h5", "pre"):
             t = clean(inline(el))
             if t:
@@ -222,6 +243,33 @@ def blocks_of(container, skip=()):
                 yield ("p", clean(inline(el)))
             else:
                 yield from blocks_of(el, skip)
+
+
+def parallel_body(sec, col):
+    """Render one column of a parallel text; return (text, block count, word count).
+
+    Each .par row, a passage and its translation, takes one number in both
+    languages, so ¶n of either file answers to ¶n of the other. Further
+    paragraphs in a row are left unnumbered, as are the notes.
+    """
+    parts, wc, n = [], 0, 0
+    for par in sec.select(".par"):
+        cell = par.find("div", class_=col, recursive=False)
+        if "notes" in par["class"]:
+            for t in notes_of(cell):
+                parts.append(header_line(t))
+                wc += len(t.split())
+            continue
+        n += 1
+        tag = f"¶{n}"
+        for kind, t in list(blocks_of(cell)) or [("p", clean(inline(cell)))]:  # a lone h2 yields none
+            if kind == "figure":
+                parts.append(t)
+                continue
+            wc += len(t.split())
+            parts.append(render(kind, t, tag).lstrip())
+            tag = ""
+    return "\n\n".join(parts), n, wc
 
 
 def foreword_glosses(soup):
@@ -276,6 +324,10 @@ def body(blocks, disavowals=None):
     for kind, t in blocks:
         if kind == "figure":
             parts.append(t)
+            continue
+        if kind == "note":
+            wc += len(t.split())
+            parts.append(header_line(t))
             continue
         if kind == "break":
             if disavowals:
@@ -351,6 +403,8 @@ def export_va(out):
 
 
 def section_title(sec):
+    if sec.get("data-title"):
+        return sec["data-title"]
     h = sec.find(["h1", "h2", "h3"])
     if h and clean(inline(h)):
         return clean(inline(h)).replace("\n", " ")
@@ -373,16 +427,25 @@ def export_book(out, book):
                 seen.add(sel)
                 units.append((soup.select(sel), fid, title))
         elif el.name == "section" and not el.find_parent("section"):
-            units.append(([el], el.get("id") or slug(section_title(el)), section_title(el)))
+            fid, title = el.get("id") or slug(section_title(el)), section_title(el)
+            if "parallel" in (el.get("class") or []):
+                units.extend(([el], f"{fid}-{suffix}", f"{title} ({name})", col)
+                             for col, (suffix, name) in COLUMNS.items())
+            else:
+                units.append(([el], fid, title))
     entries, seq = [], 0
-    for els, fid, title in units:
+    for els, fid, title, *col in units:
         el = els[0]
         sigs = [s for s in el.find_all(class_=SIGNATURES)
-                if el.name == "section" and s.find_parent("section") is el]
+                if el.name == "section" and s.find_parent("section") is el
+                and not el.get("data-author")]  # a named author's signature stays in the text
         skip = {id(s) for s in sigs}
         if el.name != "section":
             skip |= {id(h) for e in els for h in e.find_all(["h1", "h2"])}
-        text, n, wc = body(b for e in els for b in blocks_of(e, skip))
+        if col:
+            text, n, wc = parallel_body(el, col[0])
+        else:
+            text, n, wc = body(b for e in els for b in blocks_of(e, skip))
         if not n:
             continue
         seq += 1
@@ -390,14 +453,19 @@ def export_book(out, book):
         sid = el.get("id")
         url = f"{SITE}/{book}.html" + (f"#{sid}" if sid else "")
         author = " — ".join(byline_parts(sigs[0])) if sigs else ""
+        if el.get("data-author"):
+            author = el["data-author"]
         head = [f"# [{book}/{fid}] {title}"]
         if author:
             head.append(header_line(author))
         head.append(header_line(f"From: {credit}"))
         head.append(f"URL: {url}")
+        if col:
+            head.append("Parallel text: ¶n of the English file translates ¶n of the Law French file.")
         write(os.path.join(out, book, fname), "\n".join(head), text)
         entries.append(dict(id=f"{book}/{fid}", title=title,
-                            author=byline_parts(sigs[0])[0] if sigs else
+                            author=el["data-author"] if el.get("data-author") else
+                            byline_parts(sigs[0])[0] if sigs else
                             "—" if fid in APPARATUS else principal,
                             words=wc, blocks=n, path=f"{book}/{fname}", gloss="", anchor=sid))
     return short, credit, entries
