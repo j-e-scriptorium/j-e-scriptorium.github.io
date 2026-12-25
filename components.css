@@ -143,6 +143,16 @@ nav a:hover {
     color: #555;
 }
 
+.book-details .author:has(+ .pub-date) {
+    margin-bottom: 0.15rem;
+}
+
+.pub-date {
+    margin: 0 0 0.75rem;
+    font-size: 0.85rem;
+    color: #666;
+}
+
 .book-blurb {
     margin: 0 0 1rem;
     font-size: 0.85rem;

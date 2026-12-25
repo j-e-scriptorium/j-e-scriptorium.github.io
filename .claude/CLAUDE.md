@@ -10,7 +10,7 @@ there is no `_config.yml` or `.nojekyll`, so everything is copied verbatim; keep
 
 After any change to a book page (`various-asides.html`, `hebdomad.html`, `reach-of-poetry.html`,
 `o-honeybees.html`, `roll-strike-die.html`, `poems-handturned.html`, `near-as-we-can-tell.html`,
-`coke-reports-verse.html`) or to `about.html`, run
+`coke-reports-verse.html`, `mirror-of-justices.html`) or to `about.html`, run
 
     python3 tools/export_texts.py
 

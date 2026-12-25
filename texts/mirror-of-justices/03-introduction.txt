@@ -1,0 +1,1553 @@
+# [mirror-of-justices/introduction] Introduction
+F. W. Maitland
+From: The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026),
+  attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W.
+  Maitland, preface by Tom G. Turner
+URL: https://j-e-scriptorium.github.io/mirror-of-justices.html#introduction
+
+[Margin: Discovery of the *Mirror*]
+
+¶1 In the sixteenth century when the printing press was at work and the manuscript treasures of the
+monasteries were passing from hand to hand, English lawyers began to turn back their eyes to the old
+days when our law was first taking a definite shape. The names and the books of Glanvill and
+Bracton, of Britton and Hengham became current once more. Along with weightier matters there had
+floated down the stream of time an enigmatical treatise, *The Mirror of Justices*. The first tidings
+that we get of it are given us by Plowden in his report of a case that was argued before the
+Exchequer Chamber in the year 1550. He represents Bradshaw, the king’s attorney, as contending for
+the rule *Testis unus testis nullus*, which may be deduced from the book of Deuteronomy; and (said
+Bradshaw) in ancient times the law of this realm was similar, as is expressed in the book called the
+*Mirror of Justices*, which was made before the Conquest.[^1] The learned attorney had perhaps but
+cast his eyes upon the book that he thus cited; a careful examination of it he cannot have made.
+However, from this time forward we begin to see that manuscript copies of the book are being handed
+about among lawyers. Coke obtained one, and, as his habit was, devoured its contents with uncritical
+voracity. ‘I have,’ he said, ‘a very ancient and learned treatise of the laws **[x]** and usages of
+this kingdom whereby the commonwealth of our nation was governed about eleven hundred years
+past.’[^2]
+
+[Margin: The *Mirror* becomes classical]
+
+¶2 However, though Coke believed that he had acquired a treatise which set forth the law of King
+Arthur’s day, he did not think that it was written in that very distant age, and he explained away
+the words by which Bradshaw seemed to have given it a date on the other side of the Norman Conquest.
+A very slight inspection of it was sufficient to show that it could not as a whole have been
+compiled before the reign of Edward I. Nothing daunted, the credulous Coke filled his Institutes
+with tales from the *Mirror*, and, for example, believed that he had a precedent of an appeal of
+treason which came from the days of King Edmund and in which the appellor’s name was Rocelyn and the
+appellee’s was Waligrot.[^3] His final opinion seems to have been that the book was written for the
+more part before the Conquest, but that many things were added to it by one Horn, a learned and
+discreet man who flourished in the reign of Edward I.[^4]
+
+[Margin: The *Mirror* on its trial]
+
+¶3 It would be long to tell how much harm was thus done to the sober study of English legal history.
+The Pseudo-Ingulf himself has hardly done worse. Gradually suspicions collected. It became known
+that the *Mirror* was to be used with some circumspection, that it was not to be put alongside of
+Glanvill and Britton as a co-ordinate historical authority.[^5] At length the illustrious scholar
+who delivered us from the Crowland forger spoke out his mind about Horn and the *Mirror*: though it
+is ‘a very curious specimen of the apocrypha of the law,’ said Sir Francis Palgrave, ‘we are
+compelled to reject it as evidence concerning the early jurisprudence of Anglo-Saxon England.’[^6]
+
+[Margin: The *Mirror* printed]
+
+¶4 Meanwhile it had been put into print. This happened in 1642, a marvellously appropriate date for
+the appearance of a book which proclaimed as the first and sovereign **[xi]** ‘abuse’ that the king
+is beyond the law to which he ought to be subject. The title page of the printed book bears the
+words ‘La Somme appelle Mirroir des Justices vel Speculum Iusticiariorum, factum per Andream Horne.’
+No editor is named, but a Latin note tells us in effect that the text used was a transcript
+belonging to one Jecell (no doubt the antiquary Thomas Jekyll, who died in 1653[^7]), which had been
+copied from a transcript belonging to Francis Tate (another well-known antiquary) but collated with
+the ancient manuscript then lying in Benet (now Corpus Christi) College at Cambridge. In 1646 there
+appeared an English translation by W[illiam] H[ughes], which was republished in 1768 and again in
+1840. In 1776 Houard included in his *Traités sur les Coutumes Anglo-Normandes* the first four of
+the five sections into which the book is divided; the fifth he rejected as being in his opinion a
+supplement added to the original work by a later hand. It is plain enough that this industrious
+Norman lawyer, who did much for which we ought to be grateful in publishing our English law-books to
+the continental world, had no text of the *Mirror* but the poor printed text of 1642, and, as he
+shows by his conjectural emendations, he was painfully aware of its imperfection. This indeed was
+known to W. H. in 1646, for he says ‘And although that the Manuscript Copy be in the Originall very
+imperfect: the French impression’ [that of 1642] is ‘by misjoining of words in many places without
+sence, and false printed.’[^8]
+
+[Margin: The unique manuscript]
+
+¶5 Several seventeenth century copies of the book, including in all probability those that were used
+in 1642, still exist; but Mr. Whittaker has satisfied himself that they are all derived immediately
+or mediately from the Corpus manuscript, and that seems to be the one and only medieval manuscript
+of the *Mirror*.
+
+[Margin: Life of Andrew Horn]
+
+¶6 **[xii]** Our book has long been connected with the name of Andrew Horn, and therefore of Andrew
+Horn, fishmonger of Bridge Street and Chamberlain of the City of London, we must say a few words.
+Early in the reign of Edward I. there was a John Horn alderman of Bridge Ward, who served the City
+now as sheriff now as coroner.[^9] Andrew may have been his son, and, if so, came of a good civic
+family. Late in the fourteenth century we again hear of a John Horn who is fishmonger and
+alderman.[^10] Already in 1305 Andrew was married, for in that year was born to him a son, who,
+however, lived for but twelve weeks.[^11] Andrew himself died in 1328, and we may guess from his
+will that he left neither wife nor child, for his property was to be divided between his brother
+William Horn, rector of the church of Rotherhithe, William and Simon Doggett his nephews, and
+Christina his niece.[^12] His executors were his brother William, John atte Vyne and Master John of
+London, a notary. Already we hear of Andrew in 1308, when along with Richard Horn, Stephen Horn, and
+other fishmongers, he was sworn to scrutinise the fishmongers’ baskets, and one of his own baskets
+was found deficient in capacity.[^13] In 1315 he passed scatheless through a similar ordeal.[^14] In
+1320 he became Chamberlain of the City, and this post he filled until his death in 1328; but so
+early as 1311 he had been collecting statutes, charters, and other documents, and having them
+transcribed for him.[^15]
+
+[Margin: The civic Chamberlain]
+
+¶7 The time at which he was called to take charge of the chamber of the City was critical. For
+nearly forty-four years London had been spared the terrors of a judicial eyre. In 1321 justices were
+sent to sit at the Tower. There they sat for four-and-twenty weeks, and even then they left their
+work unfinished.[^16] Apparently it was in order **[xiii]** to meet their advent that Horn put
+together some of those numerous transcripts of documents which are his best title to our gratitude.
+As civic Chamberlain it was his duty to be prepared with chapter and verse to support every real or
+supposed franchise of the City, and to answer every cavil that the king’s lawyers could advance, for
+an eyre meant that no single privilege of the Londoners would pass unchallenged. To all seeming he
+did his duty well, transcribed and arranged his documents with zeal and industry. It is probably to
+him that we owe the valuable account of this eyre that has come dow{n} to us.[^17] As chamberlain he
+naturally took a deep interest in the doings of the justices, but he had a more private interest.
+The civic authorities and the body of lawful fishmongers were engaged in a bitter quarrel with
+certain men who carried on their business at the Fish Wharf in what was thought an illegitimate
+manner. This dispute came before the justices, and throughout it Andrew Horn seems to have acted as
+the spokesman of the fishmongers.[^18] He has often been called a learned lawyer, but, if we put the
+*Mirror of Justices* on one side, the evidence that we have would lead us to speak of him rather as
+of a learned archivist and antiquarian than as of a pleader who had made his fame in the courts.
+
+[Margin: The London Annalist]
+
+¶8 To the little that we know for certain we must add something that has been guessed by one whose
+words deserve our best attention. In 1882 Dr. Stubbs published under the name *Annales Londonienses*
+a theretofore unpublished chronicle.[^19] He took the text from a modern transcript of a manuscript
+which was almost wholly destroyed in the Cottonian fire. This chronicle is acephalous, and begins
+abruptly in the year 1194. For a long while it is but an abridgment of those *Flores Historiarum*
+that were formerly ascribed to Matthew of Westminster; but, as time goes on, it begins to contain
+matters which the writer of it seems to be supplying at first hand. In 1289 it becomes an **[xiv]**
+original work; between 1293 and 1301 there is an hiatus; from 1301 to 1316 it contains, says its
+editor, ‘a relation which is simply invaluable of the closing events of the one reign and the early
+troubles of the next.’ ‘At the year 1316 the narrative breaks off again, and the remainder of the
+work contains only a few memoranda of records belonging to the civil history of London at the
+opening of the reign of Edward III.’ These continue until 1330, where the book ends. Now, that the
+important part of the *Annals* comes from a Londoner, and one who had access to many public
+documents, cannot be doubted. Dr. Stubbs has shown cause for the conjecture that this part comes
+from Andrew Horn. His argument is twofold. Under the year 1305 the annalist tells, among the events
+of national history, that a child was born to Andrew Horn, lived twelve weeks, and was buried at
+Coleman church. In the second place, these *Annals* contain a large number of documents which are
+also contained in that Liber Custumarum which Horn bequeathed to the chamber of the Gildhall.
+
+[Margin: Horn and the ecclesiastical courts]
+
+¶9 If for a moment we accept this identification of the chronicler with Horn, we shall think of the
+civic Chamberlain as of one who could write good, straightforward annals, a rational, observant man,
+interested in public affairs, and alive to the value of records and state papers. If we seek for any
+more distinctively personal trait, we shall find it in his constant references to the doings of the
+ecclesiastical courts, and to the disputes occasioned by the benefit of clergy and the right of
+sanctuary. This is so marked that Dr. Stubbs has thrown out the suggestion that ‘Andrew Horn, if he
+were the author, may have held with the chamberlainship of the city some office in connexion with
+the Court of Arches,’ and though this suggestion is set aside by its maker in favour of another, it
+is one that we shall have to remember.
+
+[Margin: Horn’s last will]
+
+¶10 On October 9, 1328, Horn made his will, and thereby he bequeathed to the chamber of the Gildhall
+certain books, to wit (1) a great book *De Gestis Anglorum*, wherein are contained many useful
+things; (2) another book, *De* **[xv]** *Veteribus Legibus Angliae*, together with (3) a book called
+*Bretoun* and (4) a book called *Speculum Iusticiariorum*; also (5) a book compiled by Henry of
+Huntingdon, and (6) a book *De Statutis Angliae* with many liberties and other matters touching the
+city.[^20]
+
+[Margin: The Corpus manuscripts]
+
+¶11 It seems fairly certain that some of Horn’s gifts are at this day where they ought to be,
+namely, at the Gildhall. It is also fairly certain that some of them passed into the possession of
+Sir Robert Cotton and are now represented by a volume preserved at the British Museum (Claudius, D.
+II.), while others can, so I think, be traced with some certainty through the hands of Archbishop
+Parker into the library of that college upon which he bestowed many a priceless treasure. We find
+there in one volume (C. C. C. 258) a copy of Britton bound up with the unique copy of the *Mirror*.
+We find also another volume (C. C. C. 70), which deserves our attention. It might well be called a
+*Liber de Veteribus Legibus Angliae*. It contains that composite body of legal materials which Dr.
+Liebermann has recently described under the title *Leges Anglorum saeculo XIII. ineunte Londoniis
+collectae*, and which, for the sake of brevity, I will call Dr. Liebermann’s law-book.[^21] That
+law-book comprised a Latin version of some of the Anglo-Saxon dooms; also the Leges Edwardi
+Confessoris, the Leges Willelmi, the Leges Henrici; also Glanvill’s text-book, and some other
+matters. Its contents were hitched together into an historical sequence by some royal genealogies
+and brief remarks about the doings of the kings. The collector, however, depraved his materials by
+many **[xvi]** mythical interpolations, which seem to have had two main purposes: first, the
+glorification of the City of London, its privileges and customs; secondly, the assertion of an
+ancient but enduring supremacy exercised by England and the English king over the whole of Britain
+and the adjacent islands. In Dr. Liebermann’s opinion this work was put together by some Londoner of
+John’s reign. Now in the manuscript that is before us (C. C. C. 70) we have of this book a copy
+written in the early years of the fourteenth century. A half-hearted attempt has been made to carry
+on the historico-legal discourse into the reigns of Henry III. and Edward I. In the first place,
+however, we must notice that at the foot of one of the pages (p. 101) we see the following legend in
+red ink:—‘Horn michi cognomen Andreas est michi nomen.’ Above this is drawn a fish. This seems to
+tell us that this manuscript once belonged to Andrew Horn the fishmonger.
+
+[Margin: The Liber de Veteribus Legibus]
+
+¶12 But, further, the hand which wrote this legend seems to have written a good many rubrics and
+marginal notes. Close to the end of the volume it gives us an important remark. The text has come
+down to Henry III.’s reign, and has begun in a desultory way to set forth some precedents for
+pleaders. Abruptly it stops, and what we may take to be Horn’s hand writes as follows:—‘But no more
+of this, for you have enough of it in the two subsequent books, namely the book called the Mirror of
+Justices and the book called Brethun. But these books are not sealed by the king. However, such was
+the form of pleading in the times of Edward I. and Edward II.’[^22] We see, then, that the writer of
+this intends that Dr. Liebermann’s law-book shall, in some sense or another, be followed by the
+*Mirror* and Britton.
+
+[Margin: Horn and the London law-book]
+
+¶13 At the top of the next page he tells us a little of Edward I., remarking that he made many
+statutes which **[xvii]** are confirmed by his seal, but which are not inserted in this manuscript.
+He then gives a long list of the titles of Edward’s statutes, observing by the way that the Statute
+of Westminster the Second is *peroptimum*. This list ended, he tells us that these statutes will not
+be set forth in this book, ‘for I have them elsewhere, and I intend, please God, at some future time
+to compose out of this and other books a large volume, for I have thought it useful that the events
+of our own time should be handed down to posterity.’[^23] After this he notes the names of the legal
+text-books produced under Edward I.: namely, Hengham, *Fet a saver*, and so on. Then he tells us
+that Edward I. confirmed the Londoners’ privileges: ‘the tenour of his charter is not in this book,
+but I have it elsewhere.’
+
+¶14 All this seems to come from a man writing in Edward II.’s day, who has a great mass of
+historical and legal materials at his command, and some large projects before his eyes. We can
+hardly doubt that his voice comes to us from the chamber of the Gildhall, or that it is the voice of
+Andrew Horn.
+
+[Margin: Horn and the Canon Law]
+
+¶15 One of his notes seems to tell us that this London archivist is interested in ecclesiastical
+law, and has tried to find his way among the books of the canonists. The Anglo-Saxon law that lies
+before him speaks of the ordeal. He observes in the margin that this mode of purgation was condemned
+by Pope Innocent III. in the reign of King John, about the year 1205, ‘per decretales libr. v.
+capitulo de purgacione vulgari.’ Thereupon he sets forth a decretal of Honorius III., which appears
+in the Gregorian collection.[^24] Then he adds that the ordeal was first canonised by the
+**[xviii]** Council of Tribur, and quotes a decree of that Council and another of the Council of
+Mainz, ‘secundum antiquas decretales per Bernardum Papiensem compilatas.’[^25] So he probably has at
+his command some books of canon law, though he does not seem to be an expert in their use. This
+indication of a smattering of canonical learning may be of some service to us hereafter.
+
+[Margin: Horn’s Germanism]
+
+¶16 To one other small point Dr. Liebermann has called attention. The annotator of this manuscript
+had heard German speech, and held that the Germans of his day spoke the tongue which the Saxon
+invaders of Britain had once spoken:—‘Anglorum genus primo veniebat de illa Saxonia et in diebus
+modernis loquuntur tali lingua sicut Angli antiqui olim loquebantur.’ He then proceeds to tell us
+that in Germany the King stands first, then the Duke, then the Margrave, then the Landgrave, then
+the Count, then the Baron, then the Knight. A trifle this may seem; and, no doubt, the Chamberlain
+of London had occasion to converse with Hanseatic merchants; but even trifles may be of importance
+to us when we are investigating the genesis of a mysterious book.
+
+[Margin: The manuscript of the *Mirror*]
+
+¶17 And now we turn to the other volume (C. C. C. 258), which contains the *Mirror* and Britton
+bound up together. The hand which writes the *Mirror* seems to me to be a curial hand of the early
+part of the fourteenth century. We shall see hereafter that it is the hand of a somewhat stupid or
+careless clerk. The *Mirror* fills four quires of twelve folios, which are followed by a quire of
+four folios, the last folio being left blank. The more important capital letters and the paragraph
+marks are in red. There is evidence on the first folios of an intention to supply marginal rubrics.
+Also we can see that the rubricator’s task had been marked out for him in the once ample **[xix]**
+margin by chalk or some similar substance, but the margin has been sadly shorn by a binder. This is
+the more unfortunate, for over a word that puzzles us we may now and again see a faint cross, which
+once referred to a correcter word written in the margin; but most of these emendations have perished
+under the shears.
+
+[Margin: Horn’s name-verse]
+
+¶18 On the first page there stares at us in red ink Andrew Horn’s name-verse:—‘Horn michi cognomen
+Andreas est michi nomen.’ It seems to me hardly doubtful that the hand which wrote this was the same
+hand that wrote the same words in that other manuscript which has lately been described. However, in
+the present case this name-verse may have a context. I wish that it were possible to set before the
+Society an exact facsimile of the first lines of the manuscript; but I must endeavour to find words
+that will describe them. At the top of the page the copying-clerk wrote *Liber Primus*. Then below
+this a person, whom I will call the rubricator, wrote in red ink, *Iste liber vocatur speculum
+iusticiariorum*. He inserted these words after *Liber Primus* had been written, for they curve round
+*Liber Primus*. Then come four would-be verses (three hexameters followed by one pentameter),
+written in black ink by the copying-clerk. Then, without any interval, comes a fifth verse (an
+hexameter), written in red ink by the rubricator. This fifth verse is Horn’s name-verse. These five
+verses occupy three of the ruled lines of the book, so that the end of a verse never comes at the
+end of a line. The last word of the fifth, the red, verse juts out into the right-hand margin. On
+the next line the text of the *Mirror* begins.
+
+[Margin: The mysterious verses]
+
+¶19 Now, a great deal depends upon the question whether there is any connexion between the first
+four lines and the fifth. I regret that a judgment on this point must be expected of anyone who
+writes an introduction to the *Mirror*; but on the whole, if (postponing for a while any discussion
+of the meaning of these verses) we look only at their collocation on the parchment that lies before
+us, I think that our decision will be that from the first it was intended that the four black verses
+should be followed by a **[xx]** fifth red verse, and that all five verses should be regarded as an
+integral part of the book that is called *Speculum Iusticiariorum*. It seems to me that space is
+left for this fifth verse as space is left for other rubrics. It seems to me that the hand that
+writes this verse is the hand that writes *Iste liber vocatur speculum iusticiariorum*, and that
+writes other rubrics on the first pages of the book. Lastly, it seems to me that this fifth verse
+was written by the man who wrote the same verse in the other manuscript. Putting all this together,
+we are brought towards the conclusion that this very exemplar of the *Mirror* not only belonged to
+Horn, but was produced under his direction.
+
+[Margin: Meaning of the verses]
+
+¶20 So much as to externals. And now let us grapple with the meaning of these mysterious verses.
+Here they are:—
+
+¶21     Hanc legum summam si quis vult iura tueri
+    Perlegat et sapiens[^26] si vult orator haberi;
+    Hoc apprenticiis ad barros ebore munus
+    Gratum[^27] iuridicis[^28] utile mittit opus.
+    Horn michi cognomen Andreas est michi nomen.
+
+[Margin: Horn and ivory]
+
+¶22 What can we make of these verses? Of course, it is possible for us to detach the fifth from the
+other four, and to say of it that it is a mere ‘name-verse’ recording the fact that the codex that
+lies before us is the property of Andrew Horn; and, indeed, we have in the other volume evidence
+that Horn used this hexameter for this very purpose. But if we take this course, a difficulty awaits
+us when we strive to construe the four preceding lines. The first two are easy enough. They amount
+to this:—Anyone who wishes to study the laws and become an accomplished pleader should read this
+book. But what of the next two lines? What in the name of sense, to say nothing of metre, have we to
+do with ivory (*ebore*)? To my friend Dr. Verrall I owe the suggestion that the five verses must be
+read together, and that the mysterious Ivory of the third **[xxi]** is explained by the Horn of the
+fifth. Were there not two gates through which dreams came to mankind? Horace, Vergil, and Statius
+all said so. The following English version comes from Dr. Verrall’s pen:—
+
+¶23     Read me, whoe’er the substance of the laws
+    Desires to see, or plead with sage applause.
+    Here Ivory’s grace attracts apprentice eyes,
+    While profit for the coif our book supplies.
+    Horn—Andrew Horn—the author is who writes.
+    (*Aside*) Thus Horn with Ivory, Truth with Grace, unites.
+
+¶24 The writer puts an enigma before us. Dr. Verrall’s last line gives the solution. Here for the
+apprentices at the bar are pleasant visions of the law that are not too true; here for their seniors
+are profitable things that are not so pretty. Horn is my name, but you have Ivory also here. Quite
+independently, Professor Vinogradoff has said that *Wahrheit und Dichtung* would have been a proper
+title for the *Mirror*.[^29] Is not *Horn and Ivory* a tolerable rendering of *Wahrheit und
+Dichtung*?
+
+[Margin: The question of authorship postponed]
+
+¶25 The author of the *Mirror* was, as we shall soon see, capable of beginning his work with riddles
+and mystifications, and since we cannot say either that Andrew Horn has unambiguously asserted that
+he was its author, or that the composer of these verses was beyond the temptation to drag ivory or
+anything else into them when he was racking his brains for a word that would (or, rather, would not)
+‘scan,’ we had better leave both chamberlain and poet out of account for a while, treat the book as
+one whose paternity is unknown, and try to discover from internal evidence its date, its nature, and
+its purpose.[^30]
+
+[Margin: The author in prison]
+
+¶26 **[xxii]** A blunder in the edition of 1642 has hitherto concealed from view the cardinal words
+of the book. It is thus that the author introduces himself to his readers:—‘I, the prosecutor of
+false judges, and by their procurement falsely imprisoned, searched out the privileges of the king
+and the old rolls of his treasury wherewith my friends solaced me during my sojourn.’ He wishes us
+to believe that he has been thrown into prison by the false judges whose unrelenting enemy he is,
+and that while in gaol he studied charters and documents and compiled his book.
+
+[Margin: Is the imprisonment a fiction?]
+
+¶27 Is this tale true? Perhaps it may be; but let us remember that a similar tale stands at the
+beginning of another law-book coeval with the *Mirror*. The book that we call *Fleta* purports to
+have been written in the Fleet Gaol. Some have suggested that it was written by one of the justices
+whom Edward I. imprisoned in 1289. The thought may cross our minds that the *Mirror* is a rival
+book; but these two tales of imprisoned text-writers do not corroborate each other. On the contrary,
+they cannot but raise a suspicion that, at least in one of the two cases, the author’s incarceration
+is a ‘common form,’ a literary device which will awaken interest and sympathy. At any rate we can
+see that a man who is going to pose as the prosecutor or sworn foe of false judges has a good deal
+to gain by pretending that he was imprisoned by their procurement, even though his sojourn in gaol
+was of that easy and improbable kind that was solaced by a perusal of the rolls of the king’s court,
+to say nothing of the Old and New Testaments ‘and the canon and the written law.’ But whether the
+story be true or false, it is here that the author strikes the keynote of his book. He is, or wishes
+to be taken for, an enemy of false judges, who himself has suffered by their misdeeds.
+
+[Margin: The *Mirror* a failure]
+
+¶28 One other resemblance there is between the *Mirror* and *Fleta*. Both of them were failures; of
+each we have only one manuscript. On the other hand, the treatises of Glanvill, Bracton, and Britton
+were exceedingly successful; they are represented by numerous copies. Even of Bracton’s lengthy book
+at least some forty costly examples **[xxiii]** have come down to us. The *Mirror* was not taken
+very seriously by those who lived when it was written.
+
+[Margin: Date of the *Mirror*]
+
+¶29 When was it written? The common answer to this question is that the whole of it cannot have been
+compiled before the reign of Edward II. Now in some sense or another this statement must be true,
+for undoubtedly Edward II. is mentioned in this book.[^31] But who is this Edward II.? Is he the
+king who came to the throne in the year 1307? We ought to ask these questions, for we ought to
+remember that the king who came to the throne in 1272 did not call himself Edward I. In official
+documents he was simply King Edward, and when he was dead such documents were wont to call him ‘King
+Edward son of King Henry,’ thus distinguishing him from King Edward son of King Edward. Again, when
+two Edwards had been immediately followed by a third, and it was necessary to number them, men were
+careful to fix the moment at which the enumeration was to begin: the reigning king was ‘Edwardus
+*post Conquestum* tertius.’ As to Edward fitz Henry, his contemporaries might call him the first or
+the second or the third or the fourth, according to the extent of their historical knowledge. Few,
+perhaps, would remember Edward the Elder or Edward the Martyr, but all men had heard of Saint
+Edward.
+
+[Margin: Who is Edward the Second?]
+
+¶30 What, then, is it that our author tells of ‘Edward the Second’? This, that until his day the
+punishment of rape was mutilation. This seems to be a plain reference to a chapter in the Statute of
+1285, which made rape a capital crime[^32]—a chapter against which the compiler of the *Mirror* has,
+as we see from other passages,[^33] a special grudge. And it is not unlikely that he will call our
+Edward the First ‘Edward the Second.’ He knows Saint Edward,[^34] but nowhere shows any acquaintance
+with Edward son of Alfred or Edward son of Edgar.[^35]
+
+[Margin: The *Mirror* written under Edward I.]
+
+¶31 **[xxiv]** We must find better arguments. Now, our author ends his work with a criticism of
+statutes which are brought under review in an order that is nearly chronological. He comments on
+Magna Carta, on the Statutes of Merton (1236), Marlborough (1267), Westminster the First (1275),
+Gloucester (1278), *De Viris Religiosis* (1279), Westminster the Second (1285), Winchester
+(1285),[^36] upon the writ *Circumspecte Agatis*, which is attributed to 1285, and upon the Statute
+of Merchants, which was made in the same year. The last document he calls a new statute.[^37] Here
+he stops, and I cannot find any allusion to a later statute. Now, unfortunately for us, the age of
+grand legislation is nearly over by the end of 1285. Still from 1290 we have the famous *Quia
+Emptores*, which our author would have regarded as a sovereign abuse;[^38] from 1295 we have the *De
+frangentibus prisonam*, which he ought to have mentioned had he known of it,[^39] while the
+*Confirmatio Cartarum* of 1297 with its new clauses, and the *Articuli super Cartas* of 1300, would
+have afforded him abundant materials for criticism and cavil. On the whole, it seems to me that if
+this book had been newly put into our hands and we had never heard of Andrew Horn, we should have
+said that it was written very soon after 1285, and probably before 1290. And here it may be noted
+that if we attribute it to this time we attribute it to the only, or almost the only, time in
+English history when a sweeping denunciation of the king’s justices as perjurers, murderers and
+thieves would have had enough truth in it to be plausible and popular. This is the time of our one
+great judicial scandal, for though **[xxv]** the justices and clerks who suffered in 1289 may not
+have been worse men than were some of their predecessors and successors, the exposure of judicial
+iniquities on a large scale is a unique event. Also we shall see hereafter that the political ideals
+of our author were such as were becoming antiquated even in Edward I.’s day. However, we must once
+more repeat that we have before us a man who is quite capable of deliberately mystifying his
+readers.
+
+[Margin: No traces of an older time]
+
+¶32 For arguments to prove that the *Mirror* was not compiled in the days before the Conquest there
+can be no need at the present time. But, further, it does not look in the least like an old treatise
+that has been re-edited by a more modern hand. To those who are learned in the history of the French
+language, more especially of that dialect of it which was current in England, we must leave all
+criticism of words and grammatical forms; but any traits that would point to a time before Edward
+I.’s reign have been sought in vain. Express references to his statutes are found in all parts of
+the book,[^40] while almost every sentence in it, though Cnut or Alfred or Arthur may be mentioned,
+has its point in the thirteenth century and in no earlier age. In particular we must decisively
+reject the theory that the last section of the work—that which deals with ‘abuses’—has been tacked
+on by an editor or continuator to the end of a previously existing book. We have been carefully
+prepared by the author himself for this last section. His plan is to lay down in one of the earlier
+sections some doctrine which, as he knows full well, is not the doctrine of King Edward’s court, and
+then to state in the last section that the prevailing doctrine is an abuse, or that Alfred hanged a
+judge for maintaining it. From first to last he is making an attack on ‘false judges.’ {margin: The
+author’s ignorance of old law} If he knew anything at all about the law of the Anglo-Saxon or of the
+Norman time, he has studiously kept his knowledge to himself. This is one of the difficulties which
+**[xxvi]** meet us if we try to identify him with Andrew Horn, who before the end of his life had at
+his command the law-books of the twelfth century and a Latin version of the Anglo-Saxon dooms. I do
+not think that the *Mirror* contains one sentence that has been taken at first hand from the
+so-called Leges Edwardi Confessoris, Leges Willelmi, or Leges Henrici, to say nothing of the laws of
+Cnut or of his predecessors. What is more, if we consider the would-be antiquarianism of this book,
+we must pronounce it to be marvellously innocent, not only of real historical research, but of
+traditional legendary learning. We have nothing of Brutus, nor of the metropolitan relation which
+Troy bears to London; not much of Arthur;[^41] nothing of Edgar; nothing of the tripartite division
+of England between Danish, Mercian, and West Saxon law. Saint Edward is not made the hero of the
+tale;[^42] the Norman Conqueror shows no preference for the Danelaw: indeed, the Norman Conqueror is
+never named. Our author’s hand is free, and he is quite able to do his own lying for himself,
+without any aid from Geoffrey of Monmouth or any other liar. He will not merely invent laws, but he
+will invent legislators also; for who else has told us of the statutes of Thurmod and
+Leuthfred?[^43]
+
+[Margin: The author’s wilful falsehoods]
+
+¶33 The right to lie he exercises unblushingly. Now and again we may see traces of some little
+circumspection. A good instance is given us by the daring fable about the forty-four false judges
+whom Alfred hanged in the space of a year.[^44] He is going to know the names of these judges, and
+he thinks that he had better not give them the names current in the England of his own day. Henry,
+John, Richard, Robert, Ralph, Roger will not do. So let them be Watling, Billing, Bermond, and so
+forth. Watling Street, Billing’s Gate, and Bermond’s-eye give him useful suggestions. Botolph,
+Cuthbert, Dunstan, Cede seem pretty safe to a man who goes to church. There is no one to tell him
+that **[xxvii]** he had better keep clear of Scandinavian names (and somehow or another he has
+collected a good many of them), or that Yve and Tristram and Talebot look a little too French or
+romantic. And then as to the names of the towns whose suitors are to be sent to the gallows, he
+chooses Dorchester, Cirencester, and Ancaster. If names ending in *chester* are not old, what names
+are? Let us remember among the exploits of Alfred that he hanged Horn[^45]—‘Horn michi cognomen.’
+But even the rudimentary caution that we see in this choice of names is rare. Our author knows
+nothing and dreams nothing of a time before feudalism and knights’ fees, of a time when as yet trial
+by jury had not been invented. If he has heard or read of ancient law, of thegns and ceorls, of
+*bót* and *wer* and *wíte*, of *grið* and *mund*, he leaves all this outside his story.
+
+[Margin: Imaginary legislation]
+
+¶34 Unless fortune has served him or us very ill, we must hold that he did not scruple to invent
+tales about times much later than those of Alfred. He ascribes a good deal of legislation to Henry
+I.,[^46] Henry II.,[^47] Richard,[^48] John,[^49] and Henry III.[^50] Some of the tales that he
+tells of them are not obvious anachronisms; but this general rule holds good, that he says what
+others have not said and does not say what others have said. For laws of Henry I. (and of Henry I.’s
+name he is very fond) he does not go to Henry of Huntingdon, nor to William of Malmesbury, nor even
+to the Leges Henrici; for laws of Henry II. he does not go to the Gesta, nor to Hoveden, nor to
+Diceto, nor to Glanvill’s book. He does not go to Glanvill’s book even when he is going to speak of
+Glanvill.[^51] He is not corroborated; he scorns corroboration.
+
+[Margin: His leading motives]
+
+¶35 **[xxviii]** If now we ask for his motives, we had better for a while use the word *motive* in
+the sense that Richard Wagner has made familiar. No other law-book is so like ‘the art-work of the
+future.’ It is constructed out of a few leading motives, each of which is frequently reintroduced in
+some new key with more or less ornament and embroidery. We might pick these out and label them as
+‘the false judge motive,’ ‘the Hebraic *talion* motive,’ and so forth; but any reader will soon see
+that he can do this for himself, and will find the task amusing. Only of a few main themes shall we
+here speak.
+
+[Margin: The religious motive]
+
+¶36 A strong religious strain runs through his work; indeed, the whole book might be marked
+*Religioso*. Of course in a medieval law-book, albeit a book of temporal law, we expect to see
+courteous words about Holy Church and her jurisdiction, even though some of the extreme claims of
+the ecclesiastical courts are being strenuously resisted. Nor are we surprised when Bracton in
+fervent phrases preaches a sermon against the corrupt judge and threatens him with everlasting
+torments.[^52] We have something very different in the *Mirror*, something that we shall hardly find
+elsewhere, least of all in ecclesiastical law-books, for we shall not go far wrong if we call it
+Puritanism. There is a curious trait of bibliolatry,[^53] a tendency to collect precedents out of
+the Old Testament and to find legal maxims in the ancient laws of the Hebrews, a tendency which the
+medieval Church very wisely repressed, for it leads to a justification of the judicial combat by the
+precedent of *David* v. *Goliath*[^54] and an acceptation of ‘Eye for eye and tooth for tooth.’[^55]
+But, further, our author chooses to regard every breach of the law as sin. It is of sin that he will
+write even though this brings him to the flagrant absurdity of a classification of sins as ‘real,
+personal, and mixed.’[^56] Religion, morality, law, these are for him all **[xxix]** one; they are
+for him law. He knows nothing of the distinction, which any canonist would have taught him, between
+the *forum externum* and the *forum internum*. Hence his enormous and intolerable extension of the
+boundaries of larceny[^57] and perjury.[^58] Whatever is morally as bad as theft is theft, and
+should be treated as such. Hence also the freedom with which he can give the name of law to some
+rule directly contrary to that which King Edward’s courts are enforcing. What I think right is
+right; what is right is law; any divergence from the rule of right is an ‘abuse’ of the law, even
+though courts and legislators may be guilty of it.
+
+[Margin: The author no clerk]
+
+¶37 What we find is religiosity real or assumed; it is not ecclesiasticism or sacerdotalism, it is
+not high-churchmanship. The distinction that is here indicated by terms that may not be very apt is
+none the less one on which we must insist. In the thirteenth century there were quarrels enough
+between Church and State, quarrels about matters which any writer of a legal text-book would have to
+mention: for example, about the privilege of sanctuary and the benefit of clergy and the writ of
+prohibition. Now it will seem to us that with these matters the *Mirror* deals pretty fairly.[^59]
+It does not violently champion the cause of either party.[^60] It holds that the Great Charter and
+the Statute of 1275 are defective in not providing a punishment for justices who are remiss in
+delivering accused clerks to their ordinaries, or who poach in the ecclesiastical coverts.[^61] On
+the other hand, I cannot think that the following sentence came from one who was an ecclesiastic or
+an ecclesiastically-minded man:—‘It was forbidden [among the fundamental laws of the realm] that any
+bishop should ordain as clerks more laymen than are necessary to serve the churches, so that the
+king’s jurisdiction may not be decreased or diminished.’[^62] And again:—‘The **[xxx]** articles [in
+*Circumspecte Agatis*] which would compel parishioners to enclose churchyards, to make oblations, to
+give mortuaries, to pay money for confessions, or for the blessed bread, for roofing the churches,
+for chalices, lights, holy vestments or other ornaments of the churches, are founded rather on
+covetousness than on the amendment of souls, since the parsons of the churches are to be reprehended
+in this respect, not the parishioners, and are to be charged for these things to the extent of
+one-third of their tithes.’[^63] This surely is the work of a layman. We seem to hear in advance the
+voice of the modern Nonconformist who objects to compulsory church-rates and relies on ‘the
+tripartite division of tithes.’ It comes from a man who, despite Pope and General Council, would
+like to see ‘the judgment of God’ re-established among us.[^64]
+
+[Margin: Distinctive religiosity]
+
+¶38 Let it not be supposed that this obtrusive religiosity is a common feature of medieval
+law-books. It is nothing of the kind; it is a very distinctive feature of this book. No doubt in
+sound and practical treatises we may find religious reflexions, references to Holy Writ, and now and
+again some fragments of dogmatic theology. But it was no more the fashion in the middle ages than it
+is the fashion nowadays for a lawyer or for anyone else to speak habitually as if law and law-courts
+and parliaments existed for the purpose of saving the souls of sinners.[^65] Not every book is
+typical of the age in which it was produced. Every age has had its prophets, its eccentrics, and its
+paradoxers.
+
+[Margin: Is the religiosity genuine?]
+
+¶39 Now the Puritanism, the edificatory design, the unctuous language, may be unaffected. On the
+other hand, all this may be cant; or, again, it may be a convenient artistic **[xxxi]** drapery. By
+assuming the garb of the preacher, and boasting his familiarity with inspired books, this writer may
+be forging a title to lay down for law whatever rules he would like to enforce, and to tell tales
+that are not easily credible. So let us be upon our guard.
+
+[Margin: The canonical motive]
+
+¶40 Then we may see a tendency to dabble in the Canon Law, and yet may be sure that our author is
+not an instructed canonist. He probably could command a copy of the *Decretum*. His queer account of
+divination takes us back ultimately, if not directly, to a passage of St. Augustin that Gratian has
+excerpted.[^66] From the same source he has obtained a proof that homicide can be committed by word
+as well as by deed: a proof which, in passing, seeks to explain the apparently discrepant statements
+as to the hour of Christ’s death that are contained in the Gospels.[^67] Once he cites ‘the canon
+itself’ as to the position of serfs who have been ordained, a topic about which there is much to be
+found in the *Decretum* and the *Decretales Gregorii*.[^68] From some canonical text-book he has
+borrowed his definition of affinity; but this he could come by easily.[^69] It is not impossible
+that the title of his book was suggested to him by the work of William Durant, the celebrated
+*Speculum Iudiciale*, which soon earned for its author his well-known title ‘Speculator.’ The first
+edition of this book was, we are told, compiled before 1276, the second before 1287,[^70] and it
+very soon won a foremost place in the libraries of all practising canonists. On the other hand, it
+is possible that our author, who, like Andrew Horn,[^71] believed that the English were Saxons,[^72]
+and could talk about the law of Germany,[^73] had heard the name of a famous German law-book, the
+Saxon Mirror (*Sachsenspiegel*) of Eike von Repgau,[^74] and it is a curious coincidence that German
+historians are now telling us that Eike’s **[xxxii]** statements of law bear a markedly ‘subjective
+character,’ or, in other words, do not accurately represent the actual practice of the courts of his
+own day. There is a faint resemblance between the beginning of our *Mirror* and the beginning of the
+*Sachsenspiegel*, and our author might well have called his book *Speculum Saxonicum*, so positive
+is he that all that is English is Saxon.[^75] However, the word ‘Mirror’ lay ready to the hand of
+anyone who desired a title for a manual of theology, law, or any other science.
+
+[Margin: The author no canonist]
+
+¶41 But, to return from a digression, we shall not easily believe that our author is an expert in
+the law of the Church. Had he been this, he would assuredly have shown us his hand by some
+scientific citation. Your professional canonist would hardly have admitted that the sun shone at
+noonday without sending you to Gratian for the proof, and would never have written pages about law
+without one *ut Extra*. Besides, the ideas which attract our English Speculator in the books at
+which he glances are the mere curiosities. He is pleased with the notion that the Almighty made
+Moses a doctor[^76]—*utriusque iuris*, we suppose—and that Christ ‘sat in his consistory’ to judge
+the woman taken in adultery.[^77] Augustin’s detailed account of heathen magic strikes his eye,[^78]
+and so does that apology for the seeming variance between evangelists which is also a lesson in the
+law of homicide.[^79] He is fascinated by the idea of heresy as *crimen laesae maiestatis
+divinae*,[^80] and though there are no heretics in England, or none worth persecuting, he likes to
+imagine an ‘appeal’ of heresy; it would be a picturesque event;[^81] almost as picturesque
+**[xxxiii]** as the indictment of Nolling for a sacrifice to Mahomet.[^82] But of the strict
+scholastic method, the laborious logic that he would have learnt in a school of canon law, there is
+no trace. Here, as elsewhere, we see the amateur. He has caught hold of some doctrines of
+*infamia*[^83] and of ‘notoriety,’[^84] and of the various kinds of ignorance which Bracton had
+wisely left on one side. He would like to be taken for a well-read decretist; but really his
+canonical lore seems to be of the kind that an outsider would pick up pretty easily if he haunted
+the consistories and now and then glanced at a handbook. The confusion between ‘capital crimes’ and
+‘mortal sins,’ the talk of ‘mortal actions’ and ‘venial actions,’ of ‘real, personal, and mixed
+sins,’ the attempt to force upon our temporal law the distinction between ‘notoriety in fact,’ and
+‘notoriety in law,’ the attempt to represent the suitors in the local courts as ‘judges ordinary’:
+all this, if it be not a display of mere ineptitude, is a display of a perverse originality which
+amuses itself by playing havoc among technical terms. And at this point we remember that Dr. Stubbs,
+without mentioning the *Mirror*, threw out the suggestion that Andrew Horn may at one time have held
+‘some office in connexion with the Court of Arches.’ The Canon Law of this book looks like the Canon
+Law of some aspiring usher, who adorns his conversation with the cast-off phrases of those learned
+doctors to whose discourses he is compelled to listen.
+
+[Margin: Roman Law in the *Mirror*]
+
+¶42 So with his Roman Law. Almost all the Romanesque tracks in his book, and they are many, lead us
+in the first instance to Bracton, with whose work he certainly was familiar. Indeed, but one passage
+has caught my eye in which he distinctly betrays a knowledge of a Roman text that he could not have
+obtained from Bracton. This is the definition of theft. Let us compare the three following
+passages:—
+
+¶43 > Instit. 4. 1. 1. Furtum est contrectatio rei fraudulosa vel ipsius rei vel etiam usus eius
+> possessionisve.
+
+¶44 > **[xxxiv]** Bracton, f. 150 b [Fleta, p. 54]: Furtum est secundum leges contrectatio rei
+> alienae fraudulenta cum animo furandi invito illo domino cuius res illa fuerit.
+
+¶45 > *Mirror*, p. 25: Larcin est prise dautri moeble corporel trecherousement contre la volunte
+> celi a qi il est pur male gaigne de la possession ou del us.
+
+¶46 It seems fairly clear that the compiler of the *Mirror* combines Bracton with the Institutes. He
+restores the *usus eius possessionisve*, which Bracton had advisedly suppressed, and yet retains
+Bracton’s *invito domino*. However, this one instance would be an insufficient cause for allowing
+him even a copy of the Institutes. The classical definition of *furtum* he might find in many
+places. And so when he talks nonsense (for nonsense it is, if he is describing the English law of
+his own day) about the double damages paid for theft and the fourfold paid for robbery,[^85] we
+gather that he has heard just enough of Roman law to make this rubbish possible. But of any study of
+the Roman books we can see no evidence, while it is almost incredible that he had ever been through
+a school of professional legists.[^86]
+
+[Margin: The imperialist motive]
+
+¶47 And yet he is the man who writes what may in one sense be called the most Romanistic passage
+that is to be found in any English book. Not only as a matter of general theory does he attribute
+force to ‘the written law’[^87] and place the Emperor on a level with the Pope and above all
+kings[^88]—Bracton, with Azo’s work before him, had been careful to exclude imperial
+pretensions[^89]—but he has the sublime impudence to say that a chapter of an English statute, which
+he particularly dislikes, is void because it has not received the sanction of Pope or Emperor.[^90]
+This doctrine of imperial supremacy he may have heard from a civilian or from a German merchant. Had
+it gained a foothold in England a ‘reception’ of Roman law would have been imminent. But we have
+here only a dream, **[xxxv]** and one that came through the ivory gate. The orthodox English
+doctrine, among men who cared to have any doctrine at all about so obvious a matter, was that the
+king of England was within his realm an emperor *vel quasi*.[^91]
+
+[Margin: The *Mirror* and English law-books]
+
+¶48 It seems plain that this man has Bracton at his elbow. There are in his book passages that might
+have been borrowed from Fleta or from Britton. But I think it clear that he has gone to the
+fountain-head. We will take for example his academic discourse on homicide and the kinds thereof.
+The very practical Britton has no such discourse. Fleta has abridged that which he found in Bracton,
+who in his turn had borrowed from Bernard of Pavia.
+
+¶49 > *Mirror*, p. 22: Homicide est occision de homme par homme fete. *Car si par beste ou
+> mescheaunce adunc nest pas homicide.* Cest pecchie chiet en ij. maneres: par langue e par fete.
+> Par langue en iij. maneres: par conseil, comandement e defense.
+
+¶50 > Fleta, p. 33: Homicidium est hominis occisio ab homine nequiter facta. et potest quis
+> corporaliter occidi facto et lingua: facto,—iustitia, necessitate, casu et voluntate;
+> lingua,—praecepto, consilio, defensione.
+
+¶51 > Bracton, f. 120 b: Et est homicidium hominis occisio ab homine facta, *si enim a bove, cane
+> vel alia re non dicetur proprie homicidium*. . . . Species homicidii sunt plures. . . . lingua vel
+> facto. Lingua, tribus modis. . . .
+
+¶52 > Bernardus Papiensis: Homicidium est hominis occisio ab homine vel ab hominibus facta, nam et
+> si quatuor vel plures homines aliquem vulneraverint et ipse inde mortuus fuerit omnes qui eum
+> vulneraverint homicidae reputantur . . . Species homicidii plures sunt . . .
+
+¶53 The remark that, if a man is killed by a beast, this is not homicide, is common to the *Mirror*
+and Bracton; it does not come from Bernard; it is not received by Fleta.[^92]
+
+[Margin: Was Britton used?]
+
+¶54 **[xxxvi]** That Britton as well as Bracton was used is possible, but cannot, so it seems to me,
+be proved. The most striking coincidence is the following. Britton has told a tale about one Robert
+Walerand, who was a prominent justice and a royal favourite in the last days of Henry III.[^93] As I
+understand Britton’s words, they mean that to Robert Walerand was due an ordinance which gave the
+king the wardship of the lands of all born fools. We find the same story in the *Mirror*.[^94]
+However, Walerand was a distinguished man, and the story has its point in the well-attested fact
+that his own heir was an idiot,[^95] so that his connexion with the ordinance would be easily
+remembered, and we need not be surprised if it is mentioned a few years after his death by two
+independent writers. The author of the *Mirror* will mix some true tales with his fables.
+
+[Margin: The *Mirror* and Bracton]
+
+¶55 It is difficult to say what English law-books he has or what he has not used, for he borrows
+nothing without distorting it. His procedure may be illustrated by what he writes about the crime of
+mayhem. He seems to have Bracton’s account of the law before him, but he adorns it by attributing
+certain dicta to three ancient judges whom he calls Turgis, Senwel, and Billing.[^96] Whether this
+is the same Billing that King Alfred hanged he does not tell us, and the question is unanswerable,
+for Billing is the creature of his brain. He is borrowing from Bracton, and concealing the enforced
+loan by romance.
+
+[Margin: Suppression of Bracton’s name]
+
+¶56 When once we have been persuaded that our author has been studying Bracton’s book, our estimate
+of his knowledge of law of any sort or kind, whether Roman, Canon, or English, will not be very
+high. ‘Action nest autre chose qe loiale demande de son droit’;[^97] this we say comes from the
+Institutes until we see that Bracton has already borrowed it.[^98] As to English law, it seems to me
+that when the *Mirror* makes any statement that is sober and verifiable and yet is a statement that
+goes beyond that **[xxxvii]** sort of knowledge which every layman may have of the law of his own
+time, the source of that statement is Bracton. That Bracton’s name should nowhere occur in the book
+(though Bracton’s hero, Martin of Pateshull, is mentioned[^99]), that is exactly what we might
+expect. The man who professed to have read records that never existed was the very man to conceal
+the name of the writer from whom he learnt almost all that he knew.
+
+[Margin: Wilful mis-statements of law]
+
+¶57 That he deliberately stated as law what he knew was not law, if by law we mean the settled
+doctrines of the king’s court, will be sufficiently obvious to anyone who knows anything of the plea
+rolls of the thirteenth century. If at the present day a man wrote a law-book and said in it, ‘Law
+forbids that murderers should be hanged; estates tail cannot be barred; bills of exchange are not
+negotiable instruments,’ he would be guilty of no extravagance for which a parallel might not be
+found in the *Mirror*. Let us take for example the following sentence: ‘The law also forbids that
+anyone should lease or take to farm land, or fee, or possession for any term of years beyond the
+term of forty years, and that any contracts should be made for a perpetual fee farm, or for any term
+at a higher rent than the fourth part of the annual value, and that any woman should be endowed of
+the advowson of a church.’[^100] One word is wanted to make this true; the word ‘not.’ Our author
+knows that as well as we know it. Let us take another example. ‘If rent, suit, or other service due
+to any lord from his fee be in arrear, the tenant is not to be distrained by his movable
+goods.’[^101] This statement was as false in Edward I.’s time, as obviously and notoriously false,
+as it would be if it were written nowadays. But the author has a feudal fad; instead of distress he
+wants to see proceedings taken by the lord in his seignorial court. A quantitative analysis of his
+work which would accurately distinguish all that is true from all that is false we can hardly make.
+We are naturally unwilling to contradict **[xxxviii]** flatly a man of a remote age who talks to us
+about the law of his own time, and so this man has been able to trade upon our diffidence and
+ignorance. But, when once we know his character, we shall begin to suspect that those passages in
+his book which successfully stand a comparison with plea rolls and honest treatises are the most
+deceptive, having been designed for the very purpose of inducing us to swallow the fables that lurk
+amongst them.
+
+[Margin: Absence of lawyerly interest]
+
+¶58 For this reason it is hard for us to estimate the extent of his legal knowledge. He is wilfully
+and of set purpose misplacing his ‘nots.’ But of a lawyerly interest in law we see very few signs.
+He does not love to argue, as Bracton loves to argue. He takes no delight in a nice case or a moot
+point. When we do get from him anything that by courtesy could be called a legal argument, it is
+fantastic or it is puerile,[^102] and this we say judging it, not by any standard of our own day,
+but by the standard set by Glanvill and Bracton, by Britton and Hengham.
+
+[Margin: The parliamentary motive]
+
+¶59 His political theory is simple. He is strongly opposed to an unfettered monarchy and to a king
+who is above the law. But his ideal of the body which is, or ought to be, a check upon the king, is
+quaint and impracticable. He first puts it before us in the guise of ancient history. We must go
+back to ‘the coming of the English.’ Further back than that we need not go. He is as ardent a
+Teutonist as was the late Mr. Freeman; more ardent, for of the Norman Conquest he says no word. Of
+British, of Scandinavian, of French elements in our history, he will know nothing. The very name of
+William he ignores. And yet how came he to be writing in French of English law? He can, indeed,
+allude to the times of King Arthur,[^103] but, at all events for political purposes, ‘the coming of
+the English’ gives us the requisite *tabula rasa*. God abated the pride of the Britons, and handed
+over the land to those ‘humble and simple’ Saxons who came from the parts of Almain. These Saxons
+had forty sovereigns, who in course **[xxxix]** of time chose a king to reign over them. Then the
+kingship became hereditary, and the forty princes became the king’s *comites* or counts. Each of
+them governed a county.[^104] A parliament of counts or earls meeting twice a year in London,[^105]
+which aids the king in governing the people and hears all causes in which the king is
+defendant,[^106] seems to be our author’s political ideal:[^107] a curiously oligarchic and
+aristocratic ideal. Even of the barons we read very little, while the prelates seem to have nothing
+to do with temporal affairs. Of the representation of shires and boroughs we have no syllable; no
+syllable of the right of the community of the land to take part in legislation or even in taxation.
+The ideal is a belated ideal even in the days of Edward I.; indeed, we may doubt whether at any time
+a council of forty earls ever stood in the political programme of any English party. But then we do
+not know that our author is serious. Is it not all a dream?
+
+[Margin: The equalitarian motive]
+
+¶60 He shows some curious leanings towards liberty and equality, an intense and a very unmercantile
+dislike of imprisonment, more especially imprisonment for debt;[^108] a tendency to argue that the
+lord owes just as much to his man as the man owes to his lord; a desire to give the bailiff just the
+same remedy against the master that the master has against the bailiff. He holds that the villains
+are being unjustly treated. For all this, however, he is neither demagogue nor socialist. The feudal
+arrangement of society is for him a sacred, primeval, unalterable arrangement. He does not denounce
+it as modern or alien. It was established here immediately after ‘the coming of the English.’
+Knights’ fees and wardship in chivalry and seignorial justice were among the first institutions of
+‘our holy predecessors.’ He is decidedly opposed to that free alienation of land for which Bracton
+argued warmly. Indeed, at many points he appears as a stricter feudist **[xl]** than Bracton was. He
+has exceedingly severe notions concerning fealty and homage; the tenant may easily forfeit the land,
+the lord may easily forfeit the seignory.
+
+[Margin: Absence of civic pretensions]
+
+¶61 With Andrew Horn, fishmonger and citizen, in our minds we naturally are on the outlook for any
+phrase which may exalt the City of London or magnify civic privileges or civic pretensions.
+Especially will this be so if we remember that Horn possessed and annotated a copy of what I have
+called Dr. Liebermann’s London law-book, a book whose compiler was ever tampering with his texts in
+order that he might advocate some claim dear to the hearts of London citizens. But, if I am not
+mistaken, there is only one matter about which the author of the *Mirror* speaks in the municipal
+key. That is the residence of aliens within the realm. He holds that a foreigner should not be
+suffered to dwell here for more than forty days without being put in frankpledge.[^109] A claim of
+this sort is a distinctively urban or municipal claim, and is urged in the London law-book at the
+expense of historic truth.[^110] On the other hand, we may find in the *Mirror* a passage which, if
+written by a London citizen, is either marvellously impartial or marvellously well devised for the
+purpose of throwing hunters off the trail. It is explained to us that the ancient liberties which
+are guaranteed to the City of London by the Great Charter are only such liberties as have been
+lawfully granted and confirmed by the kings and have not been forfeited by abuse. Also we are told
+that no distinction in this respect is to be drawn between London and other places.[^111] Not a word
+of Troy, but a confession that Londoners hold their franchises by royal grant and may forfeit them,
+and then a confession that the great city is at most *prima inter pares*. Our author does not like
+franchises, whether seignorial or municipal. Franchises are inequalities, and he is for equality.
+
+[Margin: No mercantile motive]
+
+¶62 Again, we can catch no specifically mercantile strain, no enhancement of the law merchant at the
+expense of the **[xli]** common law. On the contrary, our compiler has a marked hatred for King
+Edward’s ‘new’ mercantile statute.[^112] It allows imprisonment for debt. So doing, it infringes the
+law of nature and the law of God. It must be confessed that if this book comes from a London citizen
+and a wealthy fishmonger, he has allowed his own private theories and fancies to override the
+interested opinions and prejudices of the class to which he belongs, or else—for we must take
+nothing for granted—knows how to perplex his readers.
+
+[Margin: Treatment of the magnates]
+
+¶63 But we wrong the man if we wish to make him the representative of a class. He stands, for the
+sake of art or of mystery, outside all classes, and is not going to tell us whether he is hallowed
+or lay, gentle or simple, free or bond, from town or from country. If one of his ‘motives’ would
+suggest one inference about such matters, he will be careful to suggest another inference by another
+motive. His political scheme of a parliament of earls and his attacks on royal officers might induce
+us to call him a member of an oligarchic and feudal party. But he has assaulted the dearest
+interests of that party with an energy that a law officer of the Crown might envy. In the first half
+of Edward I.’s reign one of the most flagrant disputes between the king and any class of his
+subjects was that which related to the ‘franchises’ of the magnates. The royal doctrine was that
+franchises could not be claimed by prescription, while many of the prelates and barons could show no
+other title for those jurisdictional privileges which they exercised. In the end the king had to
+give way. In 1290 he conceded that a seisin continued from the reign of Richard I. might be pleaded
+in reply to a *quo waranto*. Now, about this warmly controverted matter, we may find in the *Mirror*
+a doctrine which an attorney-general could have subscribed. To the full it sanctions the extremest
+claims that had been put forward in the name of kingly prerogative. The man who attempts to
+prescribe for a **[xlii]** franchise does but aggravate his offence by asserting that he is an old
+offender.[^113] Shall we say, then, that our author is a royalist pamphleteer? Far from it. Let the
+nobles wait; their turn will come, for ‘it is an abuse that a tenant can without punishment enfeoff
+a third person in the fee of his lord to his lord’s prejudice.’[^114] This is a handsome concession
+to the great folk at a time when *Quia emptores* is imminent; and, though the franchises are
+attacked, the seignorial jurisdiction of the court baron which is exercised by the suitors as
+‘judges ordinary’ is warmly defended against the new-fangled writs which encroach upon its
+domain.[^115]
+
+[Margin: The author’s disinterestedness]
+
+¶64 Is not this man a little too disinterested? Have we not a little too much difficulty in
+assigning the class to which he belongs? Have we not here the disinterestedness of the smart young
+man who is amusing himself and laughing in his sleeve? Having told us how Nolling was indicted for a
+sacrifice to Mahomet, he may be allowed the licence of the artist. The man who about the year 1289
+says that there can be no prescription for franchises, and yet that the lord’s consent is necessary
+if a tenant wishes to make a feoffment, is giving his opinion on two burning questions. One he
+decides against the nobles, the other in their favour. In each case his opinion is that which the
+statute roll is going to reject. Such a man is a representative, not of the spirit of the age, but
+of a disinterested spirit, the spirit of contradiction.[^116]
+
+[Margin: Treatment of the villains]
+
+¶65 Of late years the passages in the *Mirror* which have attracted most attention are those which
+speak of villainage. The author warmly protests that according to law villains and serfs are not all
+one, that the villains are free men and are or ought to be protected in their holdings by the assize
+of novel disseisin.[^117] This no doubt is worthy of remark, **[xliii]** and it may fairly be used,
+as it has been used, by way of argument to prove that the legal theory of villainage which we find,
+not merely in the text-books, but in the records of the king’s court, ran counter to older doctrines
+which would have kept the *servi* and the *villani* apart from each other.[^118] At the same time we
+must observe that the author’s heresy about villainage is closely connected with other heresies
+which can hardly have any traditional basis. If it is an ‘abuse’ to deny the assize of novel
+disseisin to the tenant in villainage, it is also an ‘abuse’ to deny the same assize to the ejected
+tenant for term of years, and it is also an ‘abuse’ to hold that this assize does not protect the
+seisin of advowsons.[^119] The plea in favour of the villains loses some, though not all, of its
+force when we find it mixed up with these crotchets.
+
+[Margin: Reactionary motives]
+
+¶66 Our author would not be angry, he would be pleased, if we called him a ‘reactionary’ or a
+‘retrogressist.’ Like most of his contemporaries he believes rather in the good old time than in the
+good time coming, and it is his cue to restore to pristine purity those ‘usages’ of ‘our holy
+predecessors’ which have been ‘turned to abuse.’ But his list of abuses is a strange medley. As to a
+few of them we may say with some certainty that if King Edward’s justices and officers were guilty
+of the practices that are denounced, they were knowingly breaking the law. That in and about 1289
+there were in high place men who were quite capable of knowingly breaking the law we may learn but
+too easily from sources incomparably more trustworthy than the *Mirror*. But then these few ‘abuses’
+are mixed up with many other ‘abuses’ which really are the newer developments of the common law. The
+man who calls them ‘abuses’ wants (or makes believe that he wants) to see the stream of law flowing
+backwards. Of any really remote time, even of the twelfth century, he does not know enough to enable
+him to demand the revival of many archaisms. But Bracton’s book and living tradition teach him that
+**[xliv]** certain doctrines and practices are novelties. In a good many instances the ‘abuse’ would
+disappear if the law of 1200 or even of 1250 could be restored. Let us cite a few which seem to
+belong to this class.
+
+¶67 > 4. It is an abuse that force may be used in disseisins after the third day of peaceable
+> seisin.
+
+¶68 > 9. It is an abuse that there are so many forms of pleadable writs.
+
+¶69 > 13. It is an abuse that treason is not more commonly attainted by appeals.
+
+¶70 > 19. It is an abuse that justices drive a lawful man to put himself upon his country when he
+> offers to defend himself by his body.
+
+¶71 > 50. It is an abuse that men can alienate more than a quarter of their inheritances away from
+> their heirs.
+
+¶72 > 56. It is an abuse to make a man answer to the king’s suit when he is not indicted or
+> appealed.
+
+¶73 > 85. It is an abuse to outlaw a man for a default when the original cause of the proceedings
+> against him is not a felony.
+
+¶74 > 117. It is an abuse that rape is a mortal sin.
+
+¶75 > 124. It is an abuse that anyone should be bound to render an account of the profits of land
+> whereof he is guardian by lawful title.
+
+¶76 > 126. It is an abuse that there is no trial by battle in personal actions as there is in case
+> of felony.
+
+¶77 > 127. It is an abuse that proofs and purgations are not made by the miracle of God when no
+> other proof can be had.
+
+[Margin: Abuses new and old]
+
+¶78 Now in these and some other cases the rules or institutions that are struck at seem to be
+novelties, and if by an ‘abuse’ the author merely meant that they were novelties to which he
+objected, he was free to use that word. And of course it is still open to question in our own day
+whether some of these innovations were wisely made: whether, for example, a little more courage
+might not have avoided the multiplication of new writs; whether there was any need for the criminal
+information which is neither appeal nor indictment; whether outlawry should not have been confined
+**[xlv]** to cases of felony; and so forth. Our author’s voice is (we are happy to say it) the one
+and only English voice that we have heard pleading for a restoration of ‘the miracle of God.’ Still
+he is here pleading for the old against the new, and the so-called ‘abuse’ is more or less of a
+novelty; some yet living men may in their earliest childhood have seen an ordeal. If in these last
+years of the nineteenth century a man said, ‘It is an abuse that fines and recoveries are not
+permitted; it is an abuse that the *peine forte et dure* is not inflicted; it is an abuse that
+*choses in action* are assignable,’ we might call him a lunatic, but still should have to credit him
+with some knowledge of legal history. However, many of the Speculator’s ‘abuses’ are not even
+novelties. Let us take this for example:—‘It is an abuse to suppose that terms of years and
+presentments to churches cannot be recovered by the assize of novel disseisin.’[^120] Now, without
+daring to say that never in any single instance had a term of years or the presentment of a church
+been recovered by this assize (accidents will happen even in courts of justice), we can, now that we
+have in print many excerpts from the oldest plea rolls, say with some confidence that the doctrine
+that is here reprobated as an abuse is as old as the novel disseisin itself. But, further, the
+practice on which the lash of ‘reprehension’ falls is sometimes no novelty; it is an almost obsolete
+archaism that is lurking, if anywhere, in the local courts. Thus: ‘It is an abuse to allow voucher
+to warranty in larceny or in any other personal action.’[^121] If this voucher in the ‘action of
+theft’ is being allowed in Edward I.’s day, we have here no new-fangled rule, but one of the most
+ancient traits of primitive Germanic law. In truth, no serious attempt is being made to separate the
+old from the new, and to restore the law of a past time. This manufacturer of ‘abuses’ knew so
+little of any history that such an attempt, had he made it, would not have prospered in his hands.
+But he is not making it. He is enjoying himself.
+
+[Margin: Pedantry of the *Mirror*]
+
+¶79 **[xlvi]** When we have to deal with some anonymous and impersonal book we gladly catch at any
+sentence which seems to reveal by chance some little of the author’s life, and sometimes, perhaps,
+we rear too lofty an edifice of conjectural biography upon a very slight foundation. In the present
+case we are scarcely tempted to any such constructive feat. The indications are too many and too
+contradictory. And so we are not going to say that this book comes from one of the oppressed
+villains, or from one who has lain in prison for debt, or from one whose favourite crime was rape.
+But perhaps we shall say that it comes from one whose opinions, or professed opinions, are the sport
+of small philological or biblical pedantries; who would oblige a lord to find maintenance for every
+serf, since *servi* are derived *a servando*;[^122] who holds that imprisonment should never be
+inflicted except as a punishment for false imprisonment, because the Mosaic law demands strict
+retaliation;[^123] who prides himself on knowing that the crime that in English law is called rape
+(Lat. *rapum*) is not exactly the *raptus* of the Canon law.[^124] His book is an impersonal book,
+not because it is scientific, nor because he is modest, but because he is fantastic and
+irresponsible.
+
+[Margin: The attack on the judges]
+
+¶80 Howbeit, the strain that dominates the whole book is the dislike of the king’s officers and
+their ways. Corrupt are they and become abominable in their doings; there is none that doeth good,
+no not one. From the chancellor and the false judges downwards, they are all guilty of offences,
+which, to give them their plain names, are perjury, larceny, and murder. If King Alfred came back
+among us he would hang such folk by the score. The system of government is as bad as those who
+administer it. What our author seems to detest most is any rule that puts the king or any of his
+subordinates outside the ordinary course of common justice. Writs should run against the king
+himself. The punishments that have been denounced of late against official oppressions are
+**[xlvii]** inadequate; those who are guilty of them are simply perjurers and larceners, and should
+be treated as such. May we not guess that here, if anywhere, our author is really in earnest, and
+that a good deal of the rest of his book is but a cloud in which he wraps up his dangerous
+opinions—opinions, I mean, that may bring him into danger? The man who wants to revive the ordeal,
+the man who holds that the emperor’s consent is necessary if rape is to be made a capital crime, can
+always laugh at you if you take his words literally. May we not dream and tell our dreams?
+
+[Margin: The scandal of 1289]
+
+¶81 The dream that the king of old time could be sued in his own court is a dream that is becoming
+popular. It is becoming an article of faith among those who have complaints against the king for the
+time being. Here, more definitely than anywhere else, we can connect the *Mirror* with a political
+programme that many will accept.[^125] Again, if we suppose that the book was written about the year
+1289, the talk of ‘false judges,’ the hints that the chancery and the exchequer are full of
+perjurers and thieves, are not without point and truth. It was the time of the great scandal, the
+time of Solomon of Rochester and Thomas Weyland, the time of Adam of Stratton, the time when Edward
+appointed commissioners to try his judges, and even a Hengham hardly escaped with untarnished
+fame.[^126] Even here, however, our friend is not going to speak out in simple and straightforward
+words. He will imply and he will allude. He will not talk of Stratton and Weyland; he will talk of
+Billing and Watling. He will mix up real grievances with fables and falsehoods and views and
+visions. He will carp at Edward’s reforming statutes, **[xlviii]** urging now some pedantic trifle
+and now some flighty fancy. It is the oddest jumble. At one moment we seem to hear the voice of
+Bentham, when codification is demanded,[^127] and at the next moment we are back among inalienable
+fiefs. All is wrong; yes, all.
+
+[Margin: Summary]
+
+¶82 What, then, shall we say of this book? and what shall we call its author? Is he lawyer,
+antiquary, preacher, agitator, pedant, faddist, lunatic, romancer, liar? A little of all, perhaps,
+but the romancer seems to predominate. He would like that some of his tales should be believed. He
+hopes, as other romancers have hoped, to edify as well as to amuse his readers. But he is careful
+not to tell us when he is in earnest and when he is at play. So to do would not merely be an
+inartistic blunder: it might end in his being taken but too seriously. He is making an attack on
+powerful persons, on the king’s justices and officers. He is hinting that the royal court is a den
+of thieves. It is well for him that, if called to account for his words, he can say that he was but
+telling stories of Alfred and Arthur, and ask you whether you cannot see a joke. That is what makes
+his work so puzzling to us nowadays. We guess that he wanted his readers to believe some things that
+he said. We can hardly suppose him hoping that they would believe all. We feel sure that in
+Paradise, or wherever else he may be, he was pleasantly surprised when Coke repeated his fictions as
+gospel truth, and erudite men spoke of him in the same breath with Glanvill and Bracton. And yet we
+cannot say with any certainty when he intends to deceive, when to instruct, when to divert. That is
+just what he wished. He has puzzled us, and will puzzle us until we know much more than we know as
+yet of the times in which he lived. It is a variegated, tessellated book, this book of his:
+*Dichtung und Wahrheit*—or shall we adopt Ihering’s *Scherz und Ernst in der Jurisprudenz*? But why
+borrow from Germany? Perhaps (but even of this we **[xlix]** cannot be sure) we have his own
+description of his own work: it is Ivory and Horn.
+
+[Margin: A theory of the book]
+
+¶83 To elaborate a theory as to the origin of such a book would be hazardous; but we have seen how
+two lines of investigation seem to converge. In order to discover the date of its composition we ask
+what statutes are, and what are not, noticed in it, and we are thus led to the years between 1285
+and 1290. Then we see that its main and ever-recurring theme is a denunciation of ‘false judges,’
+and we call to mind the shameful events of 1289. The truth was bad enough; no doubt it was made far
+worse by suspicions and rumours. Wherever Englishmen met they were talking of ‘false judges’ and the
+punishment that awaited them. All confidence in the official oracles of the law had vanished. Any
+man’s word about the law might be believed if he spoke in the tones of a prophet or apostle. Was not
+there an opening here for a fanciful young man ambitious of literary fame? Was not this an occasion
+for a squib, a skit, a ‘topical’ medley, a ‘variety entertainment,’ blended of truth and falsehood,
+in which Bracton’s staid jurisprudence should be mingled with freaks and crotchets and myths and
+marvels, and decorated with queer tags of out-of-the-way learning picked up in the consistories?
+While the ‘false judges’ were being soundly lashed, and the gallows was being erected within their
+view, many other classes of men, especially those which were privileged, could be made to feel
+uncomfortable by attacks on their interests and their cherished beliefs. Then over the whole a
+solemn veil of religiosity could be thrown, and startled readers might be assured that all that was
+written in this book was sanctioned by holy writ and ‘the usages of our holy predecessors.’ This, no
+doubt, is guess-work. It is very possible that some reader more learned or more acute than the
+writer of these lines will discover some serious purpose, some practical scheme of reform, running
+through the *Mirror*; I have looked for it and have not found it.
+
+¶84 And what of Master Andrew, the Chamberlain? Did **[l]** {margin: Arguments for Horn’s
+authorship}
+
+¶85 he write this book? Let us sum up the evidence which points to him as its author. In the first
+place, we have those five verses. They are obscure enough; but one plausible interpretation of them
+is, that by contrasting Ivory and Horn they half reveal, while they half conceal, the author’s name.
+In the second place, we trace the only known copy of the book into Andrew’s possession, and have
+reason to believe that this copy was made for him and under his eye. Thirdly, we find in his
+possession another book, a law-book stuffed with fables, which may well have suggested the
+compilation of the yet more fabulous *Mirror*. Fourthly, we learn that he regarded these two books
+as forming part of a grand collection of materials which were to serve as a *Corpus Iuris
+Anglicani*. Lastly, we may attribute to Horn, as well as to the composer of the *Mirror*, a tendency
+to trifle with Canon law; also a tendency to speak of English law as Saxon, and to listen to what
+Germans tell of Germany, the old home of the Saxons.
+
+[Margin: Arguments against Horn’s authorship]
+
+¶86 On the other hand, we have some scruple in attributing this fantasia to the patient archivist of
+the Gildhall, who filled volume after volume with trusty transcripts of genuine documents, or to the
+chronicler who left behind him those creditable London Annals. The Statute of Westminster the
+Second, which in the *Mirror* becomes a target for cavil and reprobation, was for the civic
+Chamberlain *peroptimum statutum*. That some thirty or forty years after the book was written an
+honest antiquary should treat it as sound historical material would not surprise us. In the middle
+ages the clumsiest forgers deceived the gravest critics, and we have seen how Horn treasured and
+annotated a copy of another law-book which, though much less mythical than the *Mirror*, contained
+many a purposeful falsehood. Again, Horn did not die until 1328, while the *Mirror* looks as if it
+had been written about forty years earlier. But perhaps it is here that lies the solution of the
+difficulty. We may have before us the work of a young man who grew wiser as he grew older. In the
+*Mirror* he sowed his wild oats. He began, as clever youths often will, with the romance of law,
+**[li]** with a very ‘general jurisprudence,’ with history written *a priori*, with a full
+persuasion that he is wiser than the judges and that those who differ from him live in ‘mortal sin.’
+He lived, as perhaps even a clever youth sometimes will, to love the document and collect materials
+for the Selden Society. In that case, however, we shall have to add that to the end of his life he
+kept his early work by him, thought no great evil of it, and proposed to include it in his
+collection of legal treatises along with the prosaic Britton. But we are none of us severe enough
+judges of what we wrote while the ivory gate stood open.
+
+[Margin: The verdict]
+
+¶87 Were we sitting as a jury to try Horn for the publication of this book, we should have to give
+him the benefit of the doubt, though we could hardly say that he ‘left the court without a stain
+upon his character.’ However, we need be in no hurry to decide the question. A good deal about Horn
+has been discovered in recent years, and probably much more will be discovered. He was an important
+man in the City. A few more facts might turn the scale one way or another. For example, could we see
+him imprisoned, we might begin to believe that the *Mirror* was written in gaol. At present there is
+evidence against him, but it is by no means conclusive. We should almost certainly acquit him were
+it not for those verses; and on them we must not lay much stress, for we cannot be sure that they
+have come to us in their original shape, and it may be within our memories that in days not long
+gone by, when ‘verses’ were ‘compulsory,’ a promising dactyl such as *ĕbŏrĕ* seemed to certain
+schoolboys too providential to be meaningless.
+
+[Margin: Failure of the *Mirror*]
+
+¶88 Once more let it be repeated that, if this book was meant to be read and copied, it was a
+miserable failure. Our libraries teem with Glanvills and Bractons, with Brittons and Henghams, with
+*Fet a saver* and *Cadit assisa*. The copy of the *Mirror* that Horn gave to the Gildhall remained,
+so far as we know, a unique copy until it was unearthed by a generation which had forgotten the
+thirteenth century and was greedy of old tales. No doubt a **[lii]** well-read and circumspect
+historian may find valuable hints in this book; but the statements of law that are in it he will
+often construe by ‘the rule of contrary,’ and he will insert a ‘not’ whenever the author is more
+than usually positive. If ever we are tempted to accept any statement made in the *Mirror* and not
+elsewhere warranted, we shall do well to ask ourselves whether we believe that an Englishman called
+Nolling was indicted for a sacrifice to Mahomet, and to speculate as to what may happen if six
+centuries hence *The Comic Blackstone* is mistaken for the work of the great commentator.
+
+[Margin: Defects of the manuscript]
+
+¶89 If the book was composed so early as 1290 or thereabouts, the existing MS. cannot be the
+original. But I do not think that in any case it can be the first MS. that was written. It is full
+of mistakes. Some of these look to me like the mistakes of a clerk who is writing from dictation:
+they are mistakes committed by the ear; but others seem to be mistakes of the eye.[^128] If we
+suppose Horn to be its author, we may perhaps think of him as getting this MS. made near the end of
+his life from an older and, it may have been, a very rough copy.
+
+[Margin: This edition]
+
+¶90 Mr. Whittaker’s endeavour has been to put before the Society an exact transcript of this MS.,
+the letters that in the MS. are *in compendio* being here represented by italic letters; but the
+capricious punctuation of the MS. has not been preserved. In one respect he has departed from the
+original. The original is divided into four books. The printed text of 1642 is divided into five
+chapters, the third book of the MS. having been divided into two chapters in the printed text. As a
+good many of our law-books contain references to the *Mirror*, it has seemed well that we should at
+this point preserve the arrangement made in 1642. Our third and fourth books, therefore, represent
+the third book of the MS.; our fifth book is its fourth.
+
+[Margin: Corruption of the text]
+
+¶91 **[liii]** The text is so corrupt that a good editor of the *Mirror* ought to have that perfect
+and scientific knowledge of medieval French which would enable him to suggest numerous emendations.
+In particular he ought to know what medieval French would sound like when spoken by a medieval
+Englishman and listened to by a sleepy clerk. Any such knowledge we cannot pretend to have, but Mr.
+Whittaker may, I think, claim that his text is at all events far better than that which has hitherto
+been current. The editor of 1642 made many blunders and allowed himself a marvellous licence. One
+specimen may be enough:—
+
+¶92 > MS. p*ar* quoi q*e* ne fet mie a crere mesdisaunz ne a la veine voiz del poeple.
+
+¶93 > 1642. per quoy que ne fit my tryer misdemeanors ne al a vicine del people.[^129]
+
+¶94 Perhaps the oddest mistake is one which speaks of the crimes ‘de heresie et de Romery.’ Well,
+‘Romery’ might be an offence and a sort of heresy in 1642, but hardly in the days of Andrew Horn or
+King Alfred. The MS. has *reneire*—that is, renegation. It is not very seemly, however, for us to be
+pointing out errors when we are but too conscious that we have not done all that philological skill
+and legal learning might have done for the restoration of our text. In translating it an attempt has
+been made to make the translation of bad passages serve as a comment upon them: in other words,
+conjectural amendments are thrown into the translation instead of being thrown into footnotes. A few
+passages we have been compelled to leave untranslated.
+
+[Margin: Last words]
+
+¶95 We owe our best thanks to the Master and Fellows of Corpus Christi College for allowing us to
+transcribe the MS., and to two successive librarians of the College, namely, the late Mr. S. S.
+Lewis and the Rev. J. R. Harmer (now Bishop of Adelaide), for many courtesies; our debts to Dr.
+Verrall of Cambridge, and Dr. Liebermann of Berlin, we have already acknowledged. Mr. H. S. Milman
+has **[liv]** been kind enough to allow us to see some valuable notes on the authorship of the
+*Mirror* that he wrote a few years ago. We could wish that the book had fallen into the hands of an
+editor who would have solved all its riddles.
+
+¶96 F. W. M.
+April 18, 1895
+
+* * *
+
+¶97 POSTSCRIPT.—Whether our author intended his book to be a Mirror of Justices or a Mirror for
+Justices is not very certain. Near the beginning we find ‘Mireur a Justices’ (p. 3), while in the
+*Explicit* we find ‘Mireour des Justices.’ The Latin *Incipit* gives us ‘Speculum Iusticiariorum.’
+
+¶98 It has been pointed out to me that there may be in those mysterious verses a pun that I had not
+detected. We have the words *apprenticiis ad barros* immediately followed by the word *ebore*. I do
+not think that the word *barros* (which, though rubbed, is fairly legible) need surprise us, for a
+masculine *barrus* seems to have been in use as well as the more common *barra*. Again, the plural
+of the word seems to have been sometimes used to describe what we should call the *bar* of a court.
+Besides, the versifier may be speaking of the apprentices at the *bars* of the various courts. But,
+if an undesigned, it is a curious coincidence that he has brought into close contact with ivory
+(*ebur*) a word (*barros*) which may mean elephants. This word (*barrus*) occurs in Horace, *Epod.*
+12. 1, and, though a very rare word, seems to have made its way into medieval glossaries. If we
+suppose that there is a pun, then, as our Secretary, Mr. B. F. Lock, suggests to me, the apprentices
+to the bars are also apprentices to the elephants and receive a gift ‘graced with tusks’ (*ebore
+gratum*). This book, we may say, conveys to the apprentices a present grateful as tusks to young
+elephants (for it will enable them to fight), while it provides solid food for older lawyers. He
+also suggests that *gratum* may be a mistake for *gratius*. This, if we assume that *iuridicis* was
+pronounced with an initial **[lv]** vowel sound, might ‘scan,’ while it would make grammar and sense
+without the pun, and yet would not interfere with the pun, if pun there be: ‘a gift to the law
+students more precious than ivory (to elephants).’ Either of these suggestions might enable us to
+say that the first four lines can dispense with the fifth, and that the juxtaposition of ivory and
+Horn is accidental. Whether *barrus* (elephant) was a word with which our author was likely to be
+acquainted is a question that I must leave to others. The supposition that the copyist of the
+manuscript wrote *ebore* when he ought to have written something else will not be ignored by those
+who know him.
+
+¶99 Errata
+
+¶100 P. 48, line 10: *le denger* should be *ledenger*, meaning to abuse, to insult. See the next
+correction.
+
+¶101 P. 107. This passage about Leuthfred’s statute appears again on p. 152, in a correcter form.
+Instead of *des suz estuz et mis* we should read *desvestuz et nus*. Translate as follows: ‘who
+ordained that one might defend [= deny] opprobrious words [= charges of having used opprobrious
+words] and naked and devested contracts by one’s law [= by compurgation].’ The word *ledenge* means
+insulting, opprobrious. See Ducange, *Gloss. franç.* s. v. *ledangier*, *ledenge*; La Curne de
+Sainte-Palaye, s. e. v.; Diez, s. v. *laido*. It is connected with Mod. Fr. *laid*: Littré, s. v.
+*laid*.
+
+[^1]: Plowden, *Commentaries*, 8.
+
+[^2]: Coke, Preface to 9 Rep.
+
+[^3]: Third Institute, 5.
+
+[^4]: Coke, Preface to 10 Rep.
+
+[^5]: Reeves, *Hist. Eng. Law* (ed. 1787), vol. ii. pp. 358–9, speaks cautiously and judiciously.
+
+[^6]: Palgrave, *English Commonwealth*, vol. ii. p. cxiv.
+
+[^7]: *Dict. Nat. Biography*.
+
+[^8]: Translator’s preface. Houard, vol. iv. p. 469, says: ‘Mais de quelque manière qu’on envisage
+  le travail pénible que la corruption du Texte a exigé, il n’y aura surement pas un Lecteur qui ne
+  convienne que, sans ce travail, le Texte n’a pu être jusqu’ici entendu des Anglois, et qu’il
+  n’auroit pas été possible en France d’en tirer le moindre secours.’
+
+[^9]: Riley, *Memorials*, 3; *Liber de Antiquis Legibus*, 148, 154, 225; *Liber Custumarum*, i. 239,
+  240, 291, 295.
+
+[^10]: Riley, *Memorials of London*, 371, 431.
+
+[^11]: Stubbs, *Chronicles of Edward I. and Edward II.* vol. i. p. xxiii.
+
+[^12]: Sharpe, *Calendar of Hustings Wills*, i. 344–5.
+
+[^13]: *Liber Custumarum*, i. 120; *Liber Albus*, i. 467.
+
+[^14]: Riley, *Memorials*, 116.
+
+[^15]: Sharpe, *Calendar*, i. 344.
+
+[^16]: *Liber Custumarum*, pp. lxxxiv, c.
+
+[^17]: *Liber Custumarum*, i. 285–432.
+
+[^18]: *Ibid.* i. 394–409.
+
+[^19]: *Chronicles of Edward I. and Edward II.*
+
+[^20]: Sharpe, *Calendar of Hustings Wills*, i. 344. Mr. Riley’s theory (*Liber Custumarum*, i. pp.
+  i–xxiv) was that No. 2 and No. 6 are represented by the *Liber Horn* of the Gildhall; that No. 1
+  is divided between the *Liber Custumarum* of the Gildhall and the Cottonian Claudius D. II. Dr.
+  Stubbs (*Chronicles of Edward I. and Edward II.* p. xxiii) thinks that ‘this identification is
+  very much matter of speculation.’ However, that the Cottonian volume is made up of sheets that
+  came from the Gildhall is, I suppose, indubitable. Then Dr. Stubbs has conjectured that No. 5 was
+  Henry of Huntingdon’s chronicle with a continuation represented to us by the now acephalous
+  *Annales Londonienses*.
+
+[^21]: Liebermann, *Ueber die Leges Anglorum*, Halle, 1894. We have to thank Dr. Liebermann for
+  drawing our attention to this manuscript by kind and learned letters.
+
+[^22]: C. C. C. 70, p. 190: ‘Non erit plus nunc, quia satis habes in ij. libris subsequentibus,
+  videlicet, libro vocato Speculum Iusticiariorum et altero libro vocato Brethun. Sed non sunt libri
+  sigillati per Regem. Attamen taliter placitabantur [brevia] temporibus Regum Edwardi filii Regis
+  Henrici III. et Edwardi filii Regis Edwardi.’
+
+[^23]: C. C. C. 70, p. 191: ‘Ista statuta quorum prohemia hic intitulantur in libro isto non
+  scribentur nec registerio, quia alibi habeo, et quia intendo ex libro isto et aliis imposterum,
+  deo dante, magnum codicem componere, quia utile duxi posteris presencia temporum nostrorum
+  exprimere.’
+
+[^24]: It is c. 3, X. 5. 35. The blunder is not one that is easily corrected, for if we suppose that
+  *Innocentius* is a mere clerical error for *Honorius*, the reference to John’s reign and 1205 will
+  go wrong. The true date of the decree of Honorius seems to be 1222. One would have expected a
+  citation of the decisive decree of the Lateran Council of 1215, and the mention of Innocent and of
+  1205 may be due to some faulty recollection of that Council’s doings.
+
+[^25]: The reference seems to be to Compilatio Prima, 5, 30 (Friedberg, *Quinque Compilationes*, p.
+  62). The passages which are cited appear in the Gregorian collection as c. 1, X. 5. 34, and c. 2,
+  X. 5. 38; but in the Gregorian collection all reference to the ordeal has been carefully expunged
+  from them. As to the action of the Councils of Tribur and Mainz, see Lea, *Superstition and Force*
+  (4th ed.), p. 291.
+
+[^26]: End of first line.
+
+[^27]: End of second line.
+
+[^28]: The word *iuridicis* has been deliberately erased, apparently in recent times. It is supplied
+  from a copy of the verses which has been written at the bottom of the page by a modern hand.
+
+[^29]: *Villainage in England*, p. 416.
+
+[^30]: Lest Dr. Verrall should be charged with conjectures of which he is not guilty, I must not
+  omit to say that the question about which he kindly gave me his opinion was merely the question
+  whether a meaning could be found for these verses, more especially for the mysterious *ebore*. He
+  has not said that Horn wrote the *Mirror* or professed to have written it. Several distinct
+  theories are possible: (1) Horn wrote the *Mirror* and all five verses. (2) Horn did not write the
+  *Mirror*; the first four verses come from its author; the fifth is but Horn’s claim to be the
+  owner of a certain MS. (3) Horn did not write the *Mirror*, but he wrote all the five verses.
+
+[^31]: Below, p. 141.
+
+[^32]: Stat. West. II. c. 34.
+
+[^33]: Below, p. 28, and Abuse 117 (p. 172); also p. 195.
+
+[^34]: Below, p. 81.
+
+[^35]: The editor of 1642 further argues that the book must have been written before 17 Edw. II. His
+  argument, though it seems to me to come to a conclusion that is true, rests upon several
+  propositions that I believe to be untrue: namely, (1) that the document known as *Praerogativa
+  Regis* is a statute; (2) that its date is 17 Edw. II.; (3) that the author of the *Mirror* is
+  incapable of representing as an ‘abuse’ what is the existing law of the land. As to the first two
+  of these premises, see *Engl. Hist. Rev.* vi. 367. The third is contradicted by almost every page
+  of our book.
+
+[^36]: Below, pp. 27, 48. This, however, does not appear among the statutes criticised in the last
+  book.
+
+[^37]: He gives his last section to ‘the new statute about debts.’ This may be the Statute of Acton
+  Burnel (1283), but, since he mentions it after Stat. West. II. and *Circumspecte Agatis*, it is
+  more probably the supplementary *Statutum Mercatorum* of 1285.
+
+[^38]: Abuse 151 (p. 175) and p. 181 (c. 32).
+
+[^39]: Below, pp. 150, 156 (Abuse 8).
+
+[^40]: Below, p. 27, Statute of Winchester; p. 28, Statute of Westminster II.; p. 48, Statute of
+  Winchester; p. 52, Statute of Westminster I.; p. 66, Statute of Westminster II.; p. 138, an
+  ordinance of Henry III.; p. 141, Statute of Westminster II.
+
+[^41]: See below, p. 3.
+
+[^42]: He appears on p. 81 as protecting the villains and doing vengeance on those who persecute
+  them.
+
+[^43]: Below, pp. 107, 152. Can it be that the mysterious Leuthfred was a kinsman of Pope
+  Eleutherius for whom Dr. Liebermann’s Londoner forged a famous letter?
+
+[^44]: Below, p. 166.
+
+[^45]: Below, p. 168.
+
+[^46]: Below, p. 14, security for prosecution; p. 14, curtesy; p. 50, appeal of homicide; p. 59,
+  imprisonment; p. 64, mainprise; p. 64, suit of witnesses; p. 126, mesne process; p. 136, false
+  appeals; p. 136, mainprise; p. 140, year, day and waste; p. 141, pleading.
+
+[^47]: Below, p. 32, tournaments.
+
+[^48]: Below, p. 132, petty larceny.
+
+[^49]: Below, pp. 35–6, appeals by approvers.
+
+[^50]: Below, p. 34, sanctuary. This ascription to Henry the Third (the Second?) of a law made at
+  Clarendon touching sanctuary seems to be occasioned by a passage in Bracton, f. 136, which our
+  author misunderstood. See also p. 52.
+
+[^51]: Below, p. 31, deodands; p. 65, novel disseisin; p. 72, replevin; p. 141, pleading exceptions.
+
+[^52]: Bracton, ff. 2, 106.
+
+[^53]: See below, pp. 2, 3.
+
+[^54]: Below, pp. 77, 109.
+
+[^55]: Below, pp. 49, 143. Therefore it is that (p. 184) ‘imprisonment should only be adjudged where
+  there has been wrongful imprisonment.’
+
+[^56]: Below, p. 49. Even in his application of these adjectives to actions he seems to depart
+  widely from the traditional English use of words. He would make all turn on mesne process, but of
+  mesne process he has theories that are all his own.
+
+[^57]: Below, pp. 25–28.
+
+[^58]: Below, pp. 16–19.
+
+[^59]: The passage about sanctuary, p. 34, seems to fall short of the demands of the clergy. See
+  also Abuse 22 (p. 157).
+
+[^60]: Below, pp. 92–3.
+
+[^61]: Below, pp. 176, 185.
+
+[^62]: Below, p. 14, and Abuse 109 (p. 171).
+
+[^63]: Below, p. 199. See also Abuse 110 (p. 171): clerks who have abandoned the world ought not to
+  hold lay fee. The word *clerks* seems to show that this is aimed, not at the monks, but at the
+  secular clergy. If so, this is Puritanism. See also p. 183: ‘A clerk has no more right to sin with
+  impunity than has a layman.’ A staunch upholder of ecclesiastical privileges would have said that
+  this last sentence hovered between truism and heresy.
+
+[^64]: Below, p. 110, and Abuse 127.
+
+[^65]: See *e.g.* p. 49, where an appellor desires to drive the appellee to salvation, and p. 59,
+  where the king is bound by his office to chasten sinners to salvation, and p. 155, where
+  parliaments are to be held twice a year for the salvation of the souls of sinners.
+
+[^66]: See below, p. 16.
+
+[^67]: See below, p. 23.
+
+[^68]: See below, p. 78.
+
+[^69]: See below, p. 21.
+
+[^70]: Schulte, *Geschichte des canonischen Rechts*, ii. 149.
+
+[^71]: See above, p. xviii.
+
+[^72]: Below, p. 6.
+
+[^73]: Below, p. 46.
+
+[^74]: The date of this book is not very certain. Schröder, *Deutsche Rechtsgeschichte*, p. 622,
+  places it between 1215 and 1235.
+
+[^75]: Compare the prologue *Dieu tout pussant* of the *Mirror* with the prologue *Got die dar is
+  begin unde ende aller dinge* of the *Spiegel*. The prologue done, the Englishman describes the
+  division of England among forty Saxon counts; the German sets forth the titles of the Saxon
+  nobles, though this account of them does not, it is said, belong to the first edition of his work.
+  In suggesting that the author of the *Mirror* may have glanced at the *Spiegel*, we are not of
+  necessity attributing to him a knowledge of the German tongue, for we are told that Eike wrote his
+  work in Latin before he produced the German version that has come down to us.
+
+[^76]: Below, pp. 5, 123.
+
+[^77]: Below, pp. 43–4.
+
+[^78]: Below, p. 16.
+
+[^79]: Below, p. 23.
+
+[^80]: Below, p. 15.
+
+[^81]: Below, pp. 59, 60.
+
+[^82]: Below, p. 60.
+
+[^83]: Below, p. 133.
+
+[^84]: Below, p. 122.
+
+[^85]: Below, p. 150.
+
+[^86]: The talk about homicide committed by negligent physicians (below, p. 137) is not due to
+  Bracton, and some phrases in it remind us of Instit. 4. 3. §§ 6. 7.
+
+[^87]: Below, p. 5.
+
+[^88]: Below, p. 123.
+
+[^89]: Bracton, f. 5 b, 107.
+
+[^90]: Below, p. 195.
+
+[^91]: See Rishanger, *Chronica et Annales* (Rolls Ser.), p. 255: ‘quia hic censetur Imperator.’
+
+[^92]: In a forthcoming book Bracton’s text will be compared with Bernard’s.
+
+[^93]: Britton, i. 243.
+
+[^94]: Below, p. 138.
+
+[^95]: *Engl. Hist. Rev.* vi. 369.
+
+[^96]: Below, p. 24. Compare Bracton, f. 145.
+
+[^97]: Below, p. 43.
+
+[^98]: Bracton, f. 98 b.
+
+[^99]: Below, p. 147.
+
+[^100]: Below, p. 75; see also p. 164.
+
+[^101]: Below, p. 129; see also p. 175.
+
+[^102]: See *e.g.* p. 162 (Abuse 73). See also the marvellous mistake about *realiter* on p. 190.
+
+[^103]: Below, p. 3.
+
+[^104]: Below, pp. 6–8.
+
+[^105]: Below, pp. 8, 155.
+
+[^106]: Below, p. 7.
+
+[^107]: Below, p. 36. King John legislates with the assent of the earls.
+
+[^108]: Below, p. 164 (Abuse 81); p. 179 (c. 29); p. 184: ‘imprisonment should only be adjudged in
+  case of wrongful imprisonment.’
+
+[^109]: Liebermann, *Leges Anglorum*, p. 13.
+
+[^110]: Below, p. 156 (Abuse 6); p. 180 (c. 30).
+
+[^111]: Below, p. 177.
+
+[^112]: Below, p. 164 (Abuse 81); p. 179 (c. 29); p. 199.
+
+[^113]: Below, pp. 113, 147.
+
+[^114]: Abuse 151 (p. 175); p. 181 (c. 32).
+
+[^115]: Below, p. 179 (c. 24); p. 182; p. 191 (c. 7).
+
+[^116]: The Statute *Quia Emptores* and the Statute of *Quo Waranto* both come from the year 1290,
+  and from what seems to have been considered one and the same parliament. See Statutes, i. 106–7.
+
+[^117]: Below, pp. 79, 81, 162, 165, 177, 194.
+
+[^118]: Vinogradoff, *Villainage in England*, pp. 415–421.
+
+[^119]: Below, pp. 67, 68, 162, 164, 194.
+
+[^120]: Abuse 76 (p. 164).
+
+[^121]: Abuse 106 (p. 166).
+
+[^122]: Below, p. 78; Abuse 89 (p. 165).
+
+[^123]: Below, p. 184.
+
+[^124]: Below, pp. 28–29.
+
+[^125]: Pollock and Maitland, *Hist. Engl. Law*, i. 500.
+
+[^126]: The Records relating to this scandal deserve to be printed. It is mentioned by many
+  chroniclers. See *French Chronicle of London* (Camd. Soc.), p. 22; *Continuator of Florence of
+  Worcester* (Eng. Hist. Soc.), ii. 240; *Rishanger* (Rolls Ser.), 118; *Ann. Waverley*, 408; *Ann.
+  Dunstable*, 355; *Thomas Wykes*, 319; *Ann. Worcester*, 499; *Barth. Cotton*, p. 171; *Nic.
+  Trivet* (Eng. Hist. Soc.), 316. See also *Parliamentary Writs* (ed. Palgrave), vol. i. Chron.
+  Abstr. 14; Stubbs, *Const. Hist.* ii. 120.
+
+[^127]: Abuse 3 (p. 156): ‘It is an abuse that the laws and usages of the realm, with the reasons
+  for them (*lur enchesons*), are not put in writing, so that they might be known to all.’
+
+[^128]: In particular he has a curious trick of writing *r* instead of *i* at the beginning of a
+  word. On many occasions he has written *requis* instead of *ieques* (mod. Fr. *jusque*). When, as
+  frequently happens, *ces* is put for *ses*, this looks like a mistake of the ear; but we often
+  find *ces* for *ceo*, and this is a mistake of the eye.
+
+[^129]: Ed. 1642, p. 141; below, p. 59.

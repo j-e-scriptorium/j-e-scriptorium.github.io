@@ -201,6 +201,41 @@ Cite blocks as [1.4 ¶12] for Various Asides, [hebdomad/part-iii ¶7] for the ot
       1510 | coke-reports-verse/06-subject-table.txt
 [coke-reports-verse/end-matter] | End Matter | — | 83 | coke-reports-verse/07-end-matter.txt
 
+## The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026), attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W. Maitland, preface by Tom G. Turner
+16 files, 151337 words
+
+[mirror-of-justices/preface] | Preface | Tom G. Turner | 1153 | mirror-of-justices/01-preface.txt
+[mirror-of-justices/note] | Note on This Edition | attributed to Andrew Horne, trans. W. J.
+      Whittaker | 325 | mirror-of-justices/02-note.txt
+[mirror-of-justices/introduction] | Introduction | F. W. Maitland | 18083 |
+      mirror-of-justices/03-introduction.txt
+[mirror-of-justices/prologue-english] | The Mirror of Justices (English) | attributed to Andrew
+      Horne, trans. W. J. Whittaker | 922 | mirror-of-justices/04-prologue-english.txt
+[mirror-of-justices/prologue-law-french] | The Mirror of Justices (Law French) | attributed to
+      Andrew Horne, trans. W. J. Whittaker | 699 | mirror-of-justices/05-prologue-law-french.txt
+[mirror-of-justices/book-1-english] | Book I. Of Sins Against the Holy Peace (English) | attributed
+      to Andrew Horne, trans. W. J. Whittaker | 13312 | mirror-of-justices/06-book-1-english.txt
+[mirror-of-justices/book-1-law-french] | Book I. Of Sins Against the Holy Peace (Law French) |
+      attributed to Andrew Horne, trans. W. J. Whittaker | 12210 |
+      mirror-of-justices/07-book-1-law-french.txt
+[mirror-of-justices/book-2-english] | Book II. Of Actions (English) | attributed to Andrew Horne,
+      trans. W. J. Whittaker | 17074 | mirror-of-justices/08-book-2-english.txt
+[mirror-of-justices/book-2-law-french] | Book II. Of Actions (Law French) | attributed to Andrew
+      Horne, trans. W. J. Whittaker | 14966 | mirror-of-justices/09-book-2-law-french.txt
+[mirror-of-justices/book-3-english] | Book III. Of Exceptions (English) | attributed to Andrew
+      Horne, trans. W. J. Whittaker | 10565 | mirror-of-justices/10-book-3-english.txt
+[mirror-of-justices/book-3-law-french] | Book III. Of Exceptions (Law French) | attributed to Andrew
+      Horne, trans. W. J. Whittaker | 9460 | mirror-of-justices/11-book-3-law-french.txt
+[mirror-of-justices/book-4-english] | Book IV. Of Judgment (English) | attributed to Andrew Horne,
+      trans. W. J. Whittaker | 11776 | mirror-of-justices/12-book-4-english.txt
+[mirror-of-justices/book-4-law-french] | Book IV. Of Judgment (Law French) | attributed to Andrew
+      Horne, trans. W. J. Whittaker | 10433 | mirror-of-justices/13-book-4-law-french.txt
+[mirror-of-justices/book-5-english] | Book V. Of Abuses (English) | attributed to Andrew Horne,
+      trans. W. J. Whittaker | 16623 | mirror-of-justices/14-book-5-english.txt
+[mirror-of-justices/book-5-law-french] | Book V. Of Abuses (Law French) | attributed to Andrew
+      Horne, trans. W. J. Whittaker | 13608 | mirror-of-justices/15-book-5-law-french.txt
+[mirror-of-justices/end-matter] | End Matter | — | 128 | mirror-of-justices/16-end-matter.txt
+
 ## About the press
 
 [about] | About the St. Isidore University Press | — | 150 | about.txt

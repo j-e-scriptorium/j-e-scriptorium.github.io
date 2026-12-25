@@ -1,0 +1,1262 @@
+# [mirror-of-justices/book-2-english] Book II. Of Actions (English)
+From: The Mirror of Justices (c. 1300; Selden Society ed. 1895; parallel-text edition 2026),
+  attributed to Andrew Horne, transcribed and translated by W. J. Whittaker, introduction by F. W.
+  Maitland, preface by Tom G. Turner
+URL: https://j-e-scriptorium.github.io/mirror-of-justices.html#book-2
+Parallel text: ¶n of the English file translates ¶n of the Law French file.
+
+¶1 **[42]** BOOK II. OF ACTIONS.
+
+¶2 *The Chapters of the Second Book.*
+
+¶3     1. Of Actions.
+    2. Of Judges.
+    3. Of Plaintiffs.
+    4. Of Guerdons.
+    5. Of Pleaders.
+    6. Of Attachments.
+    7. Of those who have an action by way of Appeal.
+    8. Of the process of Exigent.
+    9. Of Gaols and Gaolers.
+    10. Of those who are Plevisable.
+    11. Of the appeal of Laesa Majestas.
+    12. Of the appeal of Falsification.
+    13. Of appeals of Treason.
+    14. The appeal of Arson.
+    15. Of the appeal of Homicide.
+    16. The appeals of Robbery and Larceny.
+    17. Of the appeal of Hamsoken.
+    18. Of the appeal of Imprisonment.
+    19. The appeal of Mayhem.
+    20. The appeal of Wounding.
+    21. Appeal of Rape.
+    22. Of criminal sins at the suit of the King.
+    23. Of venial sins at the suit of the King.
+    24. Of venial trespasses at the suit of private persons.
+    25. Of the assize of Novel Disseisin and Redisseisin.
+    26. Of Naam refused.
+    27. Of Contract.
+    28. Of Naifty.
+    29. Of Summonses.
+    30. Of Essoins.
+    31. Of Attorneys.
+
+¶4 **[43]** BOOK II.
+
+¶5 OF ACTIONS.
+
+¶6 *Ch. I. Of Actions.*
+
+¶7 When we say that the kings and the lay princes have guidance and correction of sinners in aid of
+the prelates, and that so far they are God’s vicars on earth, and for this purpose have jurisdiction
+to absolve sinners by penance, and especially those sinners who are in subjection to them; yet the
+kings neither can nor ought to take cognizance of the sins of others that are not notorious without
+actions brought by accusers, as well appears by the example God gave when he constituted himself
+judge in consistory, and called for the accuser of the woman who had sinned. And inasmuch as no man
+came forward against the sinner, and to give us a perpetual example that there can be no lawful
+judgment without three persons—judge, plaintiff, defendant —God told her to go without day, since it
+does not pertain to a judge to act as both judge and party. We must therefore study actions, who are
+and can be judges, who plaintiffs, and who defendants. An action is no other thing than a lawful
+claim of one’s right. There are three kinds of actions, personal, real, and mixed, and they commence
+by writs and plaints in manner following.
+
+¶8 **[44]** *Ch. II. Of Judges.*
+
+¶9 Judges are those who have jurisdiction. All save those forbidden by law can be judges. The law
+forbids women to act as judges, and hence it is that women are exempt from doing suit to the
+inferior courts. Again, serfs cannot be judges, for the status of serf and judge are repugnant, nor
+can those attainted for false judgment, infamous persons, those under the age of twenty-one, open
+lepers, idiots, attorneys, lunatics, deaf mutes, the parties to the plea, those excommunicated by a
+bishop, nor criminal persons. For God himself when on earth held a consistory wherein a woman who
+was a sinner was to be adjudged to death, and he wrote on the ground and said to the suitors whose
+duty it was to judge her, ‘He of you who is without sin, let him give his judgment,’ thus setting an
+example to judges who every day take upon themselves to judge folk, and teaching them that none
+should take upon himself so high an office as to sit in God’s seat to judge sinners when he himself
+is tainted with sin. Those who are not of the Christian faith cannot be judges, nor those who are
+not in allegiance to the king; and those who hold no commission from him cannot be justices, or have
+jurisdiction for the king, nor he whose power has been withdrawn, nor anyone after judgment given or
+after his own wrongdoing in the same cause, as is shown in the writ of right, ‘*Et nisi feceris
+vicecomes faciat*;’ nor anyone after the death or removal of his warrantor if the cause has not
+already been begun, nor anyone whose authority is faulty, nor anyone without his colleague unless
+his commission authorises this. A judge commissary has only the power to judge according to the
+articles and within the terms of his commission and of the original writ, just as the judex
+arbitrarius has no authority to go outside the articles of the submission to arbitration.
+
+¶10 **[45]** *Ch. III. Of Plaintiffs.*
+
+¶11 Who may be plaintiffs. Plaintiffs are those who seek their own right or another’s by plaints.
+All save those forbidden by law can bring accusations and plaints. The following cannot accuse:
+lepers, idiots without guardians, children under age without guardians, criminals, outlaws, exiles,
+banished men, women who are waived, serfs without their owners, married women without their
+husbands, men of religion without their guardians, excommunicated persons, deaf mutes without their
+guardians, judges in causes in which they are judges, those who are not in allegiance to the king
+after that they have been in the realm more than forty days, save approvers, who are allowed to
+criminally accuse folk of their own condition in favour of the peace.
+
+¶12 How lawful men should make plaint. They should in love admonish the sinners, *i.e.* their
+trespassers, to make amends to them, and if they will not, and the cause be criminal, then we must
+make this distinction:—If anyone seek vengeance then shall he commence his action by an appeal of
+felony, and if he seek compensation for damage then shall he commence his action by a writ
+containing the king’s name, the names of the parties, the judge, the county, and the plaint or
+demand, if the damages or sum claimed exceed forty shillings; if they do not, a plaint without writ
+suffices. And because all sins cannot be absolved by personal actions brought by plaintiffs, and
+thus the kings cannot feel themselves fully discharged by suits brought by others, they were wont to
+journey through the counties every seven years, to inquire concerning sins and trespasses of
+sinners, of wrongs done against them and their crown, and to the commonalty of the people, and of
+wrongs, errors, and negligences done by their ministers, of all false judgments, punishments
+pardoned or wrongfully or outrageously adjudged, of outlaws returned and their receivers, of the
+values of counties, honours, hundreds, towns, manors, of immoveables belonging to the king and the
+crown, of lands **[46]** belonging to idiots, of the alienation of fees, of offences against the
+common inhibitions of the king, of privileges and franchises prejudicial to the king, of paths,
+bridges, and roads broken, and all other necessary articles. And they were wont to do right to all
+men by themselves or by their chief justices, but now the kings do this by their justices commissary
+in eyre assigned to hold all manner of pleas. In aid of these eyres, turns of sheriffs and views of
+frankpledge are necessary. And those whom the good folk in these inquests indicted of mortal sin the
+kings used to destroy without [hearing an] answer; and this usage still prevails in Almain. But
+through pity and mercy, and because the frailty of man cannot abstain from sin unless it be by the
+grace of God, it was accorded that a person appealed or indicted should not be destroyed without
+giving an answer, and that the kings should not make suit save for mortal sins, the rights of the
+crown, their desmesne rights, wrongs done by their officers, and wrongs done against common right
+and common ordinances made for the common advantage, and lastly the articles of the eires.
+
+¶13 *Ch. IV. Of Guerdons.*
+
+¶14 The kings were wont to give a reward every seven years to all those who for that time had
+loyally served them; and others took example from the kings to give rewards to their servants, and
+since no man can enslave a free man against his will, so that no one was bound to serve the king or
+any other man against his will, save by reason of services due from his fee, or by reason of his
+residence and dwelling in the fee of another, certain persons are hired to serve the king at a
+certain amount by the year. And it is not lawful for these officers who have a fixed sum from the
+king to take anything from any man; but those judges who serve the king in hope of advancement may
+well take from the plaintiff twelve pence for the day or security for the same before the plaintiff
+can have audience, but not more, though there be two judges or two plaintiffs in one **[47]**
+action.[^36] The pleader may have six pence, and a knight being witness or juror six pence, any
+other juror four pence, and the two summonors four pence. In the time of King Henry the First
+nevertheless it was ordained and commonly assented that jurors in inquests, and juries of office, as
+in the petty assizes, recognitions, redisseisins, certifications, attaints, and the like, should not
+take reward, since these inquests are made as it were by the king ex officio. And the defendants are
+bound to repay this money in addition to the damages if they fail in their action. And to those who
+sue for the profit of the king and who are not his officers King Henry the First granted the
+twentieth part of the profit besides their reasonable expenses. And in like manner audience is to be
+denied to the plaintiff if he do not find security to the opposite party to restore to him his
+damage, in case the plaint be wrongful.
+
+[^36]: A distinction is drawn between the judges who receive fixed salaries and those who are
+  serving, *e.g.* as justices of assize, in hope of advancement. It is believed that a great deal of
+  judicial work was done by commissioners who received no salaries.
+
+¶15 *Ch. V. Of Pleaders.*
+
+¶16 Some there be who know not how to state their causes or to defend them in court, and some who
+cannot, and therefore are pleaders necessary; so that what plaintiffs and others cannot or know not
+how to do by themselves they may do by their serjeants, proctors, or friends. Pleaders are serjeants
+wise in the law of the realm who serve the commonalty of the people, stating and defending for hire
+actions in court for those who have need of them. Every pleader who acts in the business of another
+should have regard to four things:—First, that he be a person receivable in court, that he be no
+heretic, nor excommunicate, nor criminal, nor man of religion, nor woman, nor ordained clerk above
+the order of subdeacon, nor beneficed clerk with the cure of souls, nor infant under twenty-one
+years of age, nor judge in the same cause, nor open leper, nor man attainted of falsification
+against the law of his office. **[48]** Secondly, that every pleader is bound by oath that he will
+not knowingly maintain or defend wrong or falsehood, but will abandon his client immediately that he
+perceives his wrongdoing. Thirdly, that he will never have recourse to false delays or false
+witnesses, and never allege, proffer, or consent to any corruption, deceit, lie, or falsified law,
+but loyally will maintain the right of his client, so that he may not fail through his folly, or
+negligence, nor by default of him, nor by default of any argument that he could urge; and that he
+will not by blow, contumely, brawl, threat, noise, or villain conduct disturb any judge, party,
+serjeant, or other in court, nor impede the hearing or the course of justice. Fourthly, there is the
+salary, concerning which four points must be regarded—the amount of the matter in dispute, the
+labour of the serjeant, his value as a pleader in respect of his [learning,] eloquence, and repute,
+and lastly the usage of the court. A pleader is to be suspended if he is attainted of receiving a
+fee from both sides in one cause, or if he says or does anything in contempt of the judge, or if he
+fails in any of the points above mentioned concerning the exceptions which may be taken to the
+person of the pleader, for none may be a pleader who cannot be an accuser or plaintiff.
+
+¶17 *Ch. VI. Of Attachments.*
+
+¶18 Personal actions are commenced by attachment of the body, real by summons, and mixed first by
+summons and then by attachment. As to mortal sinners, the law wills no such mitigation or favour as
+that they shall be admonished, summoned, or distrained to appear in court, but they are to be taken
+in their crimes if they be notorious, or as soon afterwards as may be. And if anyone flee, then,
+according to the statute of Winchester,[^37] the hue and cry must be pursued with horn and mouth, so
+that all those of one **[49]** township, who are capable of following the cry, shall make pursuit to
+the next township. And if the fugitive be caught let him be killed, so also if he defends himself
+and cannot otherwise be taken. Otherwise is it in the case of felonies which are not notorious, for
+there the sinner, if he can be taken alive, is not to be killed without being heard to answer. And
+if anyone desires to complain for the sake of vengeance, or in order to drive a sinner to the
+salvation of his soul, let him go to the coroner of the place where the sin was done, and show his
+plaint in the form in which he will prove it. And the coroner shall cause it to be distinctly
+enrolled, and the plaintiff will thus write himself down as a homicide, because of his corrupt
+desire to slay his neighbour by his plaint, so that he will be judged by the *lex talionis* if he
+cannot prove his plaint. At the next county court after his appeal has been enrolled the plaintiff
+must recite his appeal and find pledges to prosecute or remain in prison until he be mainprised. And
+such plaintiffs may be delivered by the coroners to mainpernors, body for body, who will undertake
+that the appeals shall be pursued, and that the plaintiffs shall be produced in court to receive
+judgment whenever they be demanded, if they do not succeed in proving their appeals.
+
+¶19 The personal sins are these: the mortal sins, imprisonment, mayhem, wounding, battery, perjury,
+usury, asportation of old treasure trove, or of wreck, waif, or stray, rescue, forestalment, pound
+breach, resistance to the execution of lawful judgments, execution of false judgments, tortious
+fishing, and such other venial personal sins. Attachments for mortal sins are by the body without
+plevin; attachments for venial personal sins are also by the body, but with plevin. The ‘real’ sins
+are those upon which are founded writs of right, of cosinage, of dower, of advowson, of entry, of
+escheat, of *quo iure*, of formedon, and all other feudal writs. The ‘mixed’ sins are those upon
+which are founded the writs of customs and services, of naifty, of covenant, for homage denied, for
+detenue of charters, *de fine facto*, of mesne, or for other acquittance, *de sectis* **[50]**
+*faciendis*, of debt and the like; and these actions are called mixed because of the mixture in the
+introductory process.
+
+[^37]: Stat. Winchester, cap. 1.
+
+¶20 *Ch. VII. Of those who have an Action by Way of Appeal.*
+
+¶21 The action by way of appeal is not given equally to all men; but to an action of treason anyone
+may be received to whom the treason is done, save those who can be received to no action. To an
+appeal of arson everyone may be received who was damaged and had the property in the thing burnt. To
+the appeal of homicide all persons connected by consanguinity, affinity, or alliance are wont to be
+received; but the appeal of the wife of the slain is receivable before all others. This, however, is
+not so with all wives, but only of her in whose arms, *i.e.* in whose seisin, he was slain, for if
+he had several wives and all of them were alive at the time of his death, the appeal of her whom he
+last held as his wife is receivable before all the others, albeit she was not his wife *de iure*;
+and this is because the lay court cannot try the question which was his wife *de facto* and which
+*de iure*; and the appeals of all the others are suspended pending the appeal which is receivable.
+
+The appeal of the eldest legitimate son is receivable next after that of the wife. ‘Legitimate,’ we
+say, for a bastard is not to be accounted as a son, for the law accounts as a son him *quem nuptiae
+demonstrant*. Then after the appeal of the eldest son, the appeal of him who stands next in
+proximity of blood is receivable, and so from grade to grade down the straight descending line of
+consanguinity; and if the blood fails in that line, then the collaterals, or those connected by
+affinity, blood failing, were admissible, according to their places in the tables of consanguinity
+and affinity, and in the first place those in the paternal line, but the appeal of homicide was
+restrained by king Henry the First within the four nearest degrees of blood. And if anyone under the
+age of twenty-one years appeals, the defendant need not answer him in so high an action until he has
+passed that age; and therefore these appeals are to be **[51]** suspended until both parties are of
+full age, if the nonage be alleged in court by way of exception.
+
+¶22 Appeals can be brought by men and women, clerks and lay, infants and others, of whatever
+condition they be, save those who cannot be received in any action. And if several make an appeal,
+one only is to be received to continue it, and pending his appeal the others are to be suspended;
+and in every case appeals against the accessories are to be suspended pending the appeal against the
+principal or principals.
+
+¶23 *Ch. VIII. Of the Process of Exigent.*
+
+¶24 At the first county court the coroner has only to enter the names of the pledges who in
+strictness are mainpernors, and to command that the appellees be taken, they and all their
+possessions and goods, into the hand of the king, as aforesaid. And if they be taken let them be
+kept in ward until they be duly delivered; and if they be not found and the plaintiff comes to the
+second county court and recites his appeal or appeals, then demand and cry is to be made for the
+appellees by their names, or the names by which they are best known, that they do come in to the
+king’s peace as having been exacted a first time. For if any be appealed merely as the son of his
+father, and has some other known surname, then the appeal is vicious and can be abated to the
+plaintiff’s peril.[^38] At the third county court the same is done, and this is the second exaction;
+and at the fourth county court comes the third exaction; and if on this occasion the appellees do
+not appear in court, and no one has undertaken to produce them, then at the next court let judgment
+be given against them as contumacious by the coroners; and if they appear before a judgment given,
+then let them be at once delivered to gaol, where they are to be received without any difficulty as
+to fine or petition.[^39]
+
+[^38]: It will not do to appeal a man as *Henry le fiz Roger* if he be better known as *Henry de
+  Weston*.
+
+[^39]: Translation doubtful.
+
+¶25 **[52]** *Ch. IX. Of Gaol and Gaolers.*
+
+¶26 A gaol is nothing else than a common prison. And as leprosy is a malady which disgraces the body
+of a man so that he may not be suffered to dwell among healthy folk, so mortal sin is a kind of
+leprosy which makes the soul abominable to God and severs it from the community of all holy folk.
+And in order that the innocent may not be tainted with their sins, gaols were ordained in all the
+counties, so that mortal sinners might be put therein to await their judgments, in case their sins
+were not notorious. There be two kinds of prison, common and private.
+
+Every common prison is a gaol, and only the king has the keeping of it. Every other man’s prison is
+private, and from this anyone may escape who can, provided he do no other trespass in his escape.
+None is to be imprisoned in a common prison save for mortal sin, and it was forbidden by King Henry
+the Third[^40] that anyone should levy in the king’s land any money for any escape before the escape
+had been adjudged by justices in eyre, and a decision given as to whether any punishment, corporal
+or pecuniary, was to be awarded or not. And because it is forbidden that anyone be tormented before
+judgment the law wills that no one be placed among vermin or putrefaction, or in any horrible or
+dangerous place, or in the water, or in the dark, or any other torment; but it is lawful for gaolers
+to put fetters upon those whom they suspect (of trying to escape); but the fetters must not weigh
+more than twelve ounces; and they may keep in stricter ward those who are guilty of violence,
+outrage, or trespass in the gaol.
+
+[^40]: No, but by Stat. West. I. c. 3.
+
+¶27 *Ch. X. Of those who are Plevisable.*
+
+¶28 Some there are appealed of mortal crime who, albeit by law they are not mainpernable, are
+nevertheless—though this is an abuse—deliverable on bail before that they have been brought to gaol;
+to wit, those appealed of homicide, **[53]** robbery, larceny, and hamsoken, or are deliverable out
+of gaol, as in the case where the king finds by inquest that they are wrongfully appealed, and for
+this purpose the writ *de odio et atia* was invented. Those who have been condemned to corporal
+punishment are not plevisable or mainpernable until they have returned to the law by making a
+pecuniary fine.
+
+¶29 *Ch. XI. Of the Appeal of Laesa Majestas.*
+
+¶30 For the crime of laesa majestas or for falsification or for anything which touches the king’s
+right there is no appeal, but there are actions or indictments. Because of the scandal of sodomy our
+ancient fathers would not suffer that there should be any actions, accusations, indictments, or
+audience of any kind concerning so abominable a sin, but ordained that those notoriously guilty
+should be judged without respite and the judgments executed, and in cases that were not notorious
+every tongue should hold its peace.
+
+¶31 As to compassing the king’s death and other kinds of laesa majestas against the earthly king,
+there are accusations, but no indictments, for every one of the king’s lieges who knows thereof
+should hasten to show it to the king, so that he may incur no reproof by reason of his inaction or
+delay. And in these cases the accused are to be arrested; and then in full parliament let the
+accuser by himself or his serjeant follow this precedent of the time of King Edmund and say,
+‘Rocelin, who is here, says that Walegist, who is there, for that on such a day, in such a year, in
+the reign of such a king, in such a place, came the said Walegist to the said Rocelin and urged him
+to be in council and aid along with Atheling, Thurkild, Balbard, and others in making poison or drug
+to kill our lord the king Edmund, or otherwise, by a blow feloniously, and to do this were they
+sworn, and to conceal this counsel and to execute this felony to the best of their power.’
+
+¶32 **[54]** *Ch. XII. The Appeal of Falsification.*
+
+¶33 This sin in a case that is not notorious is demonstrated by a false writing or false money found
+in anyone’s possession. And albeit that three persons are necessary for a judgment, nevertheless in
+this case Ordmar said that the possessors of a fraud may be compelled by the judge *ex officio* to
+answer as to the title of their possession, but this is not so in all cases. And if anyone there be
+who will not make answer in court to this question, let him be returned to gaol and let all his
+goods be taken into the king’s hand, as in the case of criminal actions begun by appeal or
+indictment; but in venial actions the contumacious are usually condemned for want of answer, as
+though they had answered and had been lawfully convicted. And if any answer that he came by the
+[fraudulent writing or money] lawfully, but does not know from whom he got it, and no one offers to
+prove against him the affirmation of the action, then the possessor must prove his answer
+affirmatively. And if he says that he had the thing from some certain person, then the case
+proceeds, as will be said below.
+
+¶34 *Ch. XIII. Of Appeals of Treason.*
+
+¶35 Treason is declared by appeals in this manner, as is found in old rolls of the time of King
+Alfred: Bardulf, who is here, appeals Dorling, who is there, for that whereas this Dorling was the
+ally of this Bardulf, came this Dorling on such a day in such a year, etc., during the alliance, and
+defiled the wife of this Bardulf, or falsified his seal, or did such other wickedness. Or thus: This
+Dorling killed Hakon, his father, or other kinsman, or lord or ally. Or thus: was in aid or counsel
+with Saffrei, the adversary of this Bardulf, in a plea which concerned life or member or earthly
+worship. Or thus: disclosed his counsel or confession. Or thus: Whereas he ought to have made a
+lawful enrolment of such a plea, this Dorling made a false enrolment to his disherison **[55]** or
+otherwise to his damage. Or thus: Whereas Dorling was Bardulf’s attorney in a certain cause to gain
+or lose before certain judges, and should have acted loyally, he lost the cause by his default,
+folly, negligence, or collusion, or surrendered the thing in demand, or did such other wickedness.
+Or thus: whereas he ought to have excused him or essoined him on such a day, etc., he allowed him to
+lose possession or the like by his default. Or thus: whereas he ought by law to have pronounced for
+him in such a case, he pronounced for him badly or gave him bad counsel on such a point.[^41] And
+then at the end:—This treason did the said Dorling feloniously as a felon, traitorously as a
+traitor; if he will deny it this Bardulf is ready to prove it by his body—or as a maimed man, or as
+a woman, or as a clerk should prove.
+
+¶36 And albeit some think that no plaintiff is bound to show the proof of his action before a denial
+has been given by his opponent, nevertheless that right may be speeded this usage is suffered in the
+following case and in others. Suppose that a sheriff or other person surmises against a man that he
+is a pledge or mainpernor, and this is denied, then the plaintiff must say that the denial is
+wrongful, for that in such a year, on such a day, before so and so, the defendant became a pledge of
+his own free will, and of this the plaintiff offers suit and deraignment. But for the sake of
+expedition the plaintiff is allowed to put in his count the clause *And if he will deny it, etc.*,
+for in this way justice may be done more speedily than if the defendant gave his answer and then the
+plaintiff offered his proof by way of replication.[^42]
+
+[^41]: Probably this refers to a pleader who fails in his duty of speaking (pronouncing) for his
+  client.
+
+[^42]: Our author is explaining the last clause of the common form of count, which seems to
+  anticipate the defendant’s answer, and so transgress the order of logic.
+
+¶37 *Ch. XIV. The Appeal of Arson.*
+
+¶38 An appeal of arson is made in this manner: Cede, who is here, appeals Harding, who is there (add
+the surnames), for that whereas this Cede had a house or several houses, a **[56]** stack of corn,
+or rick of hay, or other goods in such a place; or thus: whereas Weland the father, or kinsman of
+this Cede, was in such a place on such a day, etc., came this Harding and set fire to the said house
+and burnt the said Weland therein, so that he died or otherwise. This arson did the said Harding
+feloniously, etc.
+
+¶39 *Ch. XV. The Appeal of Homicide.*
+
+¶40 Touching the sin of homicide, appeals are made thus: Knotting, who is here, appeals Carling, who
+is there, for that whereas Cadi, the father (brother, son, or uncle) of this Knotting was in the
+peace of God and in the peace of our lord the king in such a place, there came the said Carling and
+on such a day in such a year, etc., with a sword (or in some other specified manner) pierced him
+through the body (or gave him such a wound in such a part of his body), whereby he was nearer to
+death and further from life; and this slaying he did in premeditated assault, feloniously, etc. Or
+thus: With an axe, hatchet, or stone, or staff, struck the said Cadi on the head (or elsewhere), of
+which stroke he died, on such a day, at such a place, etc. Or thus: Whereas the said Cadi was struck
+on such a part of his body by a curable stroke (or had such a curable disease or wound), for the
+cure whereof he had placed himself under this Carling, who professed himself a master of medical
+practice, there came this Carling, and undertook the case, and by his folly and negligence, etc.,
+feloniously slew him. Or thus: withdrew sustenance from him, whereby on such a day, etc., he slew
+him. Or thus: so long delayed his delivery [from prison] that thereby he slew him. Or thus: hanged
+and feloniously slew him. Or thus: commanded or procured [some one to slay him], or was in aid and
+force [at the slaying], or received [the slayers]. Or falsely judged Raghenild, who had in the first
+instance attainted by twenty-four jurors the twelve false jurors who wrongfully hanged her husband
+Godrun, and had then by divers appeals hanged the first twelve jurors. **[57]** Or thus: tortured
+him into confessing and becoming an approver, so that he falsely confessed to have sinned where he
+had not sinned, and caused him to appeal innocent folk of a crime, so that it was not for want of
+will on Carling’s part that Knotting was not adjudged to death. Or thus: Whereas this Knotting lay
+maimed in bed, or was so lame, or so young, or so old, or so sick, that he could not walk, there
+came this Carling and fetched or carried this Knotting from such a place on such a day etc., to such
+a pool, ditch, well, marl-pit, or desert place, and there threw him and left him without aid and
+sustenance, so that it was no fault of his [Carling’s] that he [Knotting] did not die there of
+hunger and thirst. This wickedness did he feloniously as a felon, etc.
+
+¶41 *Ch. XVI. Appeals of Robbery and Larceny.*
+
+¶42 Appeals of robbery are made thus: Osmund, who is here, appeals Saxmund, who is there, for that
+whereas this Osmund had a horse of such a price, there came this Saxmund and robbed him of the horse
+on such a day, etc., or of so much money, or of such a garment of such a price, feloniously, etc.,
+or of his two oxen of such a price, or of such other kind of chattels of such a price, etc., or
+received the said goods thus taken in robbery, or was aiding or otherwise consenting. Of larceny
+thus: Athelwold, who is here, appeals Osketel, who is there, for that, whereas this Athelwold had
+his goods, and in particular, etc., these goods he [Osketel] stole from him larcenously as a
+larcener, etc. In these actions two rights may be concerned—the right of possession, as is the case
+where a thing is robbed or stolen from the possession of one who had no right of property in it (for
+instance, where the thing has been lent, bailed or let); and the right of property, as is the case
+where a thing is stolen or robbed from the possession of one to whom the property in it belongs.
+
+¶43 **[58]** *Ch. XVII. Appeal of Hamsoken.*
+
+¶44 Of hamsoken, appeals are made thus: Athulf, who is here, appeals Colegrum, who is there, for
+that, whereas this Athulf was in such a place in the peace, etc., there came this Colegrum and
+assaulted his said house with force and arms, and broke it in such a place, or did therein such
+other violence feloniously.
+
+¶45 *Ch. XVIII. Appeal of Imprisonment.*
+
+¶46 An appeal of imprisonment thus: Darling, who is here, appeals Wloc, who is there, for that,
+whereas this [Darling], etc., there came this Wloc and took the said Darling and carried him to such
+a place, and there on such a day, etc., set him in stocks or in fetters, or in other torment, or in
+restraint from such a day to such a day, etc. Or thus: And detained him in spite of sufficient
+mainprise offered for him in a case that was replevisable, or after a judgment given for his
+delivery, from such an hour to such an hour. This felony did he, etc.
+
+¶47 *Ch. XIX. Appeal of Mayhem.*
+
+¶48 Of mayhem thus: Umberd, who is here, appeals Maimound, who is there, for that whereas, etc.,
+there came this Maimound running in forethought assault and with such manner of arms cut off the
+foot or the hand of this Umberd, or with such a staff struck him on the head, so that he broke the
+crown of his head, or with a stone knocked out three of his front teeth so that he maimed him. This
+mayhem did he feloniously, etc.
+
+¶49 *Ch. XX. Appeal of Wounding.*
+
+¶50 Appeals of wounding are made thus: Briming, who is here, appeals Olof, who is there, for that,
+whereas, etc., with such an arm he struck and wounded him in such a part of his body, with a wound
+that was of such a width and of such a length and of such a depth. This wound he gave him
+feloniously, etc.
+
+¶51 **[59]** *Ch. XXI. Appeal of Rape.*
+
+¶52 An appeal of rape is made in this wise: Arnebourgh, who is here, appeals Athelin, who is there,
+for that, whereas, etc., there came this Athelin and knocked down, forced, and corrupted this
+Arnebourgh, against her will, feloniously, against the peace. And because it was not every rape that
+was accounted a mortal sin, such an appeal was not in due form unless she said, ‘and took away her
+virginity.’
+
+¶53 *Ch. XXII. Of Criminal Sins at the Suit of the King.*
+
+¶54 There are who do not seek absolution, albeit they have sinned mortally against their neighbour.
+And for that the king is bound by his office to chasten them to salvation, the kings were wont to
+journey through all the lands of their realm every seven years to inquire in manner aforesaid. Also
+in aid of those eyres coroners were established, sheriffs’ tourns, views of frank pledge, and other
+inquests, to inquire of such sinners, as has been said. But for that some were accused falsely and
+it is not right to put faith in slanders and the idle talk of the people, King Henry I. ordained
+that none should be taken or imprisoned on a charge of mortal sin until they were indicted by the
+oath of good men before those who were authorised to receive such indictments. And they in the first
+instance were to be taken, their bodies and goods, and imprisoned like appellees, and to be kept in
+prison until their evil repute should be purged before the king or his commissioners.
+
+¶55 Of the crime of lèse-majesté no indictment arises, save for heresy and for renegation, whereof
+if any be indicted and be brought to judgment, the indictment may be proffered on behalf of the king
+by any one of his people in manner following, as is found in the old rolls of the ancient kings:
+
+¶56 I say that Sebourgh, who is there, is defamed by good folk of the sin of heresy, for that she by
+evil art and forbidden **[60]** miscreance, and by charms and enchantments, on such a day, etc.,
+took from Brightwine her neighbour the flower of her ale, whereby she lost the sale of it, and in
+such case judgment shall not be given by less than three persons. Or thus: Nolling, who is there, is
+defamed by good folk for that on such a day, etc., he denied his baptism, and had himself
+circumcised and became a Jew, or a Saracen, or adored or sacrificed to Mahomet, in despite of God
+and to the damnation of his soul. This sin did he feloniously, etc. And so forth in every similar
+case for the king. And if he will deny it, ready am I to prove it against him on behalf of the king,
+as is proper in the king’s case—that is to say, as one would do on behalf of an infant within
+age.[^43] And of forgery thus: I say for the king that Wymund, who is there, is defamed, etc., for
+that on such a day, etc., he forged the seal or the money of the king in this wise or in that, etc.
+
+¶57 Of treason there are no longer indictments. Of arson thus: I say, etc., that Seburgh, who is
+there, is defamed, etc., for that on such a day, etc., to such a house, or to such goods, she set
+fire, etc. Of homicide: I say, etc., that with such a weapon he struck Aiold on such a part of his
+body, by which stroke he slew him. The accessory degrees must be declared in their proper sequence
+after their principals.
+
+¶58 Of larceny thus: I say that Cuthbert, who is there, etc., robbed such a man, known or unknown,
+of his horse or of other manner of goods, or larcenously stole them from him, or was assenting to
+the sin of such a thief whose name is known, or of such thieves whose names are unknown, by taking
+theftbote— that is to say, a ransom for the theft knowingly taken to allow the thief to pass on such
+and such an occasion, or to stop a prosecution, or wrongfully to procure his safety, etc.
+
+[^43]: One of the author’s favourite doctrines is ‘Rex fungitur vice minoris.’
+
+¶59 **[61]** *Ch. XXIII. Of Personal Sins at the King’s Suit.*
+
+¶60 Venial sins are divided into two classes; the one extends to persons and the other to goods.
+Venial sins which extend to persons are divisible into gross sins and small sins. And albeit that
+the king has cognisance of all material sins, he retains the absolution of the gross venial personal
+sins for his own jurisdiction, while the cognisance of the smaller he leaves to all free men who
+have a court for their *mesnée*. And Æthelbirht said that all those men belonged to the mesnée who
+were resident in his fee. And over this class of sins the king has delegated his peace, so that
+lords and bailiffs have the control of the peace in case of the small sins.
+
+¶61 Venial sins which extend to goods are likewise divisible; the one class of them extends to
+moveable goods, and has two branches, for up to forty shillings, or the worth of forty shillings,
+everyone who has a court has cognisance, but above that amount the king only.
+
+¶62 Venial personal sins are these: perjury, where it consists in belying faith to the king, or is
+committed by one who is not the king’s officer, and the mortal sins when they are not charged as
+felonies, such as imprisonment, mayhem, wounding and battery when they are charged otherwise than by
+way of appeal, and the alienation of old treasure trove, disseisin and redisseisin, and many others.
+
+¶63 Charges of the venial personal sins which are infamatory may be made at the suit of the king in
+this wise: I say for our lord the king that such an one, who is there, is perjured and has belied
+his faith to the king, for that whereas he is, or was, the king’s chancellor, and was sworn not to
+deny, sell, or delay justice or remedial writ to any plaintiff, he on such a day, etc., denied to
+such an one a writ of attaint, or such another remedial writ, and would not grant it to him for less
+than a half-mark, etc. Or thus: Whereas he was a judge appointed by the king, and was sworn to do
+right, etc., he delayed right in such or such a manner, or [gave a false judgment], or released such
+an one in such a matter from such damages or such punishment, **[62]** or usurped such jurisdiction
+from the king and made himself judge, coroner, sheriff, bailiff, or other minister of the king
+without warrant. Or thus: Whereas he was chancellor of the exchequer, etc., he refused such an one
+an acquittance under the seal of the exchequer of a sum paid by him at the exchequer for a debt to
+the king, or delayed to give an acquittance from such a day to such a day, or would not give him an
+acquittance unless he would purchase it for so much. Or thus: For that he held such a plea contrary
+to the king’s prohibition, and in prejudice of the dignity of the crown, whereas it belongs to no
+ecclesiastical judge to hold secular plea, if it be not concerning testament or matrimony, in
+prejudice of the king’s power. Or thus: For that he disturbed the execution of such a judgment, or
+by wrongful negligence refrained from doing execution, or consented to the default. In such wise may
+charges be preferred at the king’s suit for the personal torts of his ministers great and small, and
+also against all others who are not ministers for all torts done to the king by those who have sworn
+fealty to him.
+
+¶64 *Ch. XXIV. Of Venial Trespasses at the Suit of Private Persons.*
+
+¶65 Those who have actions and yet do not wish to sue for vengeance, law succours by plaints of
+trespass for the recovery of damages. As to trespass nevertheless, distinguish whether it be to a
+man’s person or his chattels. And if to his person, then the person to whom the trespass is done has
+an action, save in the case of those who can bring no action without their guardians. And if to
+goods, then distinguish whether those goods are owned in severalty or in common. If in severalty,
+then distinguish whether the goods belong to a man or to another thing, as to the crown or to a
+church. If to a man, then distinguish whether to a man who is *sui juris* or to a man who is in
+ward. If to a man who is *sui juris*, then he has a several action. If the thing to which the
+trespass is done belongs to another **[63]** thing which is in ward, then the action belongs to the
+guardian whoever he may be, whether he has come to it by succession or by purchase.[^44] If to a man
+who is in ward, the suit belongs to the guardian or to the next friend, by consanguinity, affinity
+or alliance, in the name and for the use of him who is in ward. Of goods held in common there can be
+no several action. And therefore for the goods of men professed in religion the action belongs to
+the head of the house in his own name for himself and his convent. Or the action may be brought in
+the name of him who is in ward, if it be a venial personal action. And there is this difference
+between mortal and venial actions, for that in mortal actions it behoves one to make suit in the
+first instance only against the principals, and afterwards one may prosecute the accessories; but in
+venial actions for personal trespasses one must comprehend at one time and in one plaint all in
+common, the principals, the commanders, the conspirators and all the other accessories, so that one
+may not recover many compensations for one trespass by a plurality of plaints; nevertheless none of
+the accessories is bound to answer to the action until some principal has answered or been condemned
+for contumacy.
+
+¶66 Pleas of personal trespass used to be heard and determined in the courts of the fees on which
+the trespasses were committed, and in such case the attachments were made by the bodies of the
+sinners, and without breach of the law were they detained and brought before the court if they were
+not mainprised.
+
+¶67 The remedial writ of trespass requires surety for prosecution, and this no one who is in ward
+can find without his guardian, because he cannot bind himself to acquit his pledges. But if
+nevertheless in such a case anyone will become a pledge for the prosecution of his own free will, he
+may be received as such, but if any loss falls upon him by reason of a non-suit, he will have no
+recovery against his **[64]** principal. Surety for prosecution is found in various ways:—One is by
+pledges, if such can be found; another by plight of troth, as in the case of foreigners and poor
+folk who cannot find denizen pledges;[^45] and another by the bodies of the plaintiffs, as in the
+case of appellors, for whom no surety will suffice save the four walls of the gaol. And because of
+the hardships which were commonly inflicted on the bodies of the sinners charged with venial
+personal sins, King Henry the First ordained that they should in the first instance be attached by
+their bodies until they should submit to justice by finding mainpernors, and if mainpernors were not
+found or if they did not acquit themselves of their undertaking, then [the defendants] were to be
+distrainable by their fees to the amount of the demand, and if they then made default, then those
+fees were to be delivered to the plaintiffs to hold until due satisfaction should be made according
+to a reasonable appraisement of the profits of the land, unless in the meanwhile they should submit
+themselves to justice.
+
+¶68 As to pledges, note that some are pledges for prosecution by whom plaints are affirmed, and
+others are pledges who undertake for something other than the production of a man’s body: for those
+who undertake to produce a man’s body are more properly called mainpernors than pledges, because it
+is supposed that those who are plevied by them are delivered to them by bailment, so that body must
+answer for body.
+
+¶69 The common count in the case of venial plaints begins thus: This sheweth to you A, who is here,
+that B, who is there, wrongfully delayed his right by a false essoin which he cast on such a day and
+such a place to his great damage. Plaints of trespass done against the king’s peace can be easily
+set forth, and so can plaints of trespass done against the peace of the lords and bailiffs.
+
+¶70 And for the suppression of false plaints King Henry the First ordained that in venial actions
+the plaintiff should not **[65]** be heard and the defendant should not be put to answer unless the
+plaintiff produced the testimony of a lawful *secta*.
+
+¶71 There is this difference between a count in a criminal action and one in venial action, viz.,
+that if in a venial action the pleader puts in his count such words as ‘feloniously as a felon,’ the
+count is vicious and abatable, for that the judge who is trying a venial plaint has no power to
+decide about felony; and similarly a count is vicious and abatable if it speaks of the right of
+property in a possessory action, or *vice versa*. And there are some actions in which there is no
+count, such as disseisin, redisseisin, certification, false judgment and attaint.
+
+[^44]: An ecclesiastical vestment, *e.g.*, belongs to another thing, namely, a church, which thing
+  is in ward to the parson. So chattels may belong to the crown, and the crown is in ward to the
+  king.
+
+[^45]: Or, perhaps, ‘a dozen pledges.’
+
+¶72 *Ch. XXV. Of the Assize of Novel Disseisin.*
+
+¶73 Among the other personal trespasses we must not forget to mention the sin of disseisin; and in
+the first place we must see why the action is entitled to the name assize of novel disseisin.
+
+¶74 By *assize* we sometimes mean merely a session of justices; sometimes we mean an ordinance which
+fixes some certain measure and will not permit excess or defect. And because of the malice shown in
+the procuration of testimony and the great delay that there was in examinations, exceptions, and
+attestations, Ranulf de Glanvill ordained this certain assize, to wit, that recognitions and juries
+should be made by twelve jurors from among the next neighbours. And therefore this institution was
+called an assize. In a third meaning *assize* stands as the proper name of the action given by the
+law in four kinds of possessory pleas—(1) novel disseisin; (2) mort d’ancestor; (3) darein
+presentment; (4) utrum. And these assizes are called petty to distinguish them from the grand
+assize. For the law of fees is all founded on two rights, that of possession and that of property.
+And just as the grand assize serves for the right of property, the petty assize serves for the right
+of possession. And because these petty **[66]** assizes are by a statute of King Edward[^46] to be
+taken in the counties in which the fees to which they relate are situate, they are called *assizes*;
+or else this is because they come before a general session of justices and others; or else the name
+is merely a proper name for these actions.
+
+¶75 ‘Novel’ in the term ‘novel disseisin’ is opposed to ancient, for in old times the kings in their
+proper persons used to journey round the country to inquire of, hear and determine sins and to
+redress injuries, and any personal trespass previously committed which was not entered in such eyres
+stood over for the judgment of God. And afterwards, by reason of the multiplication of sins, the
+kings could not do all by themselves, and therefore they sent their commissioners, who are now
+called justices in eyre; and they have no power to hear and determine any personal trespass unless
+it was entered but not determined in the last eyre; or was done since then. And therefore a personal
+action which arose or a disseisin which was done before that time was ancient, but a disseisin done
+since the last eyre is novel.
+
+¶76 Disseisin is a personal trespass by a tortious taking of possession. ‘Tortious’ we say to
+distinguish it from a rightful taking, which is no sin; as if I take from my wife or my serf or
+another who is in my ward that which is mine, or if you take what is mine and I at once take it back
+again, I do not sin, for I am warranted by the law of nature, since such a procedure is common to
+men, beasts, fishes, birds, and all other earthly creatures; but I may not do this on the morrow nor
+at a later time, for if I by my force take from you that of which you have had peaceable seisin, I
+do a disseisin to you, and do despite to the king when I distrust his justice and have recourse to
+force where I ought to have had recourse to judgment.
+
+¶77 On the other hand, that which is taken from me by lawful judgment of a judge assigned, or a
+judge ordinary, or an arbitrator, is not taken tortiously. The word ‘taking’ as here used includes
+as well deforcement or disturbance as ejectment. Deforcement is as if one **[67]** enters into the
+tenement of another while the true owner is at market or elsewhere, and he on his return cannot
+obtain an entry, but is deforced and repelled. Disturbance is as if one tortiously disturbs me in
+the use of a seisin that I have had peaceably; and this can be in three ways: first, if he resists
+distress so that I cannot distrain a tenement which is subject to my right to distrain, of which
+right I have been seised in the past; secondly, if tortiously he replevies the distress by the aid
+of the sheriff or the hundredor; thirdly, if one distrains me so outrageously that I cannot make
+profit of my fee nor make proper use of it, in which case a single outrageous distrainor will serve
+both as disseisor and as tenant in the assize. Ejectment is as if one casts me out of a tenement of
+which I am peaceably seised by the descent of an inheritance or other lawful title.
+
+¶78 As to possession, note that every right is of one of two kinds: it is a possessory or a
+proprietary right. And because the right of property can never be determined by this assize, it is
+[called possessory][^47] as savouring altogether of the right of possession.
+
+¶79 The remedy by assize of disseisin is not applicable to movable goods nor to anything save what
+can come by inheritance, such as land, tenement, rent, the advowson of a church or of a religious
+house, franchises, appurtenances, and such other rights as are held perpetually for ever, or for a
+certain term of life or years under a contract; also it is applicable to a fee which is put in gage
+until such time as such an one or his heirs shall render such a sum to the tenant or his heirs.
+
+¶80 Ejectment from a fee of a tenant for term of years falls within this assize, and such a term may
+have its origin in a lease or bailment or loan, or in right of a wardship by reason of the nonage of
+the heir, and the tenant is entitled to recover the land to hold according to the form of the
+contract.[^48]
+
+¶81 **[68]** A tenement held in villainage is in some cases within this assize, as shall be said
+hereafter.[^49]
+
+¶82 Presentations to churches fall within this assize as being the free tenement of those who are
+ejected or disturbed in the continuance of their seisin in the matter of the said presentations, and
+if thereof a contract be made between a donor and a purchaser, albeit the purchaser cannot present
+to the church during the life of the clerk instituted by the donor, nevertheless the donor will at
+least be barred by his contract from presenting contrary to the form of the contract, and if he does
+present, then he is within this assize, and so is the bishop who institutes a clerk who has not been
+presented by one who was entitled to present in his own name.[^50]
+
+¶83 And into this assize fall donors and purchasers who make vicious contracts as to fees and
+possessions, as is the case with guardians or farmers who lease the heritages which belong to
+another for a longer term than that of their own tenure, to the prejudice of the lord of the
+property or of him to whom the reversion belongs, as is the case of those lessors who have a fee
+tail.[^51]
+
+¶84 And so too fall into this sin the ministers of the king and others who disseise a man or a
+commonalty of the franchises which they have inherited by lawful title, if it be not because of the
+default, abuse or negligence of those to whom the franchises belong, or of their bailiffs. Into this
+sin fall also all those attornies who surrender in court the inheritance or freehold of their
+clients, and those justices also who restore the fees to them and the tenants also,[^52] for to an
+attorney it belongeth, not to surrender the rights of his clients, but to defend them until right
+judgment is given. Into this sin also fall all those **[69]** who commit waste, exile or destruction
+in lands beyond what is by law avowable; also those who make assigns where the feoffment to them or
+to their ancestors only makes mention of heirs;[^53] and this may be in two ways: either mention is
+made of heirs generally or of special heirs as is the case in fees that are tailed, or again the
+heirs may not be mentioned, as in the case of gifts in marriage.
+
+¶85 This action can be sued by all men and all women, clerks and laymen, infants, and others of
+whatever condition they may be, if the law does not deny it to them.
+
+¶86 It is denied to serfs so long as they are in ward to their lords to sue this action without
+their guardian, and in the same way it is denied to married women and all others who are in ward,
+and to those who have never held in their own name, in particular if they have been holding in the
+name of their lord. Law also denies the suit to those who on another occasion have retracted
+themselves from the same action or have released or quit-claimed their right.
+
+¶87 And note that to retract and to subtract is not all one. A man may retract himself from two
+things, from his writ and from his action, but from neither one nor the other can he retract himself
+unless he says so openly, for by his attorney he cannot say that he does so. But every plaintiff can
+subtract himself either by himself or by his attorney, whether he be present in court or absent. And
+therefore, albeit a man will not prosecute his suit, he does not thereby retract himself from his
+action so as to prevent himself from having resort to a new writ and new plaint, unless he says in
+court that he retracts himself from the action.
+
+¶88 Against whom this remedy is available: against the one disseisor or the several disseisors, and
+all those who come to their force or their aid.
+
+[^46]: Stat. West. II. cap. xxx.
+
+[^47]: The meaning of the text is uncertain.
+
+[^48]: This doctrine, that the ejected tenant for years can bring an assize, is one of our author’s
+  heresies. By the *fee* the land itself is meant.
+
+[^49]: See below, Book II. c. 28.
+
+[^50]: All this seems to be heterodox. Was the Novel Disseisin ever applied to advowsons or rights
+  of presentation?
+
+[^51]: Our author seems to think that a feoffment in fee simple made by a tenant in fee tail would
+  be a disseisin.
+
+[^52]: The writer seems to be thinking of a case in which an attorney surrenders land in court by
+  fine, and then takes it back as his own. The justices who take part in such a transaction are, in
+  his eyes, disseisors.
+
+[^53]: This seems an attempt to restore what the writer believed to be the good old law.
+
+¶89 **[70]** *Ch. XXVI. Of Naam refused.*[^54]
+
+¶90 A mixed action founded upon a personal trespass accrues to those who are wrongfully naamed,
+which is called an action of naam. And for that no one can cover his robbery or his larceny by
+pretext that it is a naam, we should know what naam is; how cases of naam may be divided; who can
+naam; when; what things; where a naam must be put; and [we have also to consider] the refusal [which
+is the gist of the action].
+
+¶91 A naam is nothing else than a reasonable distress. A reasonable distress is one corresponding to
+the value of a rightful demand and must not be affected by any other vice, for law will not justify
+any outrage.
+
+¶92 There are two kinds of naam: dead naam, as of corn, wine, and other such chattels; and live
+naam, as of a man, or beast, or such living things. No one can naam who has not a warrant for so
+doing by law or by special deed; by law, as for damage fesant, and for the debts and contracts of
+foreigners (since foreigners are naamable by reasonable distress of their movable goods, and are not
+summonable for that they are not tenants of fees in the places where they are distrained), also for
+a debt recovered or confessed which issues from an amerciament, from damages, from the arrears of an
+account, or otherwise; or by deed, as if you give me an annuity and grant that I may distrain in
+your fee for the arrears of this gift, or for some other service, and oblige your possessions, which
+are not my fee, into whosesoever hands they shall come.
+
+¶93 When one can naam. One can naam man, beast, and every other live thing, provided he or it be
+found doing damage, but one must not wait until the morrow or a later time. And one must naam after
+the term for payment is **[71]** passed, and not before. And one cannot do it on every day, for on
+Sunday one may not distrain save for damage fesant; nor at every hour, for one may not distrain
+before sunrise, nor after sunset, nor by night, if it be not for damage fesant.
+
+¶94 Where one may naam. In places or lands in the fees that are under the obligation and not within
+closed doors.
+
+¶95 What goods. All goods not forbidden by law. Law forbids that one should distrain by a live
+distress so long as one can find in an open place a proper dead naam. Armour, plate, clothes, jewels
+and writings are not a proper dead naam so long as another sufficient naam can be found in a proper
+place. Ewes, wethers, muttons, or horses kept for riding, beasts of the plough, dogs, birds,
+poultry, fish or waterfowl are not a proper live naam so long as other beasts of pleasure can be
+found.
+
+¶96 A naam is not to be carried, led, or driven away at the will of the distrainor. If it happen
+that a distrainor can find no naam save within an enclosure, in such case he may do nothing else
+than seal up the enclosed goods and sequester them without further violence, and if anyone breaks or
+forces open the seal or the pound wherein the things are sequestered, he commits a great breach of
+the peace and trespasses against the king and the lord of the fee and the sheriffs and the
+hundredors by the breach of their peace, and against the party by delaying him of his right; and for
+this reason hue and cry shall be made after such as do this as it would be after those who are
+against the peace.
+
+¶97 Neither dead naam found in a proper place, nor live naam, may be carried or driven out of the
+fee, or out of the hundred or the county, nor may it be put within a place that is shut, nor
+elsewhere so as to prevent him to whom it belongs from inspecting it; but it shall be put in such a
+place that both it and he to whom it belongs will suffer the least hardship.
+
+¶98 Then as to the refusal; of this there are two kinds: the first where one refuses to deliver a
+live naam on the tender **[72]** of sufficient pledge or gage, the other where one will not suffer
+oneself to be rightfully distrained. And both of these are personal trespasses against the peace.
+And therefore, if anyone be wrongfully naamed, you must distinguish whether this be done by those
+who are entitled to naam or by others. In the latter case an appeal of robbery will lie, or there
+will be speedy judgment against the distrainor as against a thief taken in the act.
+
+¶99 But if the naam be taken by one who is entitled to distrain, then the owner must obtain a
+delivery of it by offering gage and pledges.
+
+¶100 And if the distrainor who has taken the naam is guilty of a refusal, then the cognisance of
+this refusal belongs to the king, and the remedy by writ of replevin is applicable. But for the ease
+of those who are distrained and to hasten justice, Ranulf de Glanville ordained that sheriffs and
+hundredors should take from the plaintiffs surety to prosecute, and deliver the naams, and hear and
+determine the plaints of those who are tortiously distrained, saving to the king his suit founded
+upon the refusal.
+
+¶101 Two matters fall within this plaint where there is a simple plaint of taking and detaining. And
+here there are four degrees:—(1) Where both the taking and the detaining can be avowed as rightful,
+as for a debt due and recovered; (2) where both are tortious, as when the distrainor cannot avow
+what he has done in any particular; (3) where the taking is rightful, as for damage fesant, but the
+detaining is tortious, as being in despite of an offer of sufficient gage and pledges; (4) where the
+taking is tortious, as where an enclosure has been opened, but the detaining is rightful, as for a
+debt that has been confessed. And no judge ordinary has cognisance of any points but these. But in
+case where the plea is begun by a writ, then the judge may take cognisance of the taking, while as
+to the detaining the remedy by way of assize of novel disseisin is applicable.
+
+¶102 The taking and detaining are sometimes done by one man, sometimes by several men, sometimes by
+those who are known, sometimes by those who are unknown; and **[73]** although the takers be known,
+it is necessary to discover the names of the detainors, and one must form one’s count and plaint
+according to the avowry of the person who made the distress, or, if he be not present, of his
+bailiff, so as either to charge the takers and the detainors jointly, or so as to charge them
+severally. And if the count be against both takers and detainors, it is made thus: ‘Tortiously he
+took and caused to be taken by such a person, known or unknown, and drove or carried etc., and
+tortiously detains against gage and pledges, and is still seised.’ Or thus: ‘Tortiously detained
+from such to such a day, when he, the plaintiff, procured their deliverance by the king’s bailiff;
+to the plaintiff’s damage etc.’ For this phrase ‘he is still seised’ serves only where the plaintiff
+has not been able to obtain a view of the naam, or where the defendant avows the goods taken as his
+own property.
+
+[^54]: In the translation of this chapter the old word *naam*, or *nam*, has been preserved; it
+  signifies a taking, or thing taken, in distress; cf. our *withernam*, and the German *nehmen*, to
+  take. The distrainor who, when sufficient security is offered, refuses to deliver up the *naam* is
+  guilty of a *vee de naam*; an action *de vetito namii* lies against him. We could hardly give the
+  sense of the original text if we called this action an action of replevin.
+
+¶103 *Ch. XXVII. Of Contract.*
+
+¶104 Contract is a discourse between persons to the effect that something that is not done shall be
+done. And of this there are divers kinds, some of which are perpetual, such as gift, sale,
+matrimony, and others are temporary, such as bailments and leases. And there is a mixed kind, such
+as exchange, which may be for a time or may be for ever. And one kind of contract is an obligation.
+And for that law does not meddle with every contract, we must know who can make contracts and
+concerning what.
+
+¶105 Anyone may make a contract who is not forbidden to do so by law. Law forbids one to make a
+contract with an enemy of the heavenly or the earthly king, or with those who are in mortal sin, or
+with those who are not of the Christian faith, or with outlaws or those who are waived, or with
+confessed felons or excommunicates, or with those who are in ward unless it be for their advantage,
+or with the deaf or the dumb, or with born fools, or with lunatics, or with those who are appealed
+or indicted of crime.
+
+¶106 As to what matters one may lawfully make a contract. **[74]** As to all matters not forbidden
+by law; but as to the right of another, the law forbids one to make a contract, for it
+prohibits[^55] everything in which there is any sin or *mala fides*, as, for instance, usury,
+disseisin, bodily hurt, disherison, or other sin or vice.
+
+¶107 Contracts are avoided to the disadvantage of the party who would have gained by them, by reason
+of vice, or of a prohibition, or of the intervention of sin. Contracts are vicious (1) by reason of
+the intervention of a sin, (2) by reason of the intervention of bad faith, (3) by reason of the
+breach of a prohibition, (4) by reason of a false supposition.
+
+(1) In the first case, as if I grant that, if I do not do this or that thing for you, it shall be
+lawful for you or for another to commit against me the sin of homicide, of wounding, of
+imprisonment, of disseisin, or of usury, *e.g.* that you should demand from me 100 for 10, or any
+other sin.
+
+(2) In the second case, as if I give, or bail, or lease to you, in the hope that you will give
+back, and you do not return the gift; or if I devise in my testament any of my tenements to be sold
+for the payment of my debts, or in order that something else may be done with the money, and you, my
+executors, retain this tenement heritably for your own use without executing my will; or if I make a
+sale, obligation, exchange, bailment, gift or lease to you in expectation to have something from you
+at once or after a time, and you detain from me what you have promised.
+
+¶108 (3) In the third case, as if I make a contract with one with whom it is not lawful to contract.
+Nevertheless, the contract of matrimony between infants is not prohibited, as it used to be; unless
+there be a disparagement, for disparagement is a sin strictly forbidden.
+
+¶109 (4) In the fourth case, as if false supposals be made in charters or other muniments. Such is
+the case where a charter of feoffment is made but the donor remains seised, or a charter of
+quitclaim is made to one who is not seised; for no charter, sale or gift will hold good permanently
+if **[75]** the donor be not seised at the time of the contract in both rights, the right of
+possession and the right of property. And as a charter which supposes a gift to be made without a
+transmutation of seisin is void, so also is a quitclaim if the maker of the charter be himself in
+the possession of the thing that is quitclaimed. And as in these cases the charters are void, so
+also are the warranties and all that concerns such writings, for they have no validity because of
+their false suppositions.
+
+¶110 Again, a ‘simple’ muniment makes a false supposition if it supposes a gift which is to return
+to the donor or to his heirs, or contains any other condition; for a gift is always simple, and if
+the gift is really a gift, the donor’s intention is that the thing given shall belong to the
+purchaser for ever, and that there shall be no hope of a reversion. A ‘simple’ muniment is a writing
+without indenture, and therefore the law wills that all writings which contain conditional contracts
+and contemplate a reversion shall be indented and chirographed.[^56]
+
+¶111 A contract may make a false supposal as to homage done in fraud of the law, as if I receive
+your homage in respect of any other service than the service which issues from a hauberk fee
+[knight’s fee].
+
+¶112 The law also forbids that anyone should lease or take to farm land, or fee, or possession for
+any term of years beyond the term of forty years, or that any contracts should be made for a
+perpetual fee farm, or for any term at a higher rent than the fourth part of the annual value, and
+that any woman should be endowed of the advowson of a church, and that any alienation of an advowson
+should be made outside the blood of the owner, unless it be by a gift that is perpetual and ‘pure,’
+and that an advowson should be partitioned among parceners, instead of remaining **[76]** integrally
+to the nearest heir of the ancestor or his eldest daughter, and that an advowson should be alienated
+for term of years, or for life, or in fee tail; for the advowson of a church is, as it were, a
+spiritual thing, which can suffer no alienation that is not perpetual.[^57]
+
+¶113 As regards the contract of bailment and the administration of the goods and money of another,
+it is lawful for everyone to expend his goods wisely or to waste them foolishly if he pleases;
+therefore everyone should be careful to have such bailiffs and administrators as he believes can
+well preserve that fee; and if he falls into damage by reason of any foolish or wicked servant, he
+must set that down to his foolish contract, since he did not take sufficient security for a perfect
+loyalty and discretion; and *vice versa*, for against one who has nothing law gives no remedy save
+vengeance. Nevertheless, if any such bailiff will not render a loyal account to his lord, he can be
+driven to this by a writ of account—which is a mixed action—if he has anything whereby he can be
+made legally responsible. And if he is not distrainable and holds no fee, and thus flees from his
+lord and will not render account, by reason of this disobedience the mixed action becomes one
+founded on a personal trespass, and according to the change in the nature of the action there is a
+change in the form of the remedial writs. And although such persons may be banished for contumacy
+for a term of years or for ever, they cannot be outlawed or imprisoned. Therefore if anyone remains
+in arrear as against his lord, we must distinguish—if he has anything wherewith he can make payment,
+the judgment will be as for any other debt that has been recovered; but otherwise in the other case.
+
+[^55]: The text is corrupt.
+
+[^56]: The author’s ‘simple’ muniment is what we should call a deed poll. Chirographing, like
+  indenting, is a device for proving that two instruments are ‘parts’ of one deed. They are written
+  on one sheet of parchment; the word *Chirographum* in large letters is written between them, and
+  then the sheet is cut in two by a line which runs transversely through this word.
+
+[^57]: A great deal of what is here said about advowsons is clearly opposed to the doctrines which
+  prevail in king’s court. By a *pure* gift is meant a gift in fee simple.
+
+¶114 *Ch. XXVIII. Of Naifty.*
+
+¶115 There is a mixed action founded on the personal trespass that one does to another when one
+strives to enslave the blood of a free man, and to make him of that vile **[77]** condition that is
+called naifty. This action is mixed in favour of liberty, for rarely does any man withdraw himself
+from the fee of his lord unless he claims to be free. This action commences by summons and
+attachment of the fee.
+
+¶116 A naif is nothing else than a serf, and albeit that all creatures should be free by the law of
+nature, nevertheless by constitutions and the act of men, human beings and other creatures may be
+enslaved, as is the case with beasts in parks, fish in stew-ponds, and birds in cages.
+
+¶117 Serfage in the case of a man is a subjection issuing from so high an antiquity that no free
+stock can be found within human memory. And this serfage, according to some, comes from the curse
+which Noah pronounced against Canaan, the son of his son Ham, and against his issue; or, according
+to others, from the Philistines, who became serfs by reason of the battle which took place between
+David on behalf of the Israelites of the one part, and Goliath on behalf of the Philistines of the
+other part. And as other creatures that are enslaved are to be preserved, so also serfs are to be
+preserved by their possessors, and therefore are they called serfs [*servi a servando*]; and thus
+are men serfs by divine law, and this is accepted by human law and confirmed by canon law.
+
+¶118 From Shem and Japhet are descended the Gentile Christians, and from the sons of Ham the serfs,
+whom the Christians can give and sell like their other chattels, but not devise by testament after
+that they have become astriers,[^58] for from that time forward they are annexed to the freehold and
+[thenceforth they are ascript to the land].
+
+¶119 They are serfs who are engendered by a serf and born of a serf, and whether they be born in or
+out of wedlock. And one who is begotten by a serf but born of a free woman in wedlock is a serf. And
+one who is begotten of a free man but born of a bondwoman out of wedlock is a serf. There is another
+kind of serfs, viz. those who have been proved to be serfs by a writ of naifty, they and their issue
+after them.
+
+¶120 **[78]** Serfs become free in divers manners: some by baptism, as are those Saracens who are
+captured by Christians or purchased and brought from beyond the Grecian sea and held as their
+slaves; others become free by the mark [?] of the Holy Father, as is the case with those serfs who
+are ordained by a bishop to the degree of subdeacon or upwards, but though this be suffered to be
+thus, no one is therefore to lose his right who will sue for it—witness the canon itself.[^59]
+
+¶121 Again, a serf becomes free if his lord grants that he may have a free estate such as heirs in
+succession of blood, or if his lord takes homage from him for a fee, or if his lord ejects him from
+his fee and does [not] give him sustenance, or if he puts him in the common prison, unless this be
+for a crime. A woman also who has gone from the possession of her lord into a free marriage bed is
+not claimable as a serf although she becomes a widow. And if a lord suffers his serf to answer in
+court without him in a venial action or to swear [as a juror] between free men as though he were
+free, and the lord suffers this knowingly and without putting in a claim, then the serf thereby
+acquires an ‘exception’ against the lord’s action of naifty, unless of his own free will he returns
+to his lord. Or again, if the lord enfranchises him or releases and quitclaims him, so far as in him
+(the lord) lies, then he becomes free. Also he becomes free if the lord make default in a writ of
+naifty, by non-suit of his writ. Also by proof of a free stock, or of free parents. Also by the
+warranty of his lord in court, also by prescription of time, also by default of proof. Also by the
+negligence of his lord, as if a serf dwells in a city or on the king’s demesnes for a whole year, or
+if the lord knowingly suffers his serf to be a suitor in another lord’s court, or to be a juror in
+assizes or otherwise a juror among free men.
+
+¶122 If any serf flies from his lord claiming to be of free estate, the lord may not for this
+capture him when out of **[79]** his (the lord’s) fee to bring him back, nor capture him within the
+fee after the lapse of a year, or after his (the lord’s) writ of naifty has been commenced; but the
+lord must recover him by this action, which is a vicontiel action, pleadable in the county court by
+summons and distraint of his fee. For the law requires that one should use judgment, and not force.
+
+¶123 When the parties are present before the county court and the ground of the action has been set
+forth, the defendant may say by way of ‘exception’ that he is a free man. And because free estate is
+of a higher nature than serfage, and the sheriff has no power to try so high an ‘exception’ under
+the writ of naifty, the writ and pleadings will be in suspense until the coming of the justices
+assigned to hold all pleas in such parts, unless the king gives some command to the contrary; but,
+for all this, these pleas are only adjournable from one county court to the next.
+
+[Margin: The difference between serfs and villains.]
+
+¶124 Note that villains are not serfs, for serfs are ‘*servi a servando*,’ as has been said above.
+They cannot acquire anything save to the use of their lord; they do not know in the evening what
+service they will do in the morning, and there is nothing certain in their services. The lords may
+put them in fetters and in the stocks, may imprison, beat and chastise them at will, saving their
+lives and limbs. They cannot escape, flee, or withdraw themselves from their lords, so long as their
+lords find them wherewithal they may live, and no one may receive them without the will of their
+lords. They can have no manner of action without their lord against any man, save for felony. And if
+such serfs hold fees of their lords, it must be understood that they hold only from day to day at
+the will of their lords and by no certain services.
+
+¶125 Villains are cultivators of the fee, dwelling in upland villages, for the villain gets his name
+from the vill, the burgess from the borough, the citizen from the city, and there is mention of
+villains in the Charter of Liberties, where it is said that a villain is not to be so grievously
+**[80]** amerced that his wainage is not saved to him.[^60] But of serfs there is no mention, for
+they have nothing of their own that they can lose. And the wainages of the villains are called
+villainages (*villenagia*).
+
+¶126 And note that tenants who are free and quit of all services become enserfed by contracts made
+between lords and tenants.
+
+And there are divers kinds of contracts respecting fees, such as gift, sale, exchange, lease, all
+of which can be made either for a time, or for ever, either free and discharged of all obligation
+and burden of serfage, or charged therewith. And these contracts, like all others, are made by
+writings, charters and muniments, and used to be made without muniments with solemn testimony [of
+eye-witnesses] like the contract of espousal, which ought to be a mirror for all other contracts.
+And it was after the likeness of this contract that the aforesaid contracts [concerning fees] were
+made by our first conquerors, when the counts were enfeoffed of counties, the barons of baronies,
+the knights of knight’s fees, the serjeants of serjeanties, the villains of villainages, the
+burgesses and merchants of burgages, whereof some received fees absolved from all obligation in
+respect of past services, or in pure alms, some received fees to hold by homage and service for the
+defence of the realm, some to hold by villain customs to plough, lead loads, drive droves, weed,
+reap, mow, stack, thresh or to do similar services, and sometimes without receiving food for this,
+and whereof various fines have been levied which may be found in the treasury and which make mention
+of such services and vile customs, as well as of more courteous services. And therefore, albeit
+these folk have no charters or muniments, nevertheless if they be ejected or disturbed in their
+possessions wrongfully, the law succours them by the assize of novel disseisin to hold in the estate
+that they formerly had, provided that they can aver that they knew the certain measure of their
+annual services and works, their ancestors before them having been *astriers* for a long **[81]**
+time past—that is to say, if the disseisors were not their lords. And S. Edward in his day busied
+himself in this matter by making inquest as to all the grievances that were done to these
+cultivators in excess of their right customs, and he did heavy vengeance. And afterwards, by men who
+had less fear of sins that should not be done, many of these villains were driven by tortious
+distresses to do to their lords the service of blood-ransom [*merchetum*] and many other arbitrary
+customs to bring them into serfage and the power of their lords, and their remedy by the [writ] *Ne
+vexes* perished owing to the negligence of the kings.
+
+[^58]: The *servus astrarius* has a hearth (*astrum*) of his own.
+
+[^59]: See Dist. 54 and X. 1. 18.
+
+[^60]: Magna Charta 1215, cap. 20.
+
+¶127 *Ch. XXIX. Of Summonses.*
+
+¶128 This title deals with special summonses as contrasted with the general summons which calls upon
+all fee-tenants and others to appear according to the nature of the cry; and such a general summons
+every one of the people can make by a public cry; but of this the present chapter will say no more.
+
+¶129 A special summons is a friendly admonition for the amendment of a wrong. And because no one is
+called upon to answer to any real or mixed action before summons, we ought to see (1) who can
+summon, (2) who are summonable, (3) where one is summonable, (4) to what distance, (5) at whose
+cost, (6) how many times, (7) who can act as summoners, (8) what summonses are reasonable.
+
+¶130 Authority to summon have all those who have jurisdiction.
+
+¶131 Summonable are all those whom no prohibitory law excepts. No one is summonable for a personal
+sin, and no one who is not a fee-tenant.
+
+¶132 It is not everywhere that one is summonable. One is not summonable or bound to receive a
+summons outside the fee of the author of the summons, nor elsewhere than within the fee belonging to
+that court in which one is to answer; nor is one summonable in every part of that fee, but only in
+the tenement that is demanded in the action.
+
+¶133 **[82]** To what distance is one summonable? Not outside the fee of that court in which one is
+to answer.
+
+¶134 At whose costs? At the cost of those who are the prime cause of the summons, unless the summons
+be to serve on a jury or inquest, such as an inquest *ex officio*, for no free man can be compelled
+to appear in court or to travel far at his own costs, though the law wills that every tenant be
+obedient to the summonses of his lord.
+
+¶135 How many times is one to be summoned? But once for one cause, though in some cases there may be
+a re-summons.
+
+¶136 Who can and ought to act as summoners? No one can be compelled to act thus save of his own free
+will. All nevertheless may be summoners whom the law does not prohibit if they will so to be; but
+women, serfs, infants, infamous persons and those who cannot be witnesses, and those who are not
+fee-tenants, are not good summoners.
+
+¶137 A reasonable summons is one testifiable by two free and lawful neighbour witnesses, and made to
+the person in question or to his family or on the tenement that is demanded in the action, with
+notice of the day, place, party, judge and action, and a reasonable respite of at least fifteen days
+wherein to provide an answer and to appear in court. But a summons to serve on a jury or inquest
+need not give so long a respite.
+
+¶138 *Ch. XXX. Of Essoins.*
+
+¶139 An essoin is the excuse for a default which is due to some hindrance in the way to court, and
+this excuse may proceed from the plaintiff or the defendant. The law requires in every essoin that
+the cause of the hindrance and the name of the essoiner shall be enrolled, so that the adverse party
+or his attorney or essoiner may be received to traverse the alleged cause of the essoin, and if the
+allegation be found to be false, then the essoin counts as a default.
+
+¶140 All those may excuse themselves who are not forbidden to do so by law.
+
+¶141 **[83]** The defendant in a personal action cannot essoin himself, nor one who has already
+committed a default, nor one who is present in court, nor [the defendant] in *Scire facias* nor in
+*Venire facias*, nor in *Recordari facias loquelam*, nor in an action for admeasurement of pasture,
+nor after the parties have assented to judgment, albeit the jurors have not come, nor where the
+plaintiff has not found surety for the prosecution, nor where the attorney is essoined, nor where
+one has an attorney in court unless both are essoined, nor where no summons has been testified, nor
+after an essoin that has not been warranted, nor can one not named in the writ or in the plaint
+essoin himself, except in the case of a warranty, nor one who has been resummoned in a *Mort
+d’ancestor* or a *Darrein presentment*, nor when the day [for appearance] has not yet come, nor when
+the essoiner comes too late, nor can one essoin oneself when one’s adversary or one of his parceners
+is dead, nor if one has been adjourned *de die in diem*, nor can a minister of the king essoin
+himself *qua* minister, nor one who has been told to come if he pleases. No essoin is allowable if
+it be not duly cast, nor is it allowable to an infant within age, nor to any who is [within] ward,
+nor to several who have one right unless there be but one cause for the essoin.[^61]
+
+¶142 Anyone to whom this is not forbidden by law, may be an essoiner.
+
+¶143 This is forbidden to women, infants, serfs and all who are within ward, to madmen, to
+excommunicates, to natural fools, to those who are judges or parties in the cause, to essoiners who
+on some former occasion have failed to produce their warrant or been attainted of a false delay, to
+criminals, to those who are not in the faith of Christ and of the king:—such as these cannot be
+essoiners.
+
+¶144 There are two chief kinds of essoins. One is the king’s service, the other a disturbance. (1)
+The first kind is divisible, for the service may be that of the heavenly King or of the earthly. One
+may essoin oneself as being in the heavenly **[84]** King’s service in three ways: (*a*) on account
+of a general passage of all crusaders to the land of Jerusalem, and this essoin is adjourned in no
+other way than this, that the parties shall go without day, and then when the defendant returns the
+plaintiff can have recourse to a resummons. This essoin is never allowed to plaintiffs nor to a
+defendant who has received a reasonable summons before he leaves his house for the pilgrimage, nor
+is it allowed in a personal action, nor in any other action that does not concern the inheritance
+and which is not begun by a writ of right patent; nor is it allowed in an action for dower nor in an
+action for a burgage. (*b*) Another essoin for the service of the heavenly King is for a general
+pilgrimage beyond sea to the Holy Land. And this causes a respite for one year. This essoin is only
+admissible where the previous essoin [the crusader’s] would be admissible. (*c*) The third is that
+for a pilgrimage to some place on this side the Grecian sea, as to Rome or to S. James [of
+Compostella]. And this causes a respite for one half year. And these essoins must be warranted at
+the next court after the terms to which they are adjourned. After resummons, there may then be the
+common essoin *de malo veniendi*, and so there may be after the term of the adjournment, but this
+common essoin can never be made before any of the three essoins just mentioned. (2) One may essoin
+oneself because of the service of the earthly king in two ways. (*a*) The first case is that of
+those who serve as soldiers, or messengers, or ministers; and this essoin is respited only from
+court to court or from one *dies communis* to the next, like the common essoin [*de malo veniendi*],
+and unless at the next court it is warranted by the king’s writ, it is reckoned as a default. (*b*)
+The second case is that of those who serve the king being bound to the defence of the realm in
+respect of their fees; and in this case no day is given, but the plaintiff is told to go without day
+and to have the suit resummoned in its present condition when his adversary shall have returned.
+
+¶145 These last-mentioned essoins are allowed to the **[85]** plaintiffs and the defendants in
+actions which are commenced by summons, save in *Dower unde nihil habet*, *Quare impedit*, and
+*Darrein presentment*; they are not allowed to women, nor to infants, nor to one who has essoined
+himself *de malo lecti* and relied on his *languor*, nor to a born fool, nor to the deaf and the
+dumb, the lunatic, nor to any who is in ward or is not *sui juris*, nor to an attorney *qua*
+attorney, nor where the essoiner confesses in court that the excuse is false or what is tantamount
+to that, nor after a *Cape*, nor after a distress against the fee.
+
+¶146 After an essoin *de servitio regis* there may be one *de malo veniendi*, but not *vice versa*.
+
+¶147 Essoins by reason of disturbance are divisible thus: they are either for a malady or for some
+other disturbance, as, *e.g.*, if one who is on his way to court be captured by enemies, and be
+disturbed thus, or by broken bridges, floods that are out, or by tempest or other reasonable
+disturbance, so that he cannot appear in court on the proper day.
+
+¶148 Essoins for hindrance by malady are thus divisible: either they are for a *languor* (a
+bed-sickness), and these are called *de malo lecti* and are respited for a year; or they are for a
+passing malady, and these are merely respited like the common essoins for disturbance which are
+called *de malo veniendi*. This essoin is in place after every summons and resummons, general or
+special, in the plea, save in the case of jurors and those who are summoned for the common good. But
+as to the adjournments we must distinguish; for in the eyre of the justices the adjournment is for
+three or four days, more or less, according as the place in question is far or near, and in the case
+of foreigners this essoin causes a respite for fifteen days at the least.
+
+¶149 The essoin for a passing malady may precede the essoin *de malo lecti*, and it may also be cast
+after the year of *languor*. And when it holds good before appearance it holds good after
+appearance, except in the case of the four assizes, and if it will hold good in an action it will
+hold good in a voucher to warranty arising out of that action.
+
+¶150 **[86]** This common essoin is not allowable in the aforesaid cases, nor can it be allowed more
+than once after the parties have agreed upon a jury or inquest, nor after the parties have agreed to
+appear without essoin, nor when a bishop has been told to produce or cause to appear such an one his
+clerk; nor again where several persons claim in one right or are tenants in one right, nor to a man
+and his wife, nor to parceners; nor again to several persons who together make one heir, for here
+they must behave as if they were but one person. But if one of several parceners die without heir of
+his body after writ purchased and commenced, the writ is abateable for that reason, because at the
+date of the writ the plaintiff had no action against the other parceners who are still alive in
+respect of the portion that has now accrued to them. This common essoin is available to an infant
+who is impleaded concerning what he has acquired by purchase, as well as to one of full age. And as
+it is allowable to the tenant, so also is it allowable to the warrantor, where no *languor* has been
+adjudged. This essoin is allowable from day to day, according to the common adjournments in a writ
+of right, until the alleged *languor* is adjudged, unless the tenant arises from his bed before the
+adjudication of *languor*. But in such a case no one is entitled to leave his bed without the
+permission of the plaintiff, or, if the plaintiff will not give this permission, then by the king’s
+command.
+
+¶151 This essoin is allowable in a writ of right patent sent to the lord of the fee, and in the writ
+close that is used where the tenant holds in chief of the king, and in the writ of customs and
+services so soon as the deforceor has answered and pleaded in such a way that battle or a grand
+assize may be joined.
+
+¶152 The essoin *de malo lecti* must be cast in court by two friends or messengers in the place of
+essoiners when the malady has turned to a *languor*. This essoin is not allowed to a plaintiff. When
+a *languor* has been adjudged, a day one year thence is given for appearance at the Tower of London.
+There can be no *languor* in a writ of right after appearance, save where battle may be joined or
+the grand assize.
+
+¶153 **[87]** This essoin *de malo lecti* is never allowed to an attorney, nor to a vouchee until he
+has warranted, nor before the tenant has cast the common essoin, nor after a *languor* has once been
+adjudged and observed without any arising, nor in the eyre of the justices, nor in writs of *Quo
+jure*, nor in writs *De rationabilibus divisis*, nor in *Quo waranto*, nor in *Consuetudines et
+servitia* until the court is certified that battle may be joined or the grand assize.
+
+¶154 The essoin of supervenient malady is called *de malo villae*, and this has its place where one
+who appears in court on the first day is surprised by a sudden malady which comes upon him in the
+town in which the court is, so that he cannot appear in court on the morrow. This essoin may be cast
+on the second day by one essoiner, on the third day by another, on the fourth by a third. And in
+this case it is for the judge to receive the attorneys of those who are thus taken ill. But this
+essoin is only permissible in those actions in which an essoin *de malo lecti* will lie.
+
+[^61]: Cf. *Hengham Parva*, cap. 1.
+
+¶155 *Ch. XXXI. Of Attorneys.*
+
+¶156 Before the suit has been moved in court by essoin or attachment or appearance of the parties no
+one can be received as an attorney; this is no more possible than that a suit should be removed into
+a higher court before the plaint or the writ has been entered; for no one can be received as an
+attorney in a plea which has been, or in a plea which shall be, but only in a plea which is pending.
+And if anyone be made an attorney while the plea is pending in the county court or elsewhere where
+it has been commenced by the king’s writ, and afterwards the suit is removed into a higher court,
+the attorney is not removed by this removal; and no attorney is removable, unless the person whose
+attorney he is comes into court in proper person and removes him, or unless it be where one has a
+general attorney, for a general attorney can appoint and remove special attorneys. And no one can
+receive an attorney after the suit has been commenced, save the king, **[88]** or another who is
+warranted thereto by special writ, unless it be in the presence of the parties.
+
+¶157 All those who are not prohibited by law may be attorneys, but the law will not suffer women to
+be attorneys, nor infants, nor serfs, nor any who are in ward or who otherwise are not *sui juris*,
+nor criminals, nor excommunicates, nor those who are not in the king’s faith, nor one who cannot be
+a pleader, nor can there be an attorney in personal actions, nor in account, nor in naifty. But
+plaintiffs may have an attorney in a personal action. And no one can make a concord or a surrender
+in court by attorney, and an attorney who does this disseises his client.
